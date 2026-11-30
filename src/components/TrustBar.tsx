@@ -4,13 +4,9 @@ import React from 'react';
 import { Award, Star, ShieldCheck, Mountain } from 'lucide-react';
 import { motion } from 'framer-motion';
 import { ScrollReveal, ScrollRevealItem } from './animations/ScrollReveal';
-import FadeIn from './animations/FadeIn';
-import FloatingBookingBar from './FloatingBookingBar';
-import { useBooking } from './ClientLayout';
 import { useReducedMotion } from '@/hooks/useReducedMotion';
 
 export default function TrustBar() {
-  const { openBooking } = useBooking();
   const reducedMotion = useReducedMotion();
 
   const credentials = [
@@ -56,11 +52,6 @@ export default function TrustBar() {
             </ScrollRevealItem>
           ))}
         </ScrollReveal>
-
-        {/* Attached Quick Booking Console (Desktop & Tablet) */}
-        <FadeIn direction="up" delay={0.15} className="trust-booking-wrapper">
-          <FloatingBookingBar onOpenBooking={openBooking} />
-        </FadeIn>
       </div>
     </section>
   );

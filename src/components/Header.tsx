@@ -200,13 +200,11 @@ export default function Header({ onOpenBooking }: HeaderProps) {
               role="dialog"
               aria-modal="true"
               aria-label="Navigation Menu"
-              initial={reducedMotion ? { opacity: 0 } : { y: '100%' }}
-              animate={{ y: 0, opacity: 1 }}
-              exit={reducedMotion ? { opacity: 0 } : { y: '100%' }}
-              transition={{ type: 'spring', damping: 32, stiffness: 340 }}
+              initial={reducedMotion ? { opacity: 0 } : { opacity: 0, y: 18 }}
+              animate={{ opacity: 1, y: 0 }}
+              exit={reducedMotion ? { opacity: 0 } : { opacity: 0, y: 18 }}
+              transition={{ duration: 0.26, ease: luxuryEase }}
             >
-              <div className="sheet-drag-handle" aria-hidden="true" />
-
               {/* Compact Hotel Summary Card */}
               <div className="sheet-header-card">
                 <div style={{ minWidth: 0 }}>

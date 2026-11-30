@@ -8,7 +8,6 @@ import {
   MapPin,
   Clock,
   Compass,
-  Sparkles,
   ExternalLink,
   ArrowDown,
   ArrowUpRight,
@@ -516,7 +515,6 @@ export default function ExperiencesPageContent() {
 
                     {item.highlight && (
                       <div className="exp-sight-highlight">
-                        <Sparkles style={{ width: 14, height: 14 }} />
                         <span>{item.highlight}</span>
                       </div>
                     )}

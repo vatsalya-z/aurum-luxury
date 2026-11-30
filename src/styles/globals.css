@@ -923,27 +923,23 @@ p {
     display: flex;
     flex-direction: column;
     position: fixed;
-    left: 0;
-    right: 0;
-    bottom: 0;
-    max-height: 86dvh;
+    inset: 0;
+    width: 100%;
+    height: 100vh;
+    height: 100dvh;
+    max-height: 100dvh;
     background: linear-gradient(180deg, #10203a 0%, #091426 100%);
-    border-top: 1px solid rgba(198, 168, 105, 0.35);
-    border-radius: 24px 24px 0 0;
+    border: none;
+    border-radius: 0;
     z-index: 201;
-    padding: 10px 18px calc(18px + env(safe-area-inset-bottom, 0px));
-    box-shadow: 0 -18px 60px rgba(0, 0, 0, 0.72);
-    overflow-y: auto;
+    padding: calc(16px + env(safe-area-inset-top, 0px)) 18px calc(18px + env(safe-area-inset-bottom, 0px));
+    overflow: hidden;
     overscroll-behavior: contain;
+    box-sizing: border-box;
   }
 
   .sheet-drag-handle {
-    width: 40px;
-    height: 4px;
-    border-radius: 999px;
-    background: rgba(255, 255, 255, 0.28);
-    margin: 2px auto 14px;
-    flex-shrink: 0;
+    display: none;
   }
 
   .sheet-header-card {
@@ -956,6 +952,7 @@ p {
     background: rgba(255, 255, 255, 0.05);
     border: 1px solid rgba(198, 168, 105, 0.22);
     margin-bottom: 14px;
+    flex-shrink: 0;
   }
 
   .sheet-close-btn {
@@ -974,8 +971,12 @@ p {
   .sheet-nav-list {
     display: flex;
     flex-direction: column;
-    gap: 6px;
-    margin-bottom: 14px;
+    gap: 7px;
+    flex: 1;
+    min-height: 0;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    padding-bottom: 10px;
   }
 
   .sheet-nav-row {
@@ -1022,9 +1023,10 @@ p {
     align-items: center;
     justify-content: center;
     gap: 18px;
-    padding: 10px 0 14px;
+    padding: 8px 0 12px;
     font-size: 0.78rem;
     color: #98a4b8;
+    flex-shrink: 0;
   }
 
   .sheet-cta-bar {
@@ -1034,6 +1036,7 @@ p {
     padding-top: 12px;
     padding-bottom: 4px;
     border-top: 1px solid rgba(255, 255, 255, 0.08);
+    flex-shrink: 0;
   }
 }
 
@@ -1570,45 +1573,48 @@ p {
 }
 
 /* ==========================================================
-   RECOGNIZED EXCELLENCE & ATTACHED BOOKING BAR (SHAWINN SIGNATURE)
+   RECOGNIZED EXCELLENCE & DESKTOP BOTTOM STICKY BOOKING BAR
    ========================================================== */
 .trust-bar {
   position: relative;
   background: var(--navy-2);
   color: #fff;
-  padding: 38px 0 0 0;
+  padding: 28px 0;
   border-top: 1px solid rgba(255, 255, 255, 0.08);
   border-bottom: 1px solid rgba(255, 255, 255, 0.08);
   z-index: 25;
 }
 
-.trust-booking-wrapper {
-  position: relative;
-  width: 100%;
-  max-width: 1180px;
-  margin: 32px auto -38px;
-  z-index: 30;
+.floating-booking-bar {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 16px;
+  z-index: 84;
+  display: flex;
+  justify-content: center;
+  padding: 0 24px;
+  pointer-events: none;
   box-sizing: border-box;
 }
 
-.floating-booking-bar {
-  position: relative;
-  width: 100%;
-  display: block;
-  z-index: 30;
-}
-
 .booking-bar-form {
+  pointer-events: auto;
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: 1fr 1fr 1.15fr auto;
   align-items: center;
-  gap: 0;
+  gap: 6px;
   padding: 8px;
-  background: var(--white);
-  border: 1px solid rgba(198, 168, 105, 0.48);
+  background: rgba(255, 253, 249, 0.96);
+  backdrop-filter: blur(18px) saturate(165%);
+  -webkit-backdrop-filter: blur(18px) saturate(165%);
+  border: 1px solid rgba(198, 168, 105, 0.54);
   border-radius: 20px;
-  box-shadow: 0 20px 44px -10px rgba(10, 22, 40, 0.28), 0 4px 16px rgba(198, 168, 105, 0.14);
+  box-shadow:
+    0 18px 48px rgba(8, 18, 36, 0.34),
+    0 6px 20px rgba(198, 168, 105, 0.16);
   width: 100%;
+  max-width: min(1080px, calc(100vw - 196px));
   box-sizing: border-box;
 }
 
@@ -1641,7 +1647,7 @@ p {
 
 .bar-dest-title {
   font-family: var(--serif);
-  font-size: 0.98rem;
+  font-size: 0.96rem;
   font-weight: 700;
   color: #fff;
   margin: 0;
@@ -1656,7 +1662,7 @@ p {
   background: transparent;
   border: 1px solid transparent;
   border-right: 1px solid rgba(198, 168, 105, 0.3);
-  padding: 8px 14px;
+  padding: 6px 14px;
   border-radius: 0;
   transition: background-color 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
   min-width: 0;
@@ -1715,8 +1721,8 @@ p {
 .bar-submit-btn {
   height: 50px !important;
   min-height: 50px !important;
-  width: 100% !important;
-  padding: 0 18px !important;
+  width: auto !important;
+  padding: 0 22px !important;
   font-size: 0.78rem !important;
   font-weight: 700 !important;
   letter-spacing: 0.14em !important;
@@ -1745,38 +1751,12 @@ p {
   transform: scale(0.97) !important;
 }
 
-/* Tablet & Intermediate Viewports */
-@media (min-width: 640px) and (max-width: 991px) {
-  .trust-booking-wrapper {
-    margin: 28px auto -36px;
-    max-width: 760px;
-    padding: 0 12px;
-  }
-
+/* Desktop Viewport with Reserve Stay Badge (1080px+) */
+@media (min-width: 1080px) {
   .booking-bar-form {
-    grid-template-columns: 1fr 1fr 1.2fr auto;
+    grid-template-columns: 1.12fr 0.96fr 0.96fr 1.18fr auto;
     gap: 6px;
-    padding: 8px;
-    border-radius: 18px;
-  }
-
-  .bar-submit-btn {
-    width: auto !important;
-    padding: 0 20px !important;
-  }
-}
-
-/* Desktop Viewport */
-@media (min-width: 992px) {
-  .trust-booking-wrapper {
-    margin: 32px auto -38px;
-    max-width: 1180px;
-  }
-
-  .booking-bar-form {
-    grid-template-columns: 1.18fr 1fr 1fr 1.18fr auto;
-    gap: 6px;
-    padding: 10px;
+    padding: 8px 10px;
     border-radius: 20px;
   }
 
@@ -1786,14 +1766,14 @@ p {
     gap: 12px;
     background: var(--navy);
     color: #fff;
-    padding: 10px 16px;
+    padding: 8px 14px;
     border-radius: 14px;
     border: 1px solid rgba(198, 168, 105, 0.28);
   }
 
   .bar-input-group {
-    padding: 8px 14px;
-    height: 54px;
+    padding: 6px 14px;
+    height: 52px;
     gap: 10px;
   }
 
@@ -1812,38 +1792,29 @@ p {
   }
 
   .bar-submit-btn {
-    height: 54px !important;
-    min-height: 54px !important;
+    height: 52px !important;
+    min-height: 52px !important;
     padding: 0 26px !important;
     font-size: 0.82rem !important;
     letter-spacing: 0.16em !important;
     border-radius: 14px !important;
-    width: auto !important;
   }
 }
 
-/* Ensure next section has ample breathing room for the overlap on desktop */
-.trust-bar+section,
-.trust-bar+#about {
-  padding-top: clamp(80px, 11vw, 140px) !important;
+@media (min-width: 900px) and (max-width: 1079px) {
+  .bar-input-group:nth-child(4) {
+    border-right-color: transparent;
+  }
 }
 
-/* Mobile Viewport - FloatingBookingBar Hidden on Mobile */
-@media (max-width: 768px) {
-
-  .trust-booking-wrapper,
+/* Mobile & Narrow Tablet Viewport - FloatingBookingBar Hidden where MobileStickyBar is Active */
+@media (max-width: 899px) {
   .floating-booking-bar {
     display: none !important;
   }
 
   .trust-bar {
-    padding-top: 24px;
-    padding-bottom: 24px !important;
-  }
-
-  .trust-bar+section,
-  .trust-bar+#about {
-    padding-top: clamp(44px, 7vw, 64px) !important;
+    padding: 24px 0;
   }
 }
 
@@ -3812,6 +3783,12 @@ p {
   padding-bottom: 40px;
   position: relative;
   overflow: hidden;
+}
+
+@media (min-width: 900px) {
+  .footer {
+    padding-bottom: 112px;
+  }
 }
 
 .footer .cols {
@@ -10072,7 +10049,6 @@ select.bf-input option {
 .exp-sight-highlight {
   display: flex;
   align-items: flex-start;
-  gap: 8px;
   padding: 10px 12px;
   border-radius: 12px;
   background: #f8f5ef;
@@ -10081,12 +10057,6 @@ select.bf-input option {
   color: var(--navy);
   font-weight: 600;
   line-height: 1.42;
-}
-
-.exp-sight-highlight svg {
-  color: var(--gold-dark, #9e7b34);
-  flex-shrink: 0;
-  margin-top: 2px;
 }
 
 .exp-sight-actions {

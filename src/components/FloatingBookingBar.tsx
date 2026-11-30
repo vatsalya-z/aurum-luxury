@@ -5,6 +5,7 @@ import { MapPin, CalendarDays, Home, ArrowRight } from 'lucide-react';
 import { motion } from 'framer-motion';
 import { ROOMS } from '@/data/rooms';
 import { useReducedMotion } from '@/hooks/useReducedMotion';
+import { luxuryEase } from './animations/variants';
 import type { BookingOptions } from './ClientLayout';
 
 interface FloatingBookingBarProps {
@@ -46,8 +47,15 @@ export default function FloatingBookingBar({ onOpenBooking }: FloatingBookingBar
   };
 
   return (
-    <div className="floating-booking-bar">
-      <form onSubmit={handleQuickBook} className="booking-bar-form" aria-label="Quick availability search">
+    <aside className="floating-booking-bar" aria-label="Quick stay search bar">
+      <motion.form
+        onSubmit={handleQuickBook}
+        className="booking-bar-form"
+        aria-label="Quick availability search"
+        initial={reducedMotion ? false : { y: 28, opacity: 0 }}
+        animate={{ y: 0, opacity: 1 }}
+        transition={{ duration: 0.6, ease: luxuryEase }}
+      >
         {/* Destination Badge */}
         <div className="bar-dest-badge">
           <div className="icon-box">
@@ -118,7 +126,7 @@ export default function FloatingBookingBar({ onOpenBooking }: FloatingBookingBar
           <span>Check Rates</span>
           <ArrowRight style={{ width: 14, height: 14 }} />
         </motion.button>
-      </form>
-    </div>
+      </motion.form>
+    </aside>
   );
 }

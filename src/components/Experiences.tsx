@@ -2,7 +2,7 @@
 
 import React from 'react';
 import Link from 'next/link';
-import { MapPin, Clock, ArrowRight, ExternalLink, Sparkles } from 'lucide-react';
+import { MapPin, Clock, ArrowRight, ExternalLink } from 'lucide-react';
 import { motion } from 'framer-motion';
 import { ATTRACTIONS } from '@/data/attractions';
 import FadeIn from './animations/FadeIn';
@@ -180,7 +180,6 @@ export default function Experiences({
                       style={{
                         display: 'flex',
                         alignItems: 'flex-start',
-                        gap: 8,
                         padding: '10px 12px',
                         borderRadius: 10,
                         background: 'var(--beige)',
@@ -192,7 +191,6 @@ export default function Experiences({
                         lineHeight: 1.45,
                       }}
                     >
-                      <Sparkles style={{ width: 14, height: 14, color: 'var(--gold-dark)', flexShrink: 0, marginTop: 2 }} />
                       <span>{item.highlight}</span>
                     </div>
                   )}

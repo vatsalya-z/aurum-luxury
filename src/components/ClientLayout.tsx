@@ -5,6 +5,7 @@ import Header from './Header';
 import Footer from './Footer';
 import BookingModal from './BookingModal';
 import FloatingActions from './FloatingActions';
+import FloatingBookingBar from './FloatingBookingBar';
 import MobileStickyBar from './MobileStickyBar';
 import PageTransition from './animations/PageTransition';
 
@@ -58,6 +59,9 @@ export default function ClientLayout({ children }: { children: React.ReactNode }
       <main id="main-content">
         <PageTransition>{children}</PageTransition>
       </main>
+
+      {/* Desktop Sticky Bottom Availability Bar (900px+) */}
+      <FloatingBookingBar onOpenBooking={(options) => openBooking(options)} />
 
       {/* Mobile Sticky Bottom Bar (Book Your Stay, WhatsApp, Call) */}
       <MobileStickyBar onOpenBooking={() => openBooking()} />
