@@ -14560,3 +14560,13 @@ select.bf-input option {
     grid-column: 1 / -1;
   }
 }
+
+/* Global Interactive Snowfall + Sticky Bar Snow Accumulation Layer */
+.interactive-snow-canvas {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  pointer-events: none;
+  z-index: 95;
+}

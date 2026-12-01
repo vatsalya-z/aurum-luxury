@@ -9,6 +9,7 @@ import FloatingBookingBar from './FloatingBookingBar';
 import MobileStickyBar from './MobileStickyBar';
 import PageTransition from './animations/PageTransition';
 import GsapScrollEffects from './animations/GsapScrollEffects';
+import InteractiveSnowAccumulation from './animations/InteractiveSnowAccumulation';
 
 export interface BookingOptions {
   roomName?: string;
@@ -67,6 +68,9 @@ export default function ClientLayout({ children }: { children: React.ReactNode }
 
       {/* Mobile Sticky Bottom Bar (Book Your Stay, WhatsApp, Call) */}
       <MobileStickyBar onOpenBooking={() => openBooking()} />
+
+      {/* Interactive Top-to-Bottom Snowfall + Sticky Search Bar Accumulation & Shake Cycle */}
+      <InteractiveSnowAccumulation />
 
       <Footer />
 
