@@ -2,7 +2,7 @@
 
 import React from 'react';
 import Link from 'next/link';
-import { Users, Bed, Mountain, ArrowRight, Sparkles } from 'lucide-react';
+import { Users, Bed, Mountain, ArrowRight } from 'lucide-react';
 import { motion } from 'framer-motion';
 import { Room } from '@/data/rooms';
 import { useBooking } from './ClientLayout';
@@ -44,15 +44,17 @@ export default function RoomCard({ room, index = 0, isActive = false, onEnquire 
       <div className="room-card-gold-bar" aria-hidden="true" />
 
       {/* Clean Full-Bleed Landscape Image Frame */}
-      <Link href={`/rooms/${room.slug}`} className="card-img-wrap" aria-label={`Explore ${room.name}`}>
+      <Link
+        href={`/rooms/${room.slug}`}
+        className="card-img-wrap"
+        data-gsap="reveal-image"
+        aria-label={`Explore ${room.name}`}
+      >
         <motion.img
           src={primaryImage.src}
           alt={primaryImage.alt}
           loading="lazy"
-          initial={reducedMotion ? false : { scale: 1.07 }}
-          whileInView={reducedMotion ? undefined : { scale: 1 }}
-          viewport={{ once: true }}
-          whileHover={reducedMotion ? {} : { scale: 1.07 }}
+          whileHover={reducedMotion ? {} : { scale: 1.05 }}
           transition={{ duration: 0.85, ease: luxuryEase }}
         />
         <div
@@ -60,13 +62,12 @@ export default function RoomCard({ room, index = 0, isActive = false, onEnquire 
           style={{
             position: 'absolute',
             inset: 0,
-            background: 'linear-gradient(180deg, rgba(11,25,48,0.1) 0%, transparent 45%, rgba(11,25,48,0.62) 100%)',
+            background: 'linear-gradient(180deg, rgba(20, 42, 37,0.1) 0%, transparent 45%, rgba(20, 42, 37,0.62) 100%)',
             pointerEvents: 'none',
           }}
         />
         {room.isPopular && (
           <span className="card-badge card-badge--luxe">
-            <Sparkles style={{ width: 11, height: 11 }} />
             <span>Signature Stay</span>
           </span>
         )}
@@ -114,17 +115,15 @@ export default function RoomCard({ room, index = 0, isActive = false, onEnquire 
             </Link>
           </div>
 
-          <motion.button
+          <button
             type="button"
             onClick={handleEnquire}
-            className="room-card-circle-cta"
-            aria-label={`Reserve ${room.name}`}
-            whileHover={reducedMotion ? {} : { scale: 1.1, rotate: -15 }}
-            whileTap={reducedMotion ? {} : { scale: 0.92 }}
-            transition={{ type: 'spring', stiffness: 420, damping: 24 }}
+            className="btn btn-gold btn-sm room-card-book-btn"
+            aria-label={`Book Your Stay in ${room.name}`}
           >
-            <ArrowRight style={{ width: 17, height: 17 }} />
-          </motion.button>
+            <span>Book Stay</span>
+            <ArrowRight style={{ width: 13, height: 13 }} />
+          </button>
         </div>
       </div>
     </motion.article>

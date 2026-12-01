@@ -9,7 +9,6 @@ import { HOTEL_INFO } from '@/data/hotelInfo';
 import { useBooking } from './ClientLayout';
 import FadeIn from './animations/FadeIn';
 import { useReducedMotion } from '@/hooks/useReducedMotion';
-import { luxuryEase } from './animations/variants';
 import WinterEnvironment from './animations/WinterEnvironment';
 
 export type CTAVariant =
@@ -19,7 +18,8 @@ export type CTAVariant =
   | 'gallery'
   | 'experiences'
   | 'facilities'
-  | 'contact';
+  | 'contact'
+  | 'blog';
 
 interface CTASectionProps {
   variant?: CTAVariant;
@@ -74,7 +74,7 @@ export default function CTASection({
       subtitle: HOTEL_INFO.taglines.ctaSubtitle,
       bgImage: '/images/cta/aurum-luxury-cta-bg.jpg',
       primaryText: 'Book Your Stay',
-      secondaryText: 'Explore Rooms',
+      secondaryText: 'Explore Residences',
       secondaryLink: '/rooms',
     },
     rooms: {
@@ -133,6 +133,15 @@ export default function CTASection({
       secondaryLink: `https://wa.me/${HOTEL_INFO.contact.whatsapp}?text=${encodeURIComponent('Hello, I am reaching out to The Aurum Luxury Collection reservations desk.')}`,
       isSecondaryWhatsApp: true,
     },
+    blog: {
+      eyebrow: 'EXPERIENCE THE STORIES IN PERSON',
+      heading: 'Wake Up in Brein Hills, Minutes From Dal Lake',
+      subtitle: 'Book your handcrafted cedar chalet directly for best seasonal rates, gourmet breakfast, and curated Srinagar itineraries.',
+      bgImage: '/images/cta/aurum-blog-cta-bg.jpg',
+      primaryText: 'Reserve Your Stay',
+      secondaryText: 'Explore Chalets & Suites',
+      secondaryLink: '/rooms',
+    },
   };
 
   const current = presets[variant] || presets.home;
@@ -159,11 +168,8 @@ export default function CTASection({
         transition={{ duration: 7, ease: 'easeOut' }}
       />
       <div className="cta-overlay" />
-      <WinterEnvironment
-        intensity="subtle"
-        fog={false}
-        snowZIndex={3}
-      />
+
+      <WinterEnvironment intensity="subtle" fog={false} snowZIndex={3} />
 
       <FadeIn direction="up" className="wrap">
         <span className="eyebrow" style={{ color: 'var(--gold-soft)' }}>
@@ -210,6 +216,15 @@ export default function CTASection({
             </motion.div>
           )}
         </div>
+
+        {variant === 'home' && (
+          <div style={{ marginTop: 18 }}>
+            <Link href="/contact" className="cta-contact-link">
+              <span>Contact Reservations</span>
+              <ArrowRight style={{ width: 14, height: 14 }} />
+            </Link>
+          </div>
+        )}
       </FadeIn>
     </section>
   );

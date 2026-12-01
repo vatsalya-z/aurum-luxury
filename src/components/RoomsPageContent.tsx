@@ -12,7 +12,6 @@ import {
   ArrowDown,
   ArrowUpRight,
   MapPin,
-  Sparkles,
   Wifi,
   Flame,
   Car,
@@ -420,8 +419,6 @@ export default function RoomsPageContent() {
                 <span className="italic-serif text-gold">Accommodation</span>
               </h2>
               <div className="rooms-gold-ornament" aria-hidden="true">
-                <span className="rooms-ornament-line" />
-                <Sparkles style={{ width: 14, height: 14, color: 'var(--gold)' }} />
                 <span className="rooms-ornament-line" />
               </div>
               <p>

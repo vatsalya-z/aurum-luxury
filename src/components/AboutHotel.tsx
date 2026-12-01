@@ -3,12 +3,10 @@
 import React from 'react';
 import Link from 'next/link';
 import { ArrowRight } from 'lucide-react';
-import { FaCompass, FaShieldHalved } from 'react-icons/fa6';
-import { HiSparkles } from 'react-icons/hi2';
+import { FaCompass, FaMountainSun, FaShieldHalved } from 'react-icons/fa6';
 import { motion } from 'framer-motion';
 import { HOTEL_INFO } from '@/data/hotelInfo';
 import FadeIn from './animations/FadeIn';
-import { ScrollReveal, ScrollRevealItem } from './animations/ScrollReveal';
 import { useReducedMotion } from '@/hooks/useReducedMotion';
 import { luxuryEase } from './animations/variants';
 import MountainParallax from './animations/MountainParallax';
@@ -27,7 +25,7 @@ export default function AboutHotel() {
       num: '02',
       title: 'Hillside Sanctuary',
       desc: 'Handcrafted wooden cottages and private pine chalets framing sweeping panoramas of Dal Lake and Zabarwan.',
-      icon: <HiSparkles style={{ width: 18, height: 18, color: 'var(--gold)' }} />,
+      icon: <FaMountainSun style={{ width: 16, height: 16, color: 'var(--gold)' }} />,
     },
     {
       num: '03',
@@ -81,13 +79,14 @@ export default function AboutHotel() {
             </p>
 
             <div className="about-cta-wrap">
+              <div className="about-gold-hairline" data-gsap="gold-line" aria-hidden="true" />
               <motion.div
-                whileHover={reducedMotion ? {} : { scale: 1.03 }}
-                whileTap={reducedMotion ? {} : { scale: 0.97 }}
+                whileHover={reducedMotion ? {} : { scale: 1.02 }}
+                whileTap={reducedMotion ? {} : { scale: 0.98 }}
                 style={{ display: 'inline-block' }}
               >
                 <Link href="/about" className="btn btn-gold about-story-btn">
-                  <span>Discover Our Story</span>
+                  <span>Explore Our Story</span>
                   <ArrowRight style={{ width: 15, height: 15 }} />
                 </Link>
               </motion.div>
@@ -102,22 +101,37 @@ export default function AboutHotel() {
           </FadeIn>
 
           <FadeIn direction="up" delay={0.1} className="about-editorial-media">
-            <div className="about-img-frame about-img-frame--editorial winter-window-frame">
-              <div className="img-inner">
-                <MountainParallax offset={20} style={{ width: '100%', height: '100%' }}>
-                  <motion.img
-                    src="/images/hero/aurum-estate-brein-hills.png"
-                    alt="The Aurum Luxury Collection property nestled in Brein Hills Srinagar overlooking Dal Lake"
-                    loading="lazy"
-                    whileHover={reducedMotion ? {} : { scale: 1.05 }}
-                    transition={{ duration: 0.8, ease: luxuryEase }}
-                    style={{ width: '100%', height: '112%', marginTop: '-6%', objectFit: 'cover' }}
-                  />
-                </MountainParallax>
-                <div className="about-media-scrim" aria-hidden="true" />
-                <div className="about-media-caption">
-                  <span>23A Brein Hills · Astanpora</span>
-                  <strong>Dal Lake &amp; Zabarwan Views</strong>
+            <div className="about-media-composition">
+              <div className="about-img-frame about-img-frame--editorial winter-window-frame">
+                <div className="img-inner" data-gsap="reveal-image">
+                  <MountainParallax offset={20} style={{ width: '100%', height: '100%' }}>
+                    <motion.img
+                      src="/images/hero/aurum-estate-brein-hills.png"
+                      alt="The Aurum Luxury Collection property nestled in Brein Hills Srinagar overlooking Dal Lake"
+                      loading="lazy"
+                      whileHover={reducedMotion ? {} : { scale: 1.04 }}
+                      transition={{ duration: 0.85, ease: luxuryEase }}
+                      style={{ width: '100%', height: '112%', marginTop: '-6%', objectFit: 'cover' }}
+                    />
+                  </MountainParallax>
+                  <div className="about-media-scrim" aria-hidden="true" />
+                  <div className="about-media-caption">
+                    <span>23A Brein Hills · Astanpora</span>
+                    <strong>Dal Lake &amp; Zabarwan Views</strong>
+                  </div>
+                </div>
+              </div>
+
+              {/* Asymmetric Architectural Craft Inset */}
+              <div className="about-secondary-inset" data-gsap="reveal-image">
+                <img
+                  src="/images/gallery/aurum-aframe-chalets-courtyard-dusk.jpg"
+                  alt="Handcrafted Kashmiri timber A-frame chalets glowing softly at twilight in Brein Hills"
+                  loading="lazy"
+                />
+                <div className="about-secondary-inset-cap">
+                  <span>Kashmiri Craft</span>
+                  <strong>Cedar &amp; Pine Sanctuary</strong>
                 </div>
               </div>
             </div>
@@ -125,9 +139,9 @@ export default function AboutHotel() {
         </div>
 
         {/* Architectural 3-Pillar Strip */}
-        <ScrollReveal className="about-pillars-grid" staggerChildren={0.12}>
+        <div className="about-pillars-grid" data-gsap="stagger-group">
           {pillars.map((pillar) => (
-            <ScrollRevealItem key={pillar.num} direction="up" distance={18}>
+            <div key={pillar.num} data-gsap="stagger-item">
               <motion.div
                 className="about-pillar-card"
                 whileHover={reducedMotion ? {} : { y: -4 }}
@@ -140,9 +154,9 @@ export default function AboutHotel() {
                 <h4>{pillar.title}</h4>
                 <p>{pillar.desc}</p>
               </motion.div>
-            </ScrollRevealItem>
+            </div>
           ))}
-        </ScrollReveal>
+        </div>
       </div>
     </section>
   );

@@ -14,7 +14,6 @@ import {
   Car,
   Plane,
   ShieldCheck,
-  Sparkles,
   ArrowDown,
   ArrowUpRight,
   Star,
@@ -300,7 +299,6 @@ export default function ContactPageContent() {
           <FadeIn direction="up">
             <div className="contact-section-intro">
               <span className="eyebrow eyebrow-wide">
-                <Sparkles style={{ width: 13, height: 13, display: 'inline', marginRight: 6 }} />
                 Private Reservations &amp; Concierge
               </span>
               <h2>

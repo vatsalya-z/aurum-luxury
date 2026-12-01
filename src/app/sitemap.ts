@@ -1,5 +1,6 @@
 import { MetadataRoute } from 'next';
 import { ROOMS } from '@/data/rooms';
+import { BLOG_POSTS } from '@/data/blog';
 import { SITE_URL } from '@/lib/seo/canonical';
 
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -11,6 +12,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { route: '/rooms', priority: 0.9, changeFrequency: 'weekly' as const },
     { route: '/facilities', priority: 0.8, changeFrequency: 'weekly' as const },
     { route: '/experiences', priority: 0.8, changeFrequency: 'weekly' as const },
+    { route: '/blog', priority: 0.8, changeFrequency: 'weekly' as const },
     { route: '/contact', priority: 0.85, changeFrequency: 'weekly' as const },
     { route: '/gallery', priority: 0.7, changeFrequency: 'weekly' as const },
     { route: '/privacy-policy', priority: 0.3, changeFrequency: 'monthly' as const },
@@ -29,5 +31,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.9,
   }));
 
-  return [...coreRoutes, ...roomRoutes];
+  const blogRoutes = BLOG_POSTS.map((post) => ({
+    url: `${SITE_URL}/blog/${post.slug}`,
+    lastModified: currentDate,
+    changeFrequency: 'monthly' as const,
+    priority: 0.75,
+  }));
+
+  return [...coreRoutes, ...roomRoutes, ...blogRoutes];
 }

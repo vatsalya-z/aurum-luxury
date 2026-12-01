@@ -9,9 +9,10 @@ import {
   Home,
   Info,
   BedDouble,
-  Sparkles,
+  UtensilsCrossed,
   Images,
   Compass,
+  BookOpen,
   MapPin,
   X,
   ChevronRight,
@@ -72,20 +73,22 @@ export default function Header({ onOpenBooking }: HeaderProps) {
 
   const navLinks = [
     { name: 'About', href: '/about' },
-    { name: 'Rooms', href: '/rooms' },
-    { name: 'Facilities', href: '/facilities' },
-    { name: 'Gallery', href: '/gallery' },
+    { name: 'Residences', href: '/rooms' },
     { name: 'Experiences', href: '/experiences' },
+    { name: 'Gallery', href: '/gallery' },
+    { name: 'Comforts', href: '/facilities' },
+    { name: 'Blog', href: '/blog' },
     { name: 'Contact', href: '/contact' },
   ];
 
   const sheetItems = [
     { name: 'Home', sub: 'Overview & Highlights', href: '/', icon: Home },
     { name: 'About Us', sub: 'Heritage & Brein Hills Story', href: '/about', icon: Info },
-    { name: 'Rooms & Chalets', sub: 'Cottages & Dal View Suites', href: '/rooms', icon: BedDouble },
-    { name: 'Facilities & Dining', sub: 'Wazwan Kitchen & Comforts', href: '/facilities', icon: Sparkles },
+    { name: 'Signature Residences', sub: 'Cottages & Dal View Suites', href: '/rooms', icon: BedDouble },
+    { name: 'Curated Experiences', sub: 'Dal Lake & Mughal Gardens', href: '/experiences', icon: Compass },
     { name: 'Photo Gallery', sub: 'Authentic Property Views', href: '/gallery', icon: Images },
-    { name: 'Srinagar Experiences', sub: 'Dal Lake & Mughal Gardens', href: '/experiences', icon: Compass },
+    { name: 'Exceptional Comforts', sub: 'Wazwan Kitchen & Amenities', href: '/facilities', icon: UtensilsCrossed },
+    { name: 'Blog', sub: 'Srinagar Guides & Stories', href: '/blog', icon: BookOpen },
     { name: 'Contact & Map', sub: 'Directions & 24/7 Desk', href: '/contact', icon: MapPin },
   ];
 
@@ -130,7 +133,8 @@ export default function Header({ onOpenBooking }: HeaderProps) {
             {navLinks.map((link) => {
               const isActive =
                 pathname === link.href ||
-                (link.href === '/rooms' && pathname?.startsWith('/rooms/'));
+                (link.href === '/rooms' && pathname?.startsWith('/rooms/')) ||
+                (link.href === '/blog' && pathname?.startsWith('/blog/'));
               return (
                 <Link
                   key={link.name}
@@ -218,15 +222,15 @@ export default function Header({ onOpenBooking }: HeaderProps) {
                         fontWeight: 700,
                         padding: '2px 8px',
                         borderRadius: 999,
-                        background: 'rgba(198, 168, 105, 0.2)',
+                        background: 'rgba(185, 154, 98, 0.2)',
                         color: 'var(--gold-soft)',
-                        border: '1px solid rgba(198, 168, 105, 0.4)',
+                        border: '1px solid rgba(185, 154, 98, 0.4)',
                       }}
                     >
                       {HOTEL_INFO.googleRating} ★ Google
                     </span>
                   </div>
-                  <span style={{ display: 'block', fontSize: '0.76rem', color: '#9ba8bc', marginTop: 2 }}>
+                  <span style={{ display: 'block', fontSize: '0.76rem', color: '#B8BEB6', marginTop: 2 }}>
                     Brein Hills, Srinagar · Check-in {HOTEL_INFO.checkIn}
                   </span>
                 </div>
@@ -246,7 +250,8 @@ export default function Header({ onOpenBooking }: HeaderProps) {
                   const Icon = item.icon;
                   const isActive =
                     pathname === item.href ||
-                    (item.href === '/rooms' && pathname?.startsWith('/rooms/'));
+                    (item.href === '/rooms' && pathname?.startsWith('/rooms/')) ||
+                    (item.href === '/blog' && pathname?.startsWith('/blog/'));
                   return (
                     <motion.div
                       key={item.href}
@@ -266,11 +271,11 @@ export default function Header({ onOpenBooking }: HeaderProps) {
                           <strong style={{ display: 'block', fontSize: '0.96rem', fontFamily: 'var(--serif)', fontWeight: 600, color: '#fff' }}>
                             {item.name}
                           </strong>
-                          <span style={{ display: 'block', fontSize: '0.74rem', color: '#94a3b8' }}>
+                          <span style={{ display: 'block', fontSize: '0.74rem', color: '#B8BEB6' }}>
                             {item.sub}
                           </span>
                         </div>
-                        <ChevronRight style={{ width: 16, height: 16, color: isActive ? 'var(--gold)' : '#64748b', flexShrink: 0 }} />
+                        <ChevronRight style={{ width: 16, height: 16, color: isActive ? 'var(--gold)' : '#66675F', flexShrink: 0 }} />
                       </Link>
                     </motion.div>
                   );

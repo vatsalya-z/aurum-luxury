@@ -28,7 +28,7 @@ export default function Footer() {
               </div>
             </Link>
 
-            <p style={{ marginTop: 20, color: '#b9c2d3', fontSize: '0.94rem', lineHeight: 1.75, maxWidth: 360 }}>
+            <p style={{ marginTop: 20, color: '#DDD8CE', fontSize: '0.94rem', lineHeight: 1.75, maxWidth: 360 }}>
               An ultra-luxury hillside retreat in Brein Hills, Astanpora, Srinagar, offering
               handcrafted wooden cottages, panoramic Dal View chalets, and authentic Kashmiri hospitality.
             </p>
@@ -60,9 +60,9 @@ export default function Footer() {
             <ul>
               <li><Link href="/">Home</Link></li>
               <li><Link href="/about">About Us</Link></li>
-              <li><Link href="/rooms">Rooms & Suites</Link></li>
+              <li><Link href="/rooms">Signature Residences</Link></li>
               <li><Link href="/facilities">Exceptional Comforts</Link></li>
-              <li><Link href="/gallery">Capturing Memories</Link></li>
+              <li><Link href="/gallery">Photo Gallery</Link></li>
             </ul>
           </ScrollRevealItem>
 
@@ -71,6 +71,7 @@ export default function Footer() {
             <h4>Discover</h4>
             <ul>
               <li><Link href="/experiences">Srinagar Escapes</Link></li>
+              <li><Link href="/blog">Blog</Link></li>
               <li><Link href="/#reviews">Guest Reviews</Link></li>
               <li><Link href="/#faq">Frequently Asked Questions</Link></li>
               <li><Link href="/contact">Contact Us</Link></li>
@@ -80,21 +81,21 @@ export default function Footer() {
 
           {/* Column 4: Elite Residences */}
           <ScrollRevealItem>
-            <h4>Accommodations</h4>
+            <h4>Signature Residences</h4>
             <ul>
               {ROOMS.map((room) => (
                 <li key={room.id}>
                   <Link href={`/rooms/${room.slug}`}>{room.name}</Link>
                 </li>
               ))}
-              <li><Link href="/rooms">All Chalets & Cottages</Link></li>
+              <li><Link href="/rooms">Explore All Residences</Link></li>
             </ul>
           </ScrollRevealItem>
 
           {/* Column 5: Coordinates & Reservation Desk */}
           <ScrollRevealItem>
             <h4>Coordinates</h4>
-            <div style={{ display: 'flex', flexDirection: 'column', gap: 14, fontSize: '0.92rem', color: '#b9c2d3' }}>
+            <div style={{ display: 'flex', flexDirection: 'column', gap: 14, fontSize: '0.92rem', color: '#DDD8CE' }}>
               <div style={{ display: 'flex', gap: 10 }}>
                 <MapPin style={{ width: 18, height: 18, color: 'var(--gold)', flexShrink: 0, marginTop: 2 }} />
                 <span>{HOTEL_INFO.address.full}</span>
@@ -133,8 +134,8 @@ export default function Footer() {
               </p>
             </div>
             <div className="footer-legal-links" style={{ display: 'flex', gap: 24, alignItems: 'center', flexWrap: 'wrap' }}>
-              <Link href="/privacy-policy" style={{ color: '#8c97ab' }}>Privacy Policy</Link>
-              <Link href="/terms-conditions" style={{ color: '#8c97ab' }}>Terms & Conditions</Link>
+              <Link href="/privacy-policy" style={{ color: '#B8BEB6' }}>Privacy Policy</Link>
+              <Link href="/terms-conditions" style={{ color: '#B8BEB6' }}>Terms & Conditions</Link>
             </div>
           </div>
         </FadeIn>

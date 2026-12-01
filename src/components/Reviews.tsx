@@ -192,7 +192,7 @@ export default function Reviews() {
               maxWidth: 760,
               borderRadius: 16,
               background: 'var(--beige)',
-              border: '1px solid rgba(198, 168, 105, 0.35)',
+              border: '1px solid rgba(185, 154, 98, 0.35)',
               boxShadow: 'var(--shadow-sm)',
             }}
           >
@@ -396,7 +396,7 @@ export default function Reviews() {
           background: #ffffff;
           border: 1px solid var(--line);
           border-radius: var(--radius);
-          box-shadow: 0 4px 24px rgba(10, 22, 40, 0.05);
+          box-shadow: 0 4px 24px rgba(13, 30, 26, 0.05);
           padding: 32px 32px;
           margin-bottom: 24px;
         }
@@ -448,7 +448,7 @@ export default function Reviews() {
           height: 14px;
           border-radius: 50%;
           display: inline-block;
-          background: #e2e6e9;
+          background: #E8DFD0;
         }
 
         .ta-bubble.filled {
@@ -469,8 +469,8 @@ export default function Reviews() {
           gap: 8px;
           padding: 8px 16px;
           border-radius: 9999px;
-          background: rgba(198, 168, 105, 0.1);
-          border: 1px solid rgba(198, 168, 105, 0.4);
+          background: rgba(185, 154, 98, 0.1);
+          border: 1px solid rgba(185, 154, 98, 0.4);
           color: var(--navy);
           font-size: 0.84rem;
           font-weight: 600;
@@ -605,10 +605,10 @@ export default function Reviews() {
           flex-direction: column;
           justify-content: space-between;
           background: #ffffff;
-          border: 1px solid rgba(198, 168, 105, 0.28);
+          border: 1px solid rgba(185, 154, 98, 0.28);
           border-radius: 16px;
           padding: 28px 24px 22px;
-          box-shadow: 0 6px 24px rgba(10, 22, 40, 0.06);
+          box-shadow: 0 6px 24px rgba(13, 30, 26, 0.06);
           transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1),
                       box-shadow 0.35s cubic-bezier(0.16, 1, 0.3, 1),
                       border-color 0.35s ease;
@@ -618,8 +618,8 @@ export default function Reviews() {
 
         .guest-sentiment-card:hover {
           transform: translateY(-8px);
-          border-color: rgba(198, 168, 105, 0.7);
-          box-shadow: 0 22px 48px rgba(10, 22, 40, 0.14), 0 8px 24px rgba(198, 168, 105, 0.22);
+          border-color: rgba(185, 154, 98, 0.7);
+          box-shadow: 0 22px 48px rgba(13, 30, 26, 0.14), 0 8px 24px rgba(185, 154, 98, 0.22);
         }
 
         @media (min-width: 1024px) {
@@ -657,15 +657,15 @@ export default function Reviews() {
         }
 
         .guest-sentiment-card.featured-review {
-          border-color: rgba(198, 168, 105, 0.55);
-          background: linear-gradient(180deg, #ffffff 0%, rgba(247, 245, 240, 0.75) 100%);
-          box-shadow: 0 8px 28px rgba(198, 168, 105, 0.18);
+          border-color: rgba(185, 154, 98, 0.55);
+          background: linear-gradient(180deg, #ffffff 0%, rgba(245, 240, 231, 0.75) 100%);
+          box-shadow: 0 8px 28px rgba(185, 154, 98, 0.18);
         }
 
         .guest-sentiment-card.featured-review:hover {
           transform: translateY(-8px);
           border-color: var(--gold);
-          box-shadow: 0 24px 50px rgba(198, 168, 105, 0.3), 0 8px 22px rgba(10, 22, 40, 0.12);
+          box-shadow: 0 24px 50px rgba(185, 154, 98, 0.3), 0 8px 22px rgba(13, 30, 26, 0.12);
         }
 
         .card-inner-top {
@@ -685,14 +685,14 @@ export default function Reviews() {
           width: 44px;
           height: 44px;
           border-radius: 50%;
-          background: #0a1628;
+          background: #0D1E1A;
           color: var(--gold);
           display: flex;
           align-items: center;
           justify-content: center;
           font-weight: 700;
           font-size: 1.05rem;
-          border: 1.5px solid rgba(198, 168, 105, 0.5);
+          border: 1.5px solid rgba(185, 154, 98, 0.5);
           box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
           flex-shrink: 0;
         }
@@ -705,7 +705,7 @@ export default function Reviews() {
           width: 32px;
           height: 32px;
           border-radius: 50%;
-          background: rgba(198, 168, 105, 0.12);
+          background: rgba(185, 154, 98, 0.12);
         }
 
         .guest-info-meta {
@@ -758,13 +758,13 @@ export default function Reviews() {
           font-size: 0.68rem;
           text-transform: uppercase;
           letter-spacing: 0.1em;
-          background: rgba(198, 168, 105, 0.22);
+          background: rgba(185, 154, 98, 0.22);
           color: var(--gold-dark);
           padding: 3px 10px;
           border-radius: 9999px;
           font-weight: 700;
           margin-left: auto;
-          border: 1px solid rgba(198, 168, 105, 0.35);
+          border: 1px solid rgba(185, 154, 98, 0.35);
         }
 
         .card-review-title {
@@ -782,7 +782,7 @@ export default function Reviews() {
         .card-review-body {
           font-size: 0.9rem;
           line-height: 1.68;
-          color: #3b495d;
+          color: #293A34;
           margin: 0 0 12px 0;
           font-style: italic;
           flex: 1;
@@ -856,7 +856,7 @@ export default function Reviews() {
           align-items: center;
           justify-content: center;
           cursor: pointer;
-          box-shadow: 0 4px 12px rgba(10, 22, 40, 0.08);
+          box-shadow: 0 4px 12px rgba(13, 30, 26, 0.08);
           transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1),
                       box-shadow 0.25s cubic-bezier(0.16, 1, 0.3, 1),
                       background 0.25s ease,
@@ -871,7 +871,7 @@ export default function Reviews() {
           color: #ffffff;
           border-color: var(--gold);
           transform: scale(1.08) translateY(-1px);
-          box-shadow: 0 8px 20px rgba(198, 168, 105, 0.35);
+          box-shadow: 0 8px 20px rgba(185, 154, 98, 0.35);
         }
 
         .slider-arrow-btn:active:not(:disabled) {

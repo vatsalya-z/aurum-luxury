@@ -17,7 +17,6 @@ import {
   FaStar,
   FaArrowRight,
 } from 'react-icons/fa6';
-import { HiSparkles } from 'react-icons/hi2';
 import { motion } from 'framer-motion';
 import { HOTEL_INFO } from '@/data/hotelInfo';
 import PageHero from '@/components/PageHero';
@@ -54,7 +53,7 @@ export default function AboutPageContent() {
       title: 'Attention to Detail',
       tagline: 'Artisanal Craftsmanship',
       desc: 'From handcrafted Khatamband wood ceilings and bespoke walnut carvings to evening turn-down care and custom temperature preparation.',
-      icon: <HiSparkles size={22} />,
+      icon: <FaAward size={20} />,
     },
     {
       title: 'Personalized Guest Experience',
@@ -255,7 +254,7 @@ export default function AboutPageContent() {
                         width: 42,
                         height: 42,
                         borderRadius: '50%',
-                        background: 'rgba(198, 168, 105, 0.15)',
+                        background: 'rgba(185, 154, 98, 0.15)',
                         color: 'var(--gold)',
                         display: 'flex',
                         alignItems: 'center',
@@ -277,7 +276,7 @@ export default function AboutPageContent() {
                         width: 42,
                         height: 42,
                         borderRadius: '50%',
-                        background: 'rgba(198, 168, 105, 0.15)',
+                        background: 'rgba(185, 154, 98, 0.15)',
                         color: 'var(--gold)',
                         display: 'flex',
                         alignItems: 'center',
@@ -348,7 +347,7 @@ export default function AboutPageContent() {
               <h2 style={{ color: '#fff' }}>
                 The Pillars of Our <span className="italic font-medium text-gold relative px-2">Guest Experience</span>
               </h2>
-              <p style={{ color: '#c4cddc', fontSize: '1.08rem', lineHeight: 1.7, maxWidth: 720, margin: '18px auto 0' }}>
+              <p style={{ color: '#DDD8CE', fontSize: '1.08rem', lineHeight: 1.7, maxWidth: 720, margin: '18px auto 0' }}>
                 Every touchpoint of your journey is shaped by warmth, attention to detail, and a reverence for Kashmir’s legendary hospitality tradition.
               </p>
             </div>
@@ -449,7 +448,7 @@ export default function AboutPageContent() {
                         position: 'absolute',
                         top: 16,
                         left: 16,
-                        background: 'rgba(14, 30, 56, 0.88)',
+                        background: 'rgba(20, 42, 37, 0.88)',
                         color: 'var(--gold)',
                         padding: '5px 12px',
                         borderRadius: 4,
@@ -457,7 +456,7 @@ export default function AboutPageContent() {
                         letterSpacing: '0.14em',
                         textTransform: 'uppercase',
                         fontWeight: 700,
-                        border: '1px solid rgba(198, 168, 105, 0.35)',
+                        border: '1px solid rgba(185, 154, 98, 0.35)',
                       }}
                     >
                       {exp.category}
@@ -533,8 +532,8 @@ export default function AboutPageContent() {
                       width: 48,
                       height: 48,
                       borderRadius: '50%',
-                      background: 'rgba(198, 168, 105, 0.16)',
-                      border: '1px solid rgba(198, 168, 105, 0.35)',
+                      background: 'rgba(185, 154, 98, 0.16)',
+                      border: '1px solid rgba(185, 154, 98, 0.35)',
                       color: 'var(--gold)',
                       display: 'flex',
                       alignItems: 'center',
@@ -582,7 +581,7 @@ export default function AboutPageContent() {
               <h2 style={{ color: '#fff' }}>
                 Distinctive Advantages of Our <span className="italic font-medium text-gold relative px-2">Hillside Retreat</span>
               </h2>
-              <p style={{ color: '#c4cddc', fontSize: '1.08rem', lineHeight: 1.7, maxWidth: 720, margin: '18px auto 0' }}>
+              <p style={{ color: '#DDD8CE', fontSize: '1.08rem', lineHeight: 1.7, maxWidth: 720, margin: '18px auto 0' }}>
                 Discover why discerning couples, families, and travelers choose our Brein Hills sanctuary for their Srinagar journey.
               </p>
             </div>
@@ -613,8 +612,8 @@ export default function AboutPageContent() {
                       width: 48,
                       height: 48,
                       borderRadius: 'var(--radius-sm)',
-                      background: 'rgba(198, 168, 105, 0.18)',
-                      border: '1px solid rgba(198, 168, 105, 0.3)',
+                      background: 'rgba(185, 154, 98, 0.18)',
+                      border: '1px solid rgba(185, 154, 98, 0.3)',
                       color: 'var(--gold)',
                       display: 'flex',
                       alignItems: 'center',
@@ -636,7 +635,7 @@ export default function AboutPageContent() {
                     {benefit.title}
                   </h3>
 
-                  <p style={{ color: '#b9c2d3', fontSize: '0.9rem', lineHeight: 1.6, margin: 0 }}>
+                  <p style={{ color: '#DDD8CE', fontSize: '0.9rem', lineHeight: 1.6, margin: 0 }}>
                     {benefit.desc}
                   </p>
                 </motion.div>
@@ -696,7 +695,7 @@ export default function AboutPageContent() {
                       width: 42,
                       height: 42,
                       borderRadius: '50%',
-                      background: 'rgba(198, 168, 105, 0.15)',
+                      background: 'rgba(185, 154, 98, 0.15)',
                       color: 'var(--gold)',
                       display: 'flex',
                       alignItems: 'center',
@@ -715,7 +714,7 @@ export default function AboutPageContent() {
                           fontWeight: 700,
                           color: 'var(--gold-dark)',
                           background: 'var(--beige)',
-                          border: '1px solid rgba(198, 168, 105, 0.35)',
+                          border: '1px solid rgba(185, 154, 98, 0.35)',
                           padding: '3px 9px',
                           borderRadius: 999,
                           letterSpacing: '0.04em',

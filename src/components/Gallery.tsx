@@ -97,7 +97,7 @@ export default function Gallery({
               <h2 style={{ color: '#fff', fontSize: 'clamp(2.2rem, 4.5vw, 3.8rem)', fontFamily: 'var(--serif)', fontWeight: 400, margin: '0 0 16px' }}>
                 Capturing <span style={{ color: 'var(--gold)', fontStyle: 'italic' }}>Memories</span>
               </h2>
-              <p style={{ color: '#c4cddc', maxWidth: '680px', margin: '0 auto', fontSize: '1rem', lineHeight: 1.7 }}>
+              <p style={{ color: '#DDD8CE', maxWidth: '680px', margin: '0 auto', fontSize: '1rem', lineHeight: 1.7 }}>
                 Explore authentic views of our Brein Hills estate, handcrafted wooden cottages,
                 panoramic Dal View chalets, dining spaces, and the surrounding Kashmir valley.
               </p>
@@ -226,7 +226,7 @@ export default function Gallery({
                   <ArrowRight style={{ width: 16, height: 16 }} />
                 </Link>
               </motion.div>
-              <span style={{ fontSize: '0.82rem', color: '#9ba8bc', letterSpacing: '0.05em' }}>
+              <span style={{ fontSize: '0.82rem', color: '#B8BEB6', letterSpacing: '0.05em' }}>
                 Showing {displayedItems.length} of {GALLERY_ITEMS.length} authentic property photographs · Click to view full gallery
               </span>
             </div>
@@ -268,7 +268,7 @@ export default function Gallery({
                   </>
                 )}
               </motion.button>
-              <span style={{ fontSize: '0.82rem', color: '#9ba8bc', letterSpacing: '0.05em' }}>
+              <span style={{ fontSize: '0.82rem', color: '#B8BEB6', letterSpacing: '0.05em' }}>
                 Showing {displayedItems.length} of {filteredItems.length} authentic property photographs
               </span>
             </div>
@@ -314,7 +314,7 @@ export default function Gallery({
                   padding: '6px 14px',
                   borderRadius: 999,
                   background: 'rgba(255, 255, 255, 0.12)',
-                  border: '1px solid rgba(198, 168, 105, 0.4)',
+                  border: '1px solid rgba(185, 154, 98, 0.4)',
                   color: 'var(--gold-soft)',
                   fontSize: '0.78rem',
                   fontWeight: 700,
@@ -364,7 +364,7 @@ export default function Gallery({
                   <span>
                     {filteredItems[activeLightboxIndex].category} · Photo {activeLightboxIndex + 1} of {filteredItems.length}
                   </span>
-                  <p style={{ fontSize: '0.9rem', color: '#d6dbe6', marginTop: 6, fontWeight: 400 }}>
+                  <p style={{ fontSize: '0.9rem', color: '#DDD8CE', marginTop: 6, fontWeight: 400 }}>
                     {filteredItems[activeLightboxIndex].description}
                   </p>
                 </div>

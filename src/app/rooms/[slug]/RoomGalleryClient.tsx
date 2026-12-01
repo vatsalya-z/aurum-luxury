@@ -83,8 +83,8 @@ export default function RoomGalleryClient({ images, roomName }: RoomGalleryClien
             right: 12,
             padding: '5px 12px',
             borderRadius: 999,
-            background: 'rgba(10, 22, 40, 0.78)',
-            border: '1px solid rgba(198, 168, 105, 0.4)',
+            background: 'rgba(13, 30, 26, 0.78)',
+            border: '1px solid rgba(185, 154, 98, 0.4)',
             color: '#fff',
             fontSize: '0.74rem',
             fontWeight: 700,
@@ -101,14 +101,14 @@ export default function RoomGalleryClient({ images, roomName }: RoomGalleryClien
           type="button"
           onClick={prevPhoto}
           aria-label="Previous photograph"
-          whileHover={reducedMotion ? {} : { scale: 1.12, backgroundColor: 'rgba(14, 30, 56, 0.9)' }}
+          whileHover={reducedMotion ? {} : { scale: 1.12, backgroundColor: 'rgba(20, 42, 37, 0.9)' }}
           whileTap={reducedMotion ? {} : { scale: 0.9 }}
           style={{
             position: 'absolute',
             left: 12,
             top: '50%',
             transform: 'translateY(-50%)',
-            background: 'rgba(14, 30, 56, 0.72)',
+            background: 'rgba(20, 42, 37, 0.72)',
             color: '#fff',
             width: 38,
             height: 38,
@@ -128,14 +128,14 @@ export default function RoomGalleryClient({ images, roomName }: RoomGalleryClien
           type="button"
           onClick={nextPhoto}
           aria-label="Next photograph"
-          whileHover={reducedMotion ? {} : { scale: 1.12, backgroundColor: 'rgba(14, 30, 56, 0.9)' }}
+          whileHover={reducedMotion ? {} : { scale: 1.12, backgroundColor: 'rgba(20, 42, 37, 0.9)' }}
           whileTap={reducedMotion ? {} : { scale: 0.9 }}
           style={{
             position: 'absolute',
             right: 12,
             top: '50%',
             transform: 'translateY(-50%)',
-            background: 'rgba(14, 30, 56, 0.72)',
+            background: 'rgba(20, 42, 37, 0.72)',
             color: '#fff',
             width: 38,
             height: 38,
@@ -160,7 +160,7 @@ export default function RoomGalleryClient({ images, roomName }: RoomGalleryClien
               left: 0,
               right: 0,
               padding: '18px 16px 12px',
-              background: 'linear-gradient(180deg, transparent 0%, rgba(10, 22, 40, 0.88) 100%)',
+              background: 'linear-gradient(180deg, transparent 0%, rgba(13, 30, 26, 0.88) 100%)',
               color: '#fff',
               fontSize: '0.82rem',
             }}

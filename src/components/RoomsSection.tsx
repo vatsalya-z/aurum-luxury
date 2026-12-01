@@ -10,6 +10,7 @@ import FadeIn from './animations/FadeIn';
 import { ScrollReveal, ScrollRevealItem } from './animations/ScrollReveal';
 import { useReducedMotion } from '@/hooks/useReducedMotion';
 import { luxuryEase } from './animations/variants';
+import WinterEnvironment from './animations/WinterEnvironment';
 
 interface RoomsSectionProps {
   onEnquire?: (roomName?: string) => void;
@@ -19,7 +20,7 @@ interface RoomsSectionProps {
 
 export default function RoomsSection({
   onEnquire,
-  title = 'Elite',
+  title = 'Signature',
   subtitle = 'Our thoughtfully designed residences blend Kashmiri craftsmanship with contemporary luxury and panoramic mountain views.',
 }: RoomsSectionProps) {
   const reducedMotion = useReducedMotion();
@@ -77,6 +78,7 @@ export default function RoomsSection({
       style={{ backgroundColor: 'var(--navy)' }}
     >
       <div className="forest-pattern absolute inset-0 opacity-10 pointer-events-none" />
+      <WinterEnvironment intensity="subtle" fog={false} snowZIndex={4} />
       <div
         style={{
           position: 'absolute',
@@ -84,7 +86,7 @@ export default function RoomsSection({
           left: 0,
           width: '100%',
           height: 1,
-          background: 'linear-gradient(90deg, transparent, rgba(201, 164, 92, 0.45), transparent)',
+          background: 'linear-gradient(90deg, transparent, rgba(185, 154, 98, 0.45), transparent)',
         }}
       />
 
@@ -233,7 +235,7 @@ export default function RoomsSection({
             </motion.div>
           </div>
           <div style={{ marginTop: 22, textAlign: 'center' }}>
-            <p style={{ fontSize: '0.84rem', color: '#9ba6b8', margin: 0 }}>
+            <p style={{ fontSize: '0.84rem', color: '#B8BEB6', margin: 0 }}>
               Direct bookings benefit from complimentary local itinerary guidance and prioritized check-in flexibility.
             </p>
           </div>

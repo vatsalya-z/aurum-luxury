@@ -162,10 +162,10 @@ export default function RoomDetailPage({ params }: RoomPageProps) {
                     margin: '36px 0',
                     padding: '30px',
                     borderRadius: 'var(--radius)',
-                    background: 'linear-gradient(145deg, #0e1e38 0%, #162847 100%)',
+                    background: 'linear-gradient(145deg, #142A25 0%, #293A34 100%)',
                     color: '#fff',
-                    border: '1px solid rgba(198, 168, 105, 0.35)',
-                    boxShadow: '0 12px 36px rgba(10, 22, 40, 0.18)',
+                    border: '1px solid rgba(185, 154, 98, 0.35)',
+                    boxShadow: '0 12px 36px rgba(13, 30, 26, 0.18)',
                   }}
                 >
                   <div style={{ marginBottom: 12 }}>
@@ -197,7 +197,7 @@ export default function RoomDetailPage({ params }: RoomPageProps) {
 
                   <p
                     style={{
-                      color: '#d0d8e4',
+                      color: '#DDD8CE',
                       fontSize: '0.96rem',
                       lineHeight: 1.7,
                       marginBottom: 22,
@@ -214,7 +214,7 @@ export default function RoomDetailPage({ params }: RoomPageProps) {
                         borderRadius: 'var(--radius-sm)',
                         overflow: 'hidden',
                         aspectRatio: '16/9',
-                        border: '1px solid rgba(198, 168, 105, 0.3)',
+                        border: '1px solid rgba(185, 154, 98, 0.3)',
                       }}
                     >
                       <img
@@ -224,7 +224,7 @@ export default function RoomDetailPage({ params }: RoomPageProps) {
                       />
                       <div className="room-spotlight-caption">
                         <div>
-                          <span style={{ fontSize: '0.82rem', color: '#f5f0e8', fontWeight: 600 }}>
+                          <span style={{ fontSize: '0.82rem', color: '#F5F0E7', fontWeight: 600 }}>
                             Western Horizon Vista: Dal Lake & Zabarwan Mountain Range
                           </span>
                         </div>
@@ -256,7 +256,7 @@ export default function RoomDetailPage({ params }: RoomPageProps) {
                       <strong style={{ fontSize: '0.88rem', color: '#fff', display: 'block', marginBottom: 6 }}>
                         Prime West Orientation
                       </strong>
-                      <p style={{ margin: 0, fontSize: '0.82rem', color: '#b9c6d6', lineHeight: 1.5 }}>
+                      <p style={{ margin: 0, fontSize: '0.82rem', color: '#DDD8CE', lineHeight: 1.5 }}>
                         Direct line of sight across the Dal Lake basin, capturing the sun descending toward Hari Parbat.
                       </p>
                     </div>
@@ -272,7 +272,7 @@ export default function RoomDetailPage({ params }: RoomPageProps) {
                       <strong style={{ fontSize: '0.88rem', color: '#fff', display: 'block', marginBottom: 6 }}>
                         Private Viewing Deck
                       </strong>
-                      <p style={{ margin: 0, fontSize: '0.82rem', color: '#b9c6d6', lineHeight: 1.5 }}>
+                      <p style={{ margin: 0, fontSize: '0.82rem', color: '#DDD8CE', lineHeight: 1.5 }}>
                         Spacious deodar timber terrace furnished with deep cushioned loungers for twilight observation.
                       </p>
                     </div>
@@ -288,7 +288,7 @@ export default function RoomDetailPage({ params }: RoomPageProps) {
                       <strong style={{ fontSize: '0.88rem', color: '#fff', display: 'block', marginBottom: 6 }}>
                         Sunset Kahwa Ritual
                       </strong>
-                      <p style={{ margin: 0, fontSize: '0.82rem', color: '#b9c6d6', lineHeight: 1.5 }}>
+                      <p style={{ margin: 0, fontSize: '0.82rem', color: '#DDD8CE', lineHeight: 1.5 }}>
                         Freshly brewed Kashmiri saffron Kahwa served during golden hour directly on your private balcony.
                       </p>
                     </div>
@@ -304,7 +304,7 @@ export default function RoomDetailPage({ params }: RoomPageProps) {
                       <strong style={{ fontSize: '0.88rem', color: '#fff', display: 'block', marginBottom: 6 }}>
                         Golden Hour Twilight
                       </strong>
-                      <p style={{ margin: 0, fontSize: '0.82rem', color: '#b9c6d6', lineHeight: 1.5 }}>
+                      <p style={{ margin: 0, fontSize: '0.82rem', color: '#DDD8CE', lineHeight: 1.5 }}>
                         Optimal viewing between 5:30 PM & 6:45 PM as reflections turn from fiery amber to evening violet.
                       </p>
                     </div>
@@ -319,10 +319,10 @@ export default function RoomDetailPage({ params }: RoomPageProps) {
                     margin: '36px 0',
                     padding: '30px',
                     borderRadius: 'var(--radius)',
-                    background: 'linear-gradient(145deg, #0e1e38 0%, #162847 100%)',
+                    background: 'linear-gradient(145deg, #142A25 0%, #293A34 100%)',
                     color: '#fff',
-                    border: '1px solid rgba(198, 168, 105, 0.35)',
-                    boxShadow: '0 12px 36px rgba(10, 22, 40, 0.18)',
+                    border: '1px solid rgba(185, 154, 98, 0.35)',
+                    boxShadow: '0 12px 36px rgba(13, 30, 26, 0.18)',
                   }}
                 >
                   <div style={{ marginBottom: 12 }}>
@@ -354,7 +354,7 @@ export default function RoomDetailPage({ params }: RoomPageProps) {
 
                   <p
                     style={{
-                      color: '#d0d8e4',
+                      color: '#DDD8CE',
                       fontSize: '0.96rem',
                       lineHeight: 1.7,
                       marginBottom: 22,
@@ -371,7 +371,7 @@ export default function RoomDetailPage({ params }: RoomPageProps) {
                         borderRadius: 'var(--radius-sm)',
                         overflow: 'hidden',
                         aspectRatio: '16/9',
-                        border: '1px solid rgba(198, 168, 105, 0.3)',
+                        border: '1px solid rgba(185, 154, 98, 0.3)',
                       }}
                     >
                       <img
@@ -381,7 +381,7 @@ export default function RoomDetailPage({ params }: RoomPageProps) {
                       />
                       <div className="room-spotlight-caption">
                         <div>
-                          <span style={{ fontSize: '0.82rem', color: '#f5f0e8', fontWeight: 600 }}>
+                          <span style={{ fontSize: '0.82rem', color: '#F5F0E7', fontWeight: 600 }}>
                             Panoramic Window Portal: Dal Lake Basin & Mountain Ridges
                           </span>
                         </div>
@@ -413,7 +413,7 @@ export default function RoomDetailPage({ params }: RoomPageProps) {
                       <strong style={{ fontSize: '0.88rem', color: '#fff', display: 'block', marginBottom: 6 }}>
                         Elevated Ridge Vantage
                       </strong>
-                      <p style={{ margin: 0, fontSize: '0.82rem', color: '#b9c6d6', lineHeight: 1.5 }}>
+                      <p style={{ margin: 0, fontSize: '0.82rem', color: '#DDD8CE', lineHeight: 1.5 }}>
                         High-altitude positioning offering expansive vistas across the entire Dal Lake valley basin.
                       </p>
                     </div>
@@ -429,7 +429,7 @@ export default function RoomDetailPage({ params }: RoomPageProps) {
                       <strong style={{ fontSize: '0.88rem', color: '#fff', display: 'block', marginBottom: 6 }}>
                         Private View Balcony
                       </strong>
-                      <p style={{ margin: 0, fontSize: '0.82rem', color: '#b9c6d6', lineHeight: 1.5 }}>
+                      <p style={{ margin: 0, fontSize: '0.82rem', color: '#DDD8CE', lineHeight: 1.5 }}>
                         Step directly from the bedroom onto a private cedar balcony gazing across the lake waters.
                       </p>
                     </div>
@@ -445,7 +445,7 @@ export default function RoomDetailPage({ params }: RoomPageProps) {
                       <strong style={{ fontSize: '0.88rem', color: '#fff', display: 'block', marginBottom: 6 }}>
                         Morning Lake Tea
                       </strong>
-                      <p style={{ margin: 0, fontSize: '0.82rem', color: '#b9c6d6', lineHeight: 1.5 }}>
+                      <p style={{ margin: 0, fontSize: '0.82rem', color: '#DDD8CE', lineHeight: 1.5 }}>
                         Enjoy artisanal coffee or traditional Kashmiri Kahwa in the comfort of your sunlit parlor.
                       </p>
                     </div>
@@ -461,7 +461,7 @@ export default function RoomDetailPage({ params }: RoomPageProps) {
                       <strong style={{ fontSize: '0.88rem', color: '#fff', display: 'block', marginBottom: 6 }}>
                         Cedar & Walnut Craft
                       </strong>
-                      <p style={{ margin: 0, fontSize: '0.82rem', color: '#b9c6d6', lineHeight: 1.5 }}>
+                      <p style={{ margin: 0, fontSize: '0.82rem', color: '#DDD8CE', lineHeight: 1.5 }}>
                         Vaulted ceilings with pine beams, artisanal walnut details, and climate-controlled underfloor heating.
                       </p>
                     </div>

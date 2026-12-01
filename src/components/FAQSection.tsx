@@ -76,7 +76,7 @@ export default function FAQSection({
                 key={faq.id}
                 className="faq-item"
                 style={{
-                  borderRadius: 16,
+                  borderRadius: 12,
                   borderColor: isOpen ? 'var(--gold)' : 'var(--line)',
                   borderLeft: isOpen ? '3px solid var(--gold)' : '1px solid var(--line)',
                   boxShadow: isOpen ? 'var(--shadow-sm)' : 'none',
@@ -85,8 +85,10 @@ export default function FAQSection({
               >
                 <button
                   type="button"
+                  id={`faq-trigger-${faq.id}`}
                   className="faq-trigger"
                   aria-expanded={isOpen}
+                  aria-controls={`faq-panel-${faq.id}`}
                   onClick={() => toggle(index)}
                 >
                   <span style={{ display: 'flex', alignItems: 'center', gap: 14, textAlign: 'left', flex: 1, minWidth: 0 }}>
@@ -113,8 +115,8 @@ export default function FAQSection({
                       width: 34,
                       height: 34,
                       borderRadius: '50%',
-                      background: isOpen ? 'rgba(198, 168, 105, 0.2)' : 'var(--beige)',
-                      border: '1px solid rgba(198, 168, 105, 0.35)',
+                      background: isOpen ? 'rgba(185, 154, 98, 0.2)' : 'var(--beige)',
+                      border: '1px solid rgba(185, 154, 98, 0.35)',
                       flexShrink: 0,
                       display: 'flex',
                       alignItems: 'center',
@@ -126,9 +128,15 @@ export default function FAQSection({
                 </button>
 
                 <AccordionContent isOpen={isOpen} className="faq-content">
-                  <p style={{ margin: 0, color: 'var(--muted)', lineHeight: 1.7, fontSize: '0.94rem', paddingLeft: 34 }}>
-                    {faq.answer}
-                  </p>
+                  <div
+                    id={`faq-panel-${faq.id}`}
+                    role="region"
+                    aria-labelledby={`faq-trigger-${faq.id}`}
+                  >
+                    <p style={{ margin: 0, color: 'var(--muted)', lineHeight: 1.7, fontSize: '0.94rem', paddingLeft: 34 }}>
+                      {faq.answer}
+                    </p>
+                  </div>
                 </AccordionContent>
               </div>
             );

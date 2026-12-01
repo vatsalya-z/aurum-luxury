@@ -6,7 +6,6 @@ import Link from 'next/link';
 import { motion, AnimatePresence, useScroll, useTransform } from 'framer-motion';
 import {
   Camera,
-  Sparkles,
   Mountain,
   Home,
   UtensilsCrossed,
@@ -346,7 +345,6 @@ export default function GalleryPageContent() {
           <FadeIn direction="up">
             <div className="gal-archive-head">
               <span className="eyebrow eyebrow-wide">
-                <Sparkles style={{ width: 13, height: 13, display: 'inline', marginRight: 6 }} />
                 Visual Sanctuary Archive
               </span>
               <h2>

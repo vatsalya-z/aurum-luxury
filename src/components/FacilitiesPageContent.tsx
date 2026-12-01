@@ -5,7 +5,6 @@ import Image, { getImageProps } from 'next/image';
 import Link from 'next/link';
 import { motion, AnimatePresence, useScroll, useTransform } from 'framer-motion';
 import {
-  Sparkles,
   Thermometer,
   UtensilsCrossed,
   Clock,
@@ -126,11 +125,11 @@ function renderAmenityIcon(iconName: string) {
     case 'coffee':
       return <Coffee {...props} />;
     case 'refrigerator':
-      return <Sparkles {...props} />;
+      return <CheckCircle2 {...props} />;
     case 'bath':
       return <Droplets {...props} />;
     case 'sparkles':
-      return <Sparkles {...props} />;
+      return <CheckCircle2 {...props} />;
     case 'wifi':
       return <Wifi {...props} />;
     case 'utensils':
@@ -561,7 +560,6 @@ export default function FacilitiesPageContent() {
           <FadeIn direction="up">
             <div className="fac-directory-head">
               <span className="eyebrow eyebrow-wide">
-                <Sparkles style={{ width: 13, height: 13, display: 'inline', marginRight: 6 }} />
                 Complete Property Directory
               </span>
               <h2>

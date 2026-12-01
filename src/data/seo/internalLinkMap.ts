@@ -188,4 +188,30 @@ export const INTERNAL_LINKS: Record<string, InternalLinkItem[]> = {
       category: 'Experiences',
     },
   ],
+  '/blog': [
+    {
+      title: 'Rooms & Luxury Chalets',
+      href: '/rooms',
+      description: 'Handcrafted timber cottages and panoramic Dal View chalets in Brein Hills.',
+      category: 'Residences',
+    },
+    {
+      title: 'Srinagar Sights & Escapes',
+      href: '/experiences',
+      description: 'Explore distances and route tips for 12 celebrated Kashmir landmarks.',
+      category: 'Experiences',
+    },
+    {
+      title: 'Dining & Amenities',
+      href: '/facilities',
+      description: 'Authentic Kashmiri Wazwan, saffron Kahwa, Wi-Fi, and 24/7 concierge care.',
+      category: 'Facilities',
+    },
+    {
+      title: 'Plan With Concierge',
+      href: '/contact',
+      description: 'Connect with our reservations desk for custom itineraries and suite rates.',
+      category: 'Information',
+    },
+  ],
 };

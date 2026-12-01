@@ -132,8 +132,6 @@ export default function Hero({ onOpenBooking }: HeroProps) {
       <motion.div
         className="hero-parallax-stage"
         style={{
-          position: 'absolute',
-          inset: '-5% 0',
           y: reducedMotion ? 0 : bgParallaxY,
           willChange: reducedMotion ? 'auto' : 'transform',
         }}
@@ -202,16 +200,7 @@ export default function Hero({ onOpenBooking }: HeroProps) {
 
       <div className="hero-overlay" aria-hidden="true" />
 
-      {/* Layered Kashmir Winter Snowfall & Subtle Himalayan Mist */}
-      <WinterEnvironment
-        intensity="hero"
-        fog={true}
-        fogPosition="horizon"
-        fogIntensity="subtle"
-        frostGlow={true}
-        fogZIndex={4}
-        snowZIndex={5}
-      />
+      <WinterEnvironment intensity="hero" fog={false} frostGlow={false} snowZIndex={5} />
 
       {/* Hero Body Content */}
       <div className="hero-body">
@@ -266,7 +255,7 @@ export default function Hero({ onOpenBooking }: HeroProps) {
                 transition={{ duration: 0.2 }}
               >
                 <Link href="/rooms" className="btn btn-gold btn-lg">
-                  <span>Explore Our Rooms</span>
+                  <span>Explore Residences</span>
                   <ArrowRight style={{ width: 16, height: 16 }} />
                 </Link>
               </motion.div>
@@ -350,6 +339,14 @@ export default function Hero({ onOpenBooking }: HeroProps) {
           })}
         </div>
       </div>
+
+      {/* Subtle Scroll Indicator (Desktop) */}
+      <a href="#about" className="hero-scroll-indicator" aria-label="Scroll to About The Aurum">
+        <span className="hero-scroll-label">Scroll</span>
+        <span className="hero-scroll-track" aria-hidden="true">
+          <span className="hero-scroll-line" />
+        </span>
+      </a>
     </section>
   );
 }

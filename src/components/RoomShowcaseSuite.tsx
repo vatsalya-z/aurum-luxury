@@ -12,7 +12,6 @@ import {
   ChevronRight,
   X,
   Check,
-  Sparkles,
   ArrowUpRight,
   Calendar,
   Images,
@@ -149,7 +148,6 @@ export default function RoomShowcaseSuite({
             {/* Top Badges */}
             <div className="rsuite-stage-top">
               <span className="rsuite-badge-pill">
-                <Sparkles style={{ width: 12, height: 12 }} />
                 <span>{statusBadge}</span>
               </span>
 

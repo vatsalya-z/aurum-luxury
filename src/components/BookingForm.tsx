@@ -278,6 +278,15 @@ _Please confirm room availability and current best promotional rates._`;
     );
   }
 
+  // ── Calculated stay nights for summary rail ──
+  const nightsCount = Math.max(
+    1,
+    Math.round(
+      (new Date(formData.checkOut).getTime() - new Date(formData.checkIn).getTime()) /
+        (1000 * 60 * 60 * 24)
+    ) || 1
+  );
+
   // ── Step transition variants ──
   const stepVariants = {
     enter: (direction: number) => ({
@@ -292,19 +301,84 @@ _Please confirm room availability and current best promotional rates._`;
   };
 
   return (
-    <form onSubmit={handleSubmit} className={`bf-premium ${isInline ? 'bf-inline' : ''}`} noValidate>
-      {/* ─── Header: Eyebrow with flank lines + Title + Subtitle ─── */}
-      {!isInline && (
-        <div className="bf-section-header">
-          <div className="bf-eyebrow-row">
-            <span className="bf-eyebrow-line" aria-hidden="true" />
-            <span className="bf-eyebrow">DIRECT RESERVATION DESK</span>
-            <span className="bf-eyebrow-line" aria-hidden="true" />
+    <form onSubmit={handleSubmit} className={`bf-premium bf-two-col ${isInline ? 'bf-inline' : ''}`} noValidate>
+      <div className="bf-layout">
+        {/* ─── Left Column (Desktop): Forest Green Residence Summary Rail ─── */}
+        <aside className="bf-summary-rail" aria-label="Selected stay summary">
+          <div className="bf-summary-media">
+            <Image
+              src={selectedRoomData.images[0]?.src || '/images/rooms/luxury-cottage-bedroom.png'}
+              alt={selectedRoomData.name}
+              width={640}
+              height={400}
+              className="bf-summary-img"
+            />
+            <div className="bf-summary-scrim" aria-hidden="true" />
+            <span className="bf-summary-cat">{selectedRoomData.category} Residence</span>
           </div>
-          <h3 className="bf-title">Reservation Inquiry</h3>
-          <p className="bf-subtitle">Book your stay with the best available rate</p>
-        </div>
-      )}
+
+          <div className="bf-summary-body">
+            <div>
+              <span className="bf-summary-kicker">Reservation Inquiry</span>
+              <h4 className="bf-summary-room">{selectedRoomData.name}</h4>
+              <p className="bf-summary-view">{selectedRoomData.view}</p>
+
+              <div className="bf-summary-facts">
+                <div className="bf-summary-fact">
+                  <span>Dates</span>
+                  <strong>
+                    {formatDisplayDate(formData.checkIn)} — {formatDisplayDate(formData.checkOut)}
+                  </strong>
+                </div>
+                <div className="bf-summary-fact">
+                  <span>Stay Length</span>
+                  <strong>
+                    {nightsCount} Night{nightsCount > 1 ? 's' : ''} · {formData.roomsCount} Room
+                    {Number(formData.roomsCount) > 1 ? 's' : ''}
+                  </strong>
+                </div>
+                <div className="bf-summary-fact">
+                  <span>Guests</span>
+                  <strong>
+                    {formData.adults} Adult{Number(formData.adults) > 1 ? 's' : ''}
+                    {Number(formData.children) > 0
+                      ? `, ${formData.children} Kid${Number(formData.children) > 1 ? 's' : ''}`
+                      : ''}
+                  </strong>
+                </div>
+                <div className="bf-summary-fact">
+                  <span>Meal Plan</span>
+                  <strong>{formData.mealPlan}</strong>
+                </div>
+              </div>
+            </div>
+
+            <div className="bf-summary-footer">
+              <p className="bf-summary-address">{HOTEL_INFO.address.full}</p>
+              <p className="bf-summary-note">
+                Submit inquiry details to connect directly with our reservations desk for verified
+                seasonal tariffs &amp; suite availability.
+              </p>
+            </div>
+          </div>
+        </aside>
+
+        {/* ─── Right Column: Interactive Booking Form Panel ─── */}
+        <div className="bf-form-panel">
+          {/* Header: Eyebrow with flank lines + Title + Subtitle */}
+          {!isInline && (
+            <div className="bf-section-header">
+              <div className="bf-eyebrow-row">
+                <span className="bf-eyebrow-line" aria-hidden="true" />
+                <span className="bf-eyebrow">DIRECT RESERVATION DESK</span>
+                <span className="bf-eyebrow-line" aria-hidden="true" />
+              </div>
+              <h3 id="booking-modal-title" className="bf-title">
+                Reservation Inquiry
+              </h3>
+              <p className="bf-subtitle">Request availability &amp; best direct seasonal tariffs</p>
+            </div>
+          )}
 
       {/* ─── Two-Step Pill Indicator ─── */}
       <div className="bf-steps" role="tablist" aria-label="Reservation steps">
@@ -697,6 +771,8 @@ _Please confirm room availability and current best promotional rates._`;
           <div className="bf-bottom-glow" aria-hidden="true" />
         </div>
       )}
+        </div>
+      </div>
     </form>
   );
 }

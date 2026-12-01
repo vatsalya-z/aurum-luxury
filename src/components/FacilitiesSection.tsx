@@ -11,7 +11,6 @@ import {
   FaCircleCheck, FaArrowRight, FaChevronDown, FaChevronUp
 } from 'react-icons/fa6';
 import { BiFridge } from 'react-icons/bi';
-import { HiSparkles } from 'react-icons/hi2';
 import { motion } from 'framer-motion';
 import { FACILITY_CATEGORIES } from '@/data/facilities';
 import FadeIn from './animations/FadeIn';
@@ -43,7 +42,7 @@ export default function FacilitiesSection({
       case 'coffee': return <FaMugHot size={size} />;
       case 'refrigerator': return <BiFridge size={18} />;
       case 'bath': return <FaShower size={size} />;
-      case 'sparkles': return <HiSparkles size={size} />;
+      case 'sparkles': return <FaCircleCheck size={size} />;
       case 'wifi': return <FaWifi size={size} />;
       case 'utensils': return <FaUtensils size={size} />;
       case 'egg-fried': return <FaEgg size={size} />;
@@ -96,7 +95,7 @@ export default function FacilitiesSection({
     <section
       id="amenities"
       className={`section-padding ${darkVariant ? 'bg-pine-luxury' : 'bg-ivory'} relative overflow-hidden`}
-      style={{ backgroundColor: darkVariant ? 'var(--navy)' : 'var(--ivory, #F8F5EF)' }}
+      style={{ backgroundColor: darkVariant ? 'var(--navy)' : 'var(--ivory, #F5F0E7)' }}
     >
       <div className="forest-pattern absolute inset-0 opacity-5 pointer-events-none" />
 
@@ -120,7 +119,7 @@ export default function FacilitiesSection({
           <h2 style={{ color: darkVariant ? '#fff' : 'var(--navy)', fontSize: 'clamp(2.2rem, 4.5vw, 3.8rem)', fontFamily: 'var(--serif)', fontWeight: 400, margin: '0 0 14px' }}>
             Exceptional <span style={{ color: 'var(--gold)', fontStyle: 'italic' }}>Comforts</span>
           </h2>
-          <p style={{ color: darkVariant ? '#c4cddc' : 'var(--muted)', maxWidth: 680, margin: '0 auto', fontSize: '1rem', lineHeight: 1.7 }}>
+          <p style={{ color: darkVariant ? '#DDD8CE' : 'var(--muted)', maxWidth: 680, margin: '0 auto', fontSize: '1rem', lineHeight: 1.7 }}>
             Curated hospitality features crafted to guarantee pure rest, authentic dining, and seamless travel in Srinagar.
           </p>
         </FadeIn>
@@ -235,7 +234,7 @@ export default function FacilitiesSection({
                   <FaArrowRight style={{ width: 14, height: 14 }} />
                 </Link>
               </motion.div>
-              <span style={{ fontSize: '0.82rem', color: darkVariant ? '#9ba8bc' : 'var(--muted)', letterSpacing: '0.04em' }}>
+              <span style={{ fontSize: '0.82rem', color: darkVariant ? '#B8BEB6' : 'var(--muted)', letterSpacing: '0.04em' }}>
                 Showing {displayedItems.length} of {allItems.length} verified amenities · Click to explore full directory
               </span>
             </div>
@@ -277,7 +276,7 @@ export default function FacilitiesSection({
                   </>
                 )}
               </motion.button>
-              <span style={{ fontSize: '0.82rem', color: darkVariant ? '#9ba8bc' : 'var(--muted)', letterSpacing: '0.04em' }}>
+              <span style={{ fontSize: '0.82rem', color: darkVariant ? '#B8BEB6' : 'var(--muted)', letterSpacing: '0.04em' }}>
                 Showing {displayedItems.length} of {baseItems.length} verified amenities
               </span>
             </div>
@@ -292,7 +291,7 @@ export default function FacilitiesSection({
               padding: '24px 28px',
               borderRadius: 'var(--radius)',
               background: darkVariant ? 'rgba(255, 255, 255, 0.05)' : '#fff',
-              border: darkVariant ? '1px solid rgba(255, 255, 255, 0.1)' : '1px solid rgba(201, 164, 92, 0.28)',
+              border: darkVariant ? '1px solid rgba(255, 255, 255, 0.1)' : '1px solid rgba(185, 154, 98, 0.28)',
               boxShadow: 'var(--shadow)',
               display: 'flex',
               alignItems: 'center',
@@ -305,7 +304,7 @@ export default function FacilitiesSection({
               <strong style={{ color: darkVariant ? '#fff' : 'var(--navy)', display: 'block', fontSize: '1.05rem', marginBottom: 4 }}>
                 Custom Travel or Dining Requirements?
               </strong>
-              <span style={{ fontSize: '0.9rem', color: darkVariant ? '#b9c2d3' : 'var(--muted)' }}>
+              <span style={{ fontSize: '0.9rem', color: darkVariant ? '#DDD8CE' : 'var(--muted)' }}>
                 Our 24-hour concierge desk assists with private Shikara rides, Srinagar airport transfers, and customized wazwan menus.
               </span>
             </div>

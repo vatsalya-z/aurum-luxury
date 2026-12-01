@@ -26,7 +26,7 @@ export default function LocationSection() {
             <h2 style={{ color: '#fff', fontSize: 'clamp(2.2rem, 4vw, 3.2rem)', marginBottom: 12 }}>
               Plan Your <span className="italic font-medium text-gold">Escape</span>
             </h2>
-            <p style={{ color: '#c4cddc', fontSize: '1rem', margin: '0 auto', maxWidth: 580, lineHeight: 1.6 }}>
+            <p style={{ color: '#DDD8CE', fontSize: '1rem', margin: '0 auto', maxWidth: 580, lineHeight: 1.6 }}>
               Our dedicated reservations team in Brein Hills is available around the clock to help tailor
               your stay, coordinate airport transfers, and verify seasonal availability.
             </p>
@@ -79,7 +79,7 @@ export default function LocationSection() {
                 <h3 style={{ color: '#fff', fontSize: '1.35rem', marginTop: 2, marginBottom: 2 }}>
                   Contact Information
                 </h3>
-                <p style={{ color: '#c4cddc', fontSize: '0.84rem', margin: 0 }}>
+                <p style={{ color: '#DDD8CE', fontSize: '0.84rem', margin: 0 }}>
                   Direct assistance for room availability, airport pickups & itineraries.
                 </p>
               </div>
@@ -109,7 +109,7 @@ export default function LocationSection() {
                       <p style={{ color: 'var(--gold-soft)', fontSize: '0.9rem', margin: 0, fontWeight: 600 }}>
                         <a href={`tel:${HOTEL_INFO.contact.phone}`}>{HOTEL_INFO.contact.phoneDisplay}</a>
                       </p>
-                      <span style={{ fontSize: '0.75rem', color: '#8c97ab' }}>Daily assistance 24/7</span>
+                      <span style={{ fontSize: '0.75rem', color: '#B8BEB6' }}>Daily assistance 24/7</span>
                     </div>
                   </motion.div>
 
@@ -128,7 +128,7 @@ export default function LocationSection() {
                       <p style={{ color: 'var(--gold-soft)', fontSize: '0.9rem', margin: 0 }}>
                         <a href={`mailto:${HOTEL_INFO.contact.email}`}>{HOTEL_INFO.contact.email}</a>
                       </p>
-                      <span style={{ fontSize: '0.75rem', color: '#8c97ab' }}>Responses within 2 hours</span>
+                      <span style={{ fontSize: '0.75rem', color: '#B8BEB6' }}>Responses within 2 hours</span>
                     </div>
                   </motion.div>
 
@@ -144,7 +144,7 @@ export default function LocationSection() {
                     </div>
                     <div>
                       <h4 style={{ color: '#fff', fontSize: '1rem', marginBottom: 2 }}>Visit Us</h4>
-                      <p style={{ color: '#c4cddc', fontSize: '0.88rem', margin: 0, lineHeight: 1.4 }}>
+                      <p style={{ color: '#DDD8CE', fontSize: '0.88rem', margin: 0, lineHeight: 1.4 }}>
                         {HOTEL_INFO.address.full}
                       </p>
                       <span style={{ fontSize: '0.75rem', color: 'var(--gold)' }}>Check-in: 2:00 PM · Check-out: 12:00 PM</span>

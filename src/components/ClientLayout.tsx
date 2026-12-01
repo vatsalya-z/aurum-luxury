@@ -8,6 +8,7 @@ import FloatingActions from './FloatingActions';
 import FloatingBookingBar from './FloatingBookingBar';
 import MobileStickyBar from './MobileStickyBar';
 import PageTransition from './animations/PageTransition';
+import GsapScrollEffects from './animations/GsapScrollEffects';
 
 export interface BookingOptions {
   roomName?: string;
@@ -55,6 +56,7 @@ export default function ClientLayout({ children }: { children: React.ReactNode }
 
   return (
     <BookingContext.Provider value={{ openBooking, closeBooking }}>
+      <GsapScrollEffects />
       <Header onOpenBooking={(roomName) => openBooking(roomName)} />
       <main id="main-content">
         <PageTransition>{children}</PageTransition>

@@ -58,7 +58,7 @@ export default function RelatedPages({
                     justifyContent: 'space-between',
                     padding: '24px 22px',
                     background: '#ffffff',
-                    border: '1px solid rgba(198, 168, 105, 0.28)',
+                    border: '1px solid rgba(185, 154, 98, 0.28)',
                     borderTop: '3px solid var(--gold)',
                     borderRadius: 16,
                     boxShadow: 'var(--shadow)',

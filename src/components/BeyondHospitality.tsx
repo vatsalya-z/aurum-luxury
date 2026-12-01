@@ -2,7 +2,7 @@
 
 import React from 'react';
 import Link from 'next/link';
-import { ArrowRight, Utensils, Compass } from 'lucide-react';
+import { ArrowRight, Utensils, Compass, Mountain } from 'lucide-react';
 import { motion } from 'framer-motion';
 import FadeIn from './animations/FadeIn';
 import { useReducedMotion } from '@/hooks/useReducedMotion';
@@ -16,27 +16,16 @@ export default function BeyondHospitality() {
     <section id="experience" className="beyond-editorial-section relative overflow-hidden">
       {/* Full-Bleed Panoramic Dal Lake Background */}
       <div className="beyond-bg-media" aria-hidden="true">
-        <motion.img
+        <img
           src="/images/destinations/dal-lake-shikara.jpg"
           alt="Shikara gliding across Dal Lake at golden hour in Srinagar"
           loading="lazy"
-          initial={reducedMotion ? false : { scale: 1.04 }}
-          whileInView={reducedMotion ? undefined : { scale: 1 }}
-          viewport={{ once: true }}
-          transition={{ duration: 1.4, ease: luxuryEase }}
+          data-gsap="parallax"
         />
         <div className="beyond-bg-scrim" />
       </div>
 
-      {/* Subtle Kashmir Winter Snowfall & Lake Mist */}
-      <WinterEnvironment
-        intensity="subtle"
-        fog={true}
-        fogPosition="bottom"
-        fogIntensity="subtle"
-        fogZIndex={3}
-        snowZIndex={4}
-      />
+      <WinterEnvironment intensity="subtle" fog={false} snowZIndex={4} />
 
       <div className="container relative" style={{ zIndex: 10 }}>
         <div className="beyond-editorial-layout">
@@ -44,53 +33,53 @@ export default function BeyondHospitality() {
           <FadeIn direction="up" className="beyond-editorial-copy">
             <span className="eyebrow eyebrow-wide">Curated Living</span>
             <h2>
-              Beyond <span className="italic font-medium text-gold">Hospitality</span>
+              Curated <span className="italic font-medium text-gold">Experiences</span>
             </h2>
+            <div className="beyond-gold-rule" data-gsap="gold-line" aria-hidden="true" />
             <p className="beyond-lead">
-              Curated experiences that let you live the true spirit of Kashmir.
+              Thoughtfully arranged moments that let you live the quiet spirit of Kashmir.
             </p>
             <p className="beyond-subcopy">
-              A stay at The Aurum extends far beyond refined accommodations. Immerse yourself in authentic Kashmiri
-              culinary traditions and curated valley expeditions designed to evoke wonder.
+              A stay at The Aurum extends far beyond refined suites. Savour royal Kashmiri Wazwan inside
+              our timber dining hall, glide across Dal Lake at dawn, or ascend forested Zabarwan ridges
+              with private concierge logistics.
             </p>
-            <div style={{ marginTop: 28 }}>
-              <motion.div
-                whileHover={reducedMotion ? {} : { scale: 1.03 }}
-                whileTap={reducedMotion ? {} : { scale: 0.97 }}
-                style={{ display: 'inline-block' }}
-              >
-                <Link href="/experiences" className="btn btn-gold">
-                  <span>Explore Experiences</span>
-                  <ArrowRight style={{ width: 15, height: 15 }} />
-                </Link>
-              </motion.div>
+            <div style={{ marginTop: 28, display: 'flex', gap: 12, flexWrap: 'wrap' }}>
+              <Link href="/experiences" className="btn btn-gold">
+                <span>Explore Experiences</span>
+                <ArrowRight style={{ width: 15, height: 15 }} />
+              </Link>
+              <Link href="/blog" className="btn btn-line-white">
+                <span>Explore Blog</span>
+                <ArrowRight style={{ width: 15, height: 15 }} />
+              </Link>
             </div>
           </FadeIn>
 
-          {/* Right Curated Pillar Cards (Preserving Dining & Valley Excursions Links) */}
-          <div className="beyond-pillars-stack">
-            <FadeIn direction="up" delay={0.1}>
+          {/* Right Curated Pillar Stack (Dining, Dal Lake Shikara, Mountain Excursions) */}
+          <div className="beyond-pillars-stack" data-gsap="stagger-group">
+            <div data-gsap="stagger-item">
               <motion.div
                 className="beyond-pillar-glass"
                 whileHover={reducedMotion ? {} : { y: -4 }}
                 transition={{ duration: 0.3, ease: luxuryEase }}
               >
-                <div className="beyond-pillar-thumb">
+                <div className="beyond-pillar-thumb" data-gsap="reveal-image">
                   <img
-                    src="/images/facilities/dining-hall-wazwan.png"
-                    alt="Wazwan Dining Hall at The Aurum Srinagar"
+                    src="/images/facilities/royal-wazwan-trami-dining.jpg"
+                    alt="Royal Kashmiri Wazwan and saffron Samovar Kahwa served at The Aurum Srinagar"
                     loading="lazy"
                   />
                 </div>
                 <div className="beyond-pillar-body">
                   <span className="beyond-pillar-tag">
                     <Utensils style={{ width: 12, height: 12 }} />
-                    <span>Culinary Experience</span>
+                    <span>Culinary Heritage</span>
                   </span>
-                  <h3>Wazwan &amp; Alpine Dining</h3>
+                  <h3>Kashmiri Wazwan &amp; Alpine Dining</h3>
                   <p>
-                    From fragrant traditional Rogan Josh and Gushtaba to continental breakfast spreads,
-                    our dining hall celebrates Kashmiri heritage.
+                    From fragrant Rogan Josh, Rista, and pure veg specialties to freshly brewed saffron
+                    Kahwa under our carved Khatamband dining ceiling.
                   </p>
                   <Link href="/facilities" className="beyond-pillar-link">
                     <span>Explore Dining</span>
@@ -98,15 +87,15 @@ export default function BeyondHospitality() {
                   </Link>
                 </div>
               </motion.div>
-            </FadeIn>
+            </div>
 
-            <FadeIn direction="up" delay={0.2}>
+            <div data-gsap="stagger-item">
               <motion.div
                 className="beyond-pillar-glass"
                 whileHover={reducedMotion ? {} : { y: -4 }}
                 transition={{ duration: 0.3, ease: luxuryEase }}
               >
-                <div className="beyond-pillar-thumb">
+                <div className="beyond-pillar-thumb" data-gsap="reveal-image">
                   <img
                     src="/images/gallery/dal-lake-panoramic-shikara-view.jpg"
                     alt="Dal Lake panoramic shikara view near Brein Hills Srinagar"
@@ -116,12 +105,12 @@ export default function BeyondHospitality() {
                 <div className="beyond-pillar-body">
                   <span className="beyond-pillar-tag">
                     <Compass style={{ width: 12, height: 12 }} />
-                    <span>Valley Expeditions</span>
+                    <span>Dal Lake &amp; Sightseeing</span>
                   </span>
-                  <h3>Srinagar &amp; Dal Lake Excursions</h3>
+                  <h3>Shikara Cruises &amp; Imperial Gardens</h3>
                   <p>
-                    Glide across Dal Lake on a handcrafted Shikara at sunset, explore Mughal Gardens,
-                    or wander through tulip terraces minutes away.
+                    Sunrise Shikara rides past floating flower markets and scenic loops through Nishat
+                    Bagh, Shalimar, Tulip Garden, and Pari Mahal.
                   </p>
                   <Link href="/experiences" className="beyond-pillar-link">
                     <span>Discover Sights</span>
@@ -129,7 +118,38 @@ export default function BeyondHospitality() {
                   </Link>
                 </div>
               </motion.div>
-            </FadeIn>
+            </div>
+
+            <div data-gsap="stagger-item">
+              <motion.div
+                className="beyond-pillar-glass"
+                whileHover={reducedMotion ? {} : { y: -4 }}
+                transition={{ duration: 0.3, ease: luxuryEase }}
+              >
+                <div className="beyond-pillar-thumb" data-gsap="reveal-image">
+                  <img
+                    src="/images/gallery/aurum-sunset-deck-srinagar-panorama.jpg"
+                    alt="Open-air sunset terrace and Himalayan valley excursions from Brein Hills"
+                    loading="lazy"
+                  />
+                </div>
+                <div className="beyond-pillar-body">
+                  <span className="beyond-pillar-tag">
+                    <Mountain style={{ width: 12, height: 12 }} />
+                    <span>Mountain Excursions</span>
+                  </span>
+                  <h3>Valley Drives &amp; Sunset Hospitality</h3>
+                  <p>
+                    Chauffeured trips to Gulmarg Gondola, Sonamarg glaciers, and Zabarwan trails—anchored
+                    by serene twilight warmth back at Brein Hills.
+                  </p>
+                  <Link href="/blog" className="beyond-pillar-link">
+                    <span>Activity Guides</span>
+                    <ArrowRight style={{ width: 14, height: 14 }} />
+                  </Link>
+                </div>
+              </motion.div>
+            </div>
           </div>
         </div>
       </div>

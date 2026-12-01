@@ -39,8 +39,8 @@ export default function HomePageClient() {
       {/* 6. Exceptional Comforts (Verified Facilities Grid) */}
       <FacilitiesSection darkVariant={false} showFilters={false} redirectToFacilities={true} />
 
-      {/* 7. Capturing Memories (Photo Gallery with Lightbox) */}
-      <Gallery showFilters={false} redirectToGallery={true} />
+      {/* 7. Capturing Memories (Asymmetric Masonry Gallery with Filters & Lightbox) */}
+      <Gallery showFilters={true} initialLimit={6} redirectToGallery={true} />
 
       {/* 8. Destination / Srinagar Escapes (Experiences & Attractions) */}
       <Experiences showImages={true} layout="carousel-mobile" />

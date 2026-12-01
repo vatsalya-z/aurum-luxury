@@ -58,7 +58,7 @@ export default function NotFound() {
           borderTop: '1px solid rgba(255, 255, 255, 0.16)',
           paddingTop: 18,
           fontSize: '0.88rem',
-          color: '#cbd5e1',
+          color: '#DDD8CE',
           width: '100%',
           maxWidth: 520,
         }}
