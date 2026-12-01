@@ -44,7 +44,7 @@ export default function BeyondHospitality() {
               our timber dining hall, glide across Dal Lake at dawn, or ascend forested Zabarwan ridges
               with private concierge logistics.
             </p>
-            <div style={{ marginTop: 28, display: 'flex', gap: 12, flexWrap: 'wrap' }}>
+            <div className="beyond-actions">
               <Link href="/experiences" className="btn btn-gold">
                 <span>Explore Experiences</span>
                 <ArrowRight style={{ width: 15, height: 15 }} />

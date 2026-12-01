@@ -14570,3 +14570,52 @@ select.bf-input option {
   pointer-events: none;
   z-index: 95;
 }
+
+/* Beyond Hospitality Dual CTA Alignment (Equal Size on Desktop & Mobile) */
+.beyond-actions {
+  display: inline-grid;
+  grid-template-columns: repeat(2, minmax(220px, 1fr));
+  gap: 12px;
+  margin-top: 28px;
+}
+
+.beyond-actions .btn {
+  width: 100%;
+  justify-content: center;
+}
+
+@media (max-width: 768px) {
+  .beyond-editorial-copy {
+    text-align: center;
+  }
+
+  .beyond-gold-rule {
+    margin: 0 auto 16px;
+  }
+
+  .beyond-subcopy {
+    margin: 0 auto;
+  }
+
+  .beyond-actions {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 10px !important;
+    width: 100%;
+    max-width: 360px;
+    margin: 22px auto 0 !important;
+  }
+
+  .beyond-actions .btn {
+    width: 100% !important;
+    min-width: 0 !important;
+    min-height: 42px !important;
+    height: 42px !important;
+    padding: 0 8px !important;
+    font-size: 0.62rem !important;
+    letter-spacing: 0.06em !important;
+    border-radius: 6px !important;
+    white-space: nowrap !important;
+    justify-content: center !important;
+  }
+}
