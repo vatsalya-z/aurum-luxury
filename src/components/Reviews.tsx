@@ -755,7 +755,7 @@ export default function Reviews() {
         }
 
         .featured-pill-tag {
-          font-size: 0.68rem;
+          font-size: 0.75rem;
           text-transform: uppercase;
           letter-spacing: 0.1em;
           background: rgba(185, 154, 98, 0.22);
@@ -836,7 +836,7 @@ export default function Reviews() {
         }
 
         .verified-stay-pill {
-          font-size: 0.7rem;
+          font-size: 0.75rem;
           font-weight: 600;
           letter-spacing: 0.04em;
           padding: 2px 8px;

@@ -106,7 +106,7 @@ export default function FacilitiesSection({
             className="eyebrow eyebrow-wide"
             style={{
               color: 'var(--gold)',
-              letterSpacing: '0.3em',
+              letterSpacing: '0.14em',
               textTransform: 'uppercase',
               fontSize: '0.8rem',
               fontWeight: 600,

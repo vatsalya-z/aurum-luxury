@@ -218,7 +218,7 @@ export default function Header({ onOpenBooking }: HeaderProps) {
                     </strong>
                     <span
                       style={{
-                        fontSize: '0.66rem',
+                        fontSize: '0.75rem',
                         fontWeight: 700,
                         padding: '2px 8px',
                         borderRadius: 999,
@@ -271,7 +271,7 @@ export default function Header({ onOpenBooking }: HeaderProps) {
                           <strong style={{ display: 'block', fontSize: '0.96rem', fontFamily: 'var(--serif)', fontWeight: 600, color: '#fff' }}>
                             {item.name}
                           </strong>
-                          <span style={{ display: 'block', fontSize: '0.74rem', color: '#B8BEB6' }}>
+                          <span style={{ display: 'block', fontSize: '0.75rem', color: '#B8BEB6' }}>
                             {item.sub}
                           </span>
                         </div>

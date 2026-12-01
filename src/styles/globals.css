@@ -52,6 +52,16 @@
   --shadow: 0 16px 40px rgba(20, 42, 37, 0.08);
   --shadow-lg: 0 28px 72px rgba(13, 30, 26, 0.16);
   --shadow-float: 0 24px 72px -24px rgba(13, 30, 26, 0.38);
+
+  /* Google Material Design 3 & Lighthouse Legible Type Scale (>= 12px floor) */
+  --type-display: clamp(2.25rem, 5vw, 3.75rem);
+  --type-h2: clamp(1.75rem, 3.5vw, 2.75rem);
+  --type-h3: clamp(1.25rem, 2vw, 1.625rem);
+  --type-h4: 1.125rem;
+  --type-body: 1rem;
+  --type-body-sm: 0.875rem;
+  --type-label: 0.8125rem;
+  --type-caption: 0.75rem;
 }
 
 *,
@@ -64,9 +74,13 @@
 
 html {
   font-family: var(--sans);
+  font-size: 16px;
   color: var(--char);
   background-color: var(--white);
-  line-height: 1.6;
+  line-height: 1.65;
+  text-rendering: optimizeLegibility;
+  font-kerning: normal;
+  font-optical-sizing: auto;
   scroll-behavior: smooth;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
@@ -82,6 +96,10 @@ body {
   max-width: 100vw;
   background-color: var(--white);
   color: var(--char);
+  font-size: var(--type-body);
+  font-weight: 400;
+  line-height: 1.65;
+  letter-spacing: 0.005em;
   overscroll-behavior-y: none;
 }
 
@@ -113,11 +131,12 @@ input,
 select,
 textarea {
   font-family: inherit;
-  font-size: 0.95rem;
+  font-size: 1rem;
+  line-height: 1.5;
 }
 
 /* ==========================================================
-   TYPOGRAPHY - SHAWINN HIERARCHY
+   TYPOGRAPHY - GOOGLE MATERIAL DESIGN 3 & EDITORIAL HIERARCHY
    ========================================================== */
 h1,
 h2,
@@ -127,37 +146,42 @@ h5,
 h6 {
   font-family: var(--serif);
   color: var(--forest);
-  font-weight: 500;
-  line-height: 1.15;
-  letter-spacing: -0.02em;
+  font-weight: 600;
+  line-height: 1.18;
+  letter-spacing: -0.015em;
+  text-wrap: balance;
 }
 
 h1 {
-  font-size: clamp(2.85rem, 6.4vw, 5.4rem);
-  line-height: 1.02;
-  letter-spacing: -0.025em;
-}
-
-h2 {
-  font-size: clamp(2.15rem, 4.6vw, 3.85rem);
-  line-height: 1.08;
+  font-size: var(--type-display);
+  line-height: 1.12;
   letter-spacing: -0.02em;
 }
 
+h2 {
+  font-size: var(--type-h2);
+  line-height: 1.18;
+  letter-spacing: -0.015em;
+}
+
 h3 {
-  font-size: clamp(1.38rem, 2.5vw, 2.05rem);
-  line-height: 1.2;
+  font-size: var(--type-h3);
+  line-height: 1.28;
+  letter-spacing: -0.01em;
 }
 
 h4 {
-  font-size: 1.25rem;
-  letter-spacing: -0.01em;
+  font-size: var(--type-h4);
+  line-height: 1.35;
+  letter-spacing: -0.005em;
 }
 
 p {
   color: var(--muted);
-  font-size: 1.05rem;
-  line-height: 1.75;
+  font-size: var(--type-body);
+  font-weight: 400;
+  line-height: 1.65;
+  text-wrap: pretty;
 }
 
 .font-serif {
@@ -189,16 +213,17 @@ p {
 
 .eyebrow {
   display: inline-block;
-  font-size: 0.72rem;
-  font-weight: 800;
-  letter-spacing: 0.45em;
+  font-size: var(--type-caption);
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  line-height: 1.4;
   text-transform: uppercase;
   color: var(--gold);
-  margin-bottom: 16px;
+  margin-bottom: 14px;
 }
 
 .eyebrow-wide {
-  letter-spacing: 0.65em;
+  letter-spacing: 0.16em;
 }
 
 /* Head Centered */
@@ -213,8 +238,9 @@ p {
 }
 
 .head p {
-  font-size: 1.15rem;
-  font-weight: 300;
+  font-size: 1.0625rem;
+  font-weight: 400;
+  line-height: 1.65;
 }
 
 .head.start {
@@ -351,7 +377,7 @@ p {
 }
 
 .section-divider-ornament {
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   color: var(--gold);
   line-height: 1;
   opacity: 0.85;
@@ -367,9 +393,9 @@ p {
   gap: 0.6em;
   padding: 0.92rem 2.15rem;
   font-family: var(--sans);
-  font-size: 0.76rem;
+  font-size: var(--type-label);
   font-weight: 600;
-  letter-spacing: 0.22em;
+  letter-spacing: 0.1em;
   text-transform: uppercase;
   border-radius: 6px;
   border: 1px solid transparent;
@@ -500,16 +526,16 @@ p {
 
 .btn-sm {
   padding: 0.65rem 1.4rem;
-  font-size: 0.7rem;
-  letter-spacing: 0.18em;
+  font-size: var(--type-caption);
+  letter-spacing: 0.09em;
   border-radius: 5px;
   min-height: 40px;
 }
 
 .btn-lg {
   padding: 1.1rem 2.5rem;
-  font-size: 0.8rem;
-  letter-spacing: 0.24em;
+  font-size: var(--type-body-sm);
+  letter-spacing: 0.11em;
   border-radius: 6px;
   min-height: 52px;
 }
@@ -658,8 +684,8 @@ p {
 
 .brand-sub {
   font-family: var(--sans);
-  font-size: 0.63rem;
-  letter-spacing: 0.36em;
+  font-size: 0.75rem;
+  letter-spacing: 0.14em;
   text-transform: uppercase;
   color: var(--gold-soft);
   font-weight: 600;
@@ -675,9 +701,9 @@ p {
 
 .nav-link {
   font-family: var(--sans);
-  font-size: 0.72rem;
+  font-size: var(--type-label);
   text-transform: uppercase;
-  letter-spacing: 0.2em;
+  letter-spacing: 0.12em;
   font-weight: 500;
   color: rgba(245, 240, 231, 0.86);
   position: relative;
@@ -883,8 +909,8 @@ p {
   }
 
   .brand-sub {
-    font-size: 0.56rem;
-    letter-spacing: 0.28em;
+    font-size: 0.75rem;
+    letter-spacing: 0.14em;
   }
 
   .nav-back-btn {
@@ -1298,7 +1324,7 @@ p {
   }
 
   .hero-body .eyebrow {
-    font-size: 0.58rem !important;
+    font-size: 0.75rem !important;
     letter-spacing: 0.2em !important;
     margin-bottom: 6px !important;
   }
@@ -1314,7 +1340,7 @@ p {
 
   .hero-actions .btn {
     padding: 0.58rem 0.95rem !important;
-    font-size: 0.72rem !important;
+    font-size: 0.75rem !important;
     letter-spacing: 0.08em !important;
     flex: 1 1 0 !important;
     min-width: 0 !important;
@@ -1437,7 +1463,7 @@ p {
 
 .page-hero-content .breadcrumbs,
 .page-hero-inner .breadcrumbs {
-  font-size: 0.66rem;
+  font-size: 0.75rem;
   letter-spacing: 0.14em;
   margin-bottom: 5px;
 }
@@ -1445,7 +1471,7 @@ p {
 .page-hero-content .eyebrow,
 .page-hero-inner .eyebrow,
 .page-hero-eyebrow {
-  font-size: 0.64rem;
+  font-size: 0.75rem;
   letter-spacing: 0.22em;
   margin-bottom: 5px;
 }
@@ -1458,7 +1484,7 @@ p {
   background: rgba(185, 154, 98, 0.2);
   border: 1px solid rgba(185, 154, 98, 0.55);
   color: #E8DFD0;
-  font-size: 0.68rem;
+  font-size: 0.75rem;
   letter-spacing: 0.14em;
   text-transform: uppercase;
   font-weight: 700;
@@ -1492,7 +1518,7 @@ p {
   height: 38px;
   min-height: 38px;
   padding: 0 20px;
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   letter-spacing: 0.11em;
 }
 
@@ -1553,14 +1579,14 @@ p {
   }
 
   .page-hero-content .breadcrumbs {
-    font-size: 0.58rem;
+    font-size: 0.75rem;
     letter-spacing: 0.11em;
     margin-bottom: 3px;
   }
 
   .page-hero-content .eyebrow,
   .page-hero-eyebrow {
-    font-size: 0.54rem !important;
+    font-size: 0.75rem !important;
     letter-spacing: 0.18em !important;
     margin-bottom: 3px !important;
   }
@@ -1586,7 +1612,7 @@ p {
     height: 34px;
     min-height: 34px;
     padding: 0 16px;
-    font-size: 0.66rem;
+    font-size: 0.75rem;
     letter-spacing: 0.09em;
   }
 }
@@ -1655,7 +1681,7 @@ p {
 }
 
 .bar-dest-eyebrow {
-  font-size: 0.6rem;
+  font-size: 0.75rem;
   font-weight: 800;
   text-transform: uppercase;
   letter-spacing: 0.24em;
@@ -1714,7 +1740,7 @@ p {
 
 .bar-input-group label {
   display: block;
-  font-size: 0.6rem !important;
+  font-size: 0.75rem !important;
   text-transform: uppercase;
   letter-spacing: 0.14em;
   color: var(--gold-dark);
@@ -1801,7 +1827,7 @@ p {
   }
 
   .bar-input-group label {
-    font-size: 0.62rem !important;
+    font-size: 0.75rem !important;
     letter-spacing: 0.12em;
   }
 
@@ -2025,7 +2051,7 @@ p {
 }
 
 .about-story-plaque-eyebrow {
-  font-size: 0.66rem;
+  font-size: 0.75rem;
   letter-spacing: 0.2em;
   text-transform: uppercase;
   color: var(--gold-soft);
@@ -2033,7 +2059,7 @@ p {
 }
 
 .about-story-plaque-tag {
-  font-size: 0.64rem;
+  font-size: 0.75rem;
   letter-spacing: 0.1em;
   text-transform: uppercase;
   color: var(--gold-soft);
@@ -2086,12 +2112,12 @@ p {
   }
 
   .about-story-plaque-eyebrow {
-    font-size: 0.58rem;
+    font-size: 0.75rem;
     letter-spacing: 0.16em;
   }
 
   .about-story-plaque-tag {
-    font-size: 0.56rem;
+    font-size: 0.75rem;
     padding: 2px 8px;
   }
 
@@ -2214,7 +2240,7 @@ p {
   background: rgba(20, 42, 37, 0.9);
   color: var(--gold-soft);
   border: 1px solid rgba(185, 154, 98, 0.35);
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 0.16em;
   text-transform: uppercase;
@@ -2427,7 +2453,7 @@ p {
 
 .about-media-caption span {
   display: block;
-  font-size: 0.68rem;
+  font-size: 0.75rem;
   letter-spacing: 0.22em;
   text-transform: uppercase;
   color: var(--gold-soft);
@@ -2551,7 +2577,7 @@ p {
   color: var(--gold-soft) !important;
   border-radius: 999px !important;
   padding: 5px 12px !important;
-  font-size: 0.64rem !important;
+  font-size: 0.75rem !important;
   letter-spacing: 0.16em !important;
 }
 
@@ -2574,7 +2600,7 @@ p {
   -webkit-backdrop-filter: blur(8px);
   border: 1px solid rgba(255, 255, 255, 0.16);
   color: #F5F0E7;
-  font-size: 0.68rem;
+  font-size: 0.75rem;
   font-weight: 600;
   letter-spacing: 0.06em;
   padding: 4px 10px;
@@ -2596,7 +2622,7 @@ p {
   border-radius: 999px;
   background: rgba(185, 154, 98, 0.1);
   border: 1px solid rgba(185, 154, 98, 0.28);
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   font-weight: 500;
   color: var(--navy);
 }
@@ -2686,7 +2712,7 @@ p {
   display: flex;
   align-items: center;
   gap: 6px;
-  font-size: 0.68rem;
+  font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 0.18em;
   text-transform: uppercase;
@@ -2735,7 +2761,7 @@ p {
 }
 
 .room-card-details-link {
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   font-weight: 600;
   letter-spacing: 0.12em;
   text-transform: uppercase;
@@ -2860,7 +2886,7 @@ p {
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  font-size: 0.68rem;
+  font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 0.18em;
   text-transform: uppercase;
@@ -2886,7 +2912,7 @@ p {
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  font-size: 0.74rem;
+  font-size: 0.75rem;
   font-weight: 600;
   letter-spacing: 0.14em;
   text-transform: uppercase;
@@ -3555,7 +3581,7 @@ p {
 
 .cta .eyebrow {
   display: inline-block;
-  font-size: 0.64rem;
+  font-size: 0.75rem;
   letter-spacing: 0.2em;
   margin-bottom: 6px;
 }
@@ -3613,7 +3639,7 @@ p {
   }
 
   .cta .eyebrow {
-    font-size: 0.52rem;
+    font-size: 0.75rem;
     letter-spacing: 0.15em;
     margin-bottom: 4px;
   }
@@ -3625,7 +3651,7 @@ p {
   }
 
   .cta p {
-    font-size: 0.74rem;
+    font-size: 0.75rem;
     line-height: 1.35;
     max-width: 330px;
     margin: 0 auto 12px;
@@ -3646,7 +3672,7 @@ p {
   .cta .actions .btn-lg {
     min-height: 40px !important;
     padding: 8px 10px !important;
-    font-size: 0.66rem !important;
+    font-size: 0.75rem !important;
     letter-spacing: 0.06em !important;
     border-radius: 10px !important;
   }
@@ -3962,7 +3988,7 @@ p {
 }
 
 .form-group label {
-  font-size: 0.74rem;
+  font-size: 0.75rem;
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.08em;
@@ -4154,7 +4180,7 @@ p {
   -webkit-backdrop-filter: blur(8px);
   border: 1px solid rgba(185, 154, 98, 0.48);
   color: var(--gold-soft);
-  font-size: 0.62rem;
+  font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 0.14em;
   text-transform: uppercase;
@@ -4202,7 +4228,7 @@ p {
   -webkit-backdrop-filter: blur(8px);
   border: 1px solid rgba(255, 255, 255, 0.22);
   color: #ffffff;
-  font-size: 0.7rem;
+  font-size: 0.75rem;
   font-weight: 600;
 }
 
@@ -4280,7 +4306,7 @@ p {
 }
 
 .exp-escape-hl-kicker {
-  font-size: 0.56rem;
+  font-size: 0.75rem;
   font-weight: 800;
   letter-spacing: 0.16em;
   text-transform: uppercase;
@@ -4315,7 +4341,7 @@ p {
   min-height: 40px !important;
   height: 40px !important;
   padding: 0 12px !important;
-  font-size: 0.7rem !important;
+  font-size: 0.75rem !important;
 }
 
 /* Bottom Concierge Banner */
@@ -4341,7 +4367,7 @@ p {
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  font-size: 0.64rem;
+  font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 0.18em;
   text-transform: uppercase;
@@ -4407,7 +4433,7 @@ p {
   }
 
   .exp-escape-hl-text {
-    font-size: 0.74rem;
+    font-size: 0.75rem;
     line-height: 1.35;
   }
 
@@ -4419,7 +4445,7 @@ p {
   .exp-escape-actions .btn {
     min-height: 38px !important;
     height: 38px !important;
-    font-size: 0.66rem !important;
+    font-size: 0.75rem !important;
   }
 
   .exp-escape-concierge {
@@ -4459,7 +4485,7 @@ p {
   color: var(--gold);
   border: 1px solid rgba(185, 154, 98, 0.4);
   padding: 5px 12px;
-  font-size: 0.7rem;
+  font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 0.15em;
   text-transform: uppercase;
@@ -4587,7 +4613,7 @@ p {
   }
 
   .mobile-sticky-ornament {
-    font-size: 0.5rem;
+    font-size: 0.75rem;
     color: #B99A62;
     line-height: 1;
     opacity: 0.85;
@@ -4595,7 +4621,7 @@ p {
 
   .mobile-sticky-micro-text {
     font-family: var(--sans);
-    font-size: 0.58rem;
+    font-size: 0.75rem;
     font-weight: 700;
     letter-spacing: 3px;
     text-transform: uppercase;
@@ -4747,7 +4773,7 @@ p {
     height: 46px;
     padding: 0 12px;
     gap: 6px;
-    font-size: 0.71rem;
+    font-size: 0.75rem;
     letter-spacing: 0.09em;
   }
 
@@ -4768,7 +4794,7 @@ p {
   }
 
   .mobile-sticky-micro-text {
-    font-size: 0.53rem;
+    font-size: 0.75rem;
     letter-spacing: 2.2px;
   }
 
@@ -4780,7 +4806,7 @@ p {
     height: 42px;
     padding: 0 10px;
     gap: 5px;
-    font-size: 0.65rem;
+    font-size: 0.75rem;
     letter-spacing: 0.06em;
   }
 
@@ -4878,7 +4904,7 @@ p {
 }
 
 .room-booking-eyebrow {
-  font-size: 0.74rem;
+  font-size: 0.75rem;
   letter-spacing: 0.12em;
   text-transform: uppercase;
   color: var(--gold-dark);
@@ -5059,7 +5085,7 @@ p {
 }
 
 .philosophy-tagline {
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   letter-spacing: 0.18em;
   text-transform: uppercase;
   color: var(--gold-soft);
@@ -5113,7 +5139,7 @@ p {
   }
 
   .philosophy-tagline {
-    font-size: 0.56rem;
+    font-size: 0.75rem;
     letter-spacing: 0.11em;
     margin-bottom: 4px;
     line-height: 1.25;
@@ -5374,7 +5400,7 @@ p {
   .cta .actions .btn-lg {
     min-height: 40px !important;
     padding: 8px 10px !important;
-    font-size: 0.65rem !important;
+    font-size: 0.75rem !important;
     letter-spacing: 0.05em !important;
     border-radius: 10px !important;
     gap: 0.35rem !important;
@@ -5497,7 +5523,7 @@ p {
   }
 
   .feature-category-badge {
-    font-size: 0.62rem !important;
+    font-size: 0.75rem !important;
     padding: 2px 7px !important;
   }
 
@@ -5538,7 +5564,7 @@ p {
   }
 
   .trust-item span {
-    font-size: 0.64rem;
+    font-size: 0.75rem;
     letter-spacing: 0.05em;
   }
 
@@ -5569,7 +5595,7 @@ p {
   }
 
   .gal figure figcaption span {
-    font-size: 0.6rem !important;
+    font-size: 0.75rem !important;
     margin-bottom: 2px !important;
   }
 
@@ -5636,14 +5662,14 @@ p {
 
   .exp-escape-chip {
     padding: 3px 8px;
-    font-size: 0.64rem;
+    font-size: 0.75rem;
   }
 
   .swipe-hint-mobile {
     display: inline-flex;
     align-items: center;
     gap: 6px;
-    font-size: 0.72rem;
+    font-size: 0.75rem;
     letter-spacing: 0.12em;
     text-transform: uppercase;
     color: var(--gold-dark);
@@ -5998,7 +6024,7 @@ p {
   }
 
   .form-trio-row label {
-    font-size: 0.66rem !important;
+    font-size: 0.75rem !important;
   }
 
   .map-frame {
@@ -6349,7 +6375,7 @@ p {
   -webkit-backdrop-filter: blur(8px);
   border: 1px solid rgba(185, 154, 98, 0.42);
   color: var(--gold-soft);
-  font-size: 0.62rem;
+  font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 0.14em;
   text-transform: uppercase;
@@ -6408,7 +6434,7 @@ p {
 .comfort-card-note {
   display: inline-block;
   margin-top: 10px;
-  font-size: 0.68rem;
+  font-size: 0.75rem;
   color: var(--gold-2, #A1834C);
   text-transform: uppercase;
   letter-spacing: 0.08em;
@@ -6472,7 +6498,7 @@ p {
   }
 
   .comfort-card-note {
-    font-size: 0.62rem;
+    font-size: 0.75rem;
     margin-top: 6px;
   }
 }
@@ -6509,7 +6535,7 @@ p {
 
 .rd-eyebrow {
   display: block;
-  font-size: 0.66rem;
+  font-size: 0.75rem;
   letter-spacing: 0.22em;
   text-transform: uppercase;
   color: var(--gold-soft);
@@ -6538,7 +6564,7 @@ p {
   background: rgba(185, 154, 98, 0.14);
   border: 1px solid rgba(185, 154, 98, 0.45);
   color: var(--gold-soft);
-  font-size: 0.64rem;
+  font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 0.14em;
   text-transform: uppercase;
@@ -6552,10 +6578,10 @@ p {
 @media (max-width: 768px) {
   .rd-card { border-radius: 18px; }
   .rd-header { padding: 11px 14px; }
-  .rd-eyebrow { font-size: 0.58rem; margin-bottom: 1px; }
+  .rd-eyebrow { font-size: 0.75rem; margin-bottom: 1px; }
   .rd-header h3 { font-size: 1.08rem; margin: 0; }
   .rd-header p { display: none; }
-  .rd-badge { padding: 3px 8px; font-size: 0.56rem; }
+  .rd-badge { padding: 3px 8px; font-size: 0.75rem; }
   .rd-body { padding: 10px 12px 12px; }
 }
 
@@ -6665,8 +6691,8 @@ p {
 }
 
 .bm-brand-sub {
-  font-size: 0.54rem;
-  letter-spacing: 0.26em;
+  font-size: 0.75rem;
+  letter-spacing: 0.14em;
   text-transform: uppercase;
   color: var(--gold-soft);
   font-weight: 600;
@@ -6757,7 +6783,7 @@ p {
 }
 
 .bf-eyebrow {
-  font-size: 0.62rem;
+  font-size: 0.75rem;
   letter-spacing: 0.24em;
   text-transform: uppercase;
   color: var(--gold-soft);
@@ -6779,7 +6805,7 @@ p {
   font-size: 0.82rem;
   margin: 0 0 14px;
   line-height: 1.4;
-  font-weight: 300;
+  font-weight: 400;
   opacity: 0.9;
 }
 
@@ -6827,7 +6853,7 @@ p {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   font-weight: 800;
   background: rgba(255, 255, 255, 0.12);
   color: #ffffff;
@@ -6870,7 +6896,7 @@ p {
   display: flex;
   align-items: center;
   gap: 6px;
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   font-weight: 600;
   letter-spacing: 0.08em;
   color: var(--gold-soft);
@@ -7044,7 +7070,7 @@ select.bf-input option {
 }
 
 .bf-room-desc {
-  font-size: 0.7rem;
+  font-size: 0.75rem;
   color: rgba(223, 207, 175, 0.75);
   white-space: nowrap;
   overflow: hidden;
@@ -7208,7 +7234,7 @@ select.bf-input option {
 }
 
 .bf-trust-item span {
-  font-size: 0.68rem;
+  font-size: 0.75rem;
   color: rgba(255, 255, 255, 0.7);
   font-weight: 500;
   line-height: 1.25;
@@ -7504,7 +7530,7 @@ select.bf-input option {
   }
   .bf-inline .bf-step-pill {
     height: 36px;
-    font-size: 0.74rem;
+    font-size: 0.75rem;
   }
   .bf-inline .bf-card {
     padding: 12px;
@@ -7535,10 +7561,10 @@ select.bf-input option {
     font-size: 0.82rem;
   }
   .bf-inline .bf-room-desc {
-    font-size: 0.65rem;
+    font-size: 0.75rem;
   }
   .bf-inline .bf-field label {
-    font-size: 0.62rem;
+    font-size: 0.75rem;
   }
   .bf-inline .bf-cta-gold {
     height: 42px;
@@ -7609,7 +7635,7 @@ select.bf-input option {
   background: rgba(20, 42, 37, 0.56);
   border: 1px solid rgba(185, 154, 98, 0.42);
   color: #F5F0E7;
-  font-size: 0.66rem;
+  font-size: 0.75rem;
   letter-spacing: 0.14em;
   text-transform: uppercase;
   font-weight: 600;
@@ -7749,7 +7775,7 @@ select.bf-input option {
 }
 
 .rooms-index-text span {
-  font-size: 0.74rem;
+  font-size: 0.75rem;
   color: var(--muted);
   white-space: nowrap;
   overflow: hidden;
@@ -7867,7 +7893,7 @@ select.bf-input option {
   background: rgba(20, 42, 37, 0.82);
   border: 1px solid rgba(185, 154, 98, 0.55);
   color: var(--gold-soft);
-  font-size: 0.66rem;
+  font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 0.14em;
   text-transform: uppercase;
@@ -7884,7 +7910,7 @@ select.bf-input option {
   background: rgba(20, 42, 37, 0.78);
   border: 1px solid rgba(255, 255, 255, 0.22);
   color: #ffffff;
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   font-weight: 600;
   letter-spacing: 0.06em;
   cursor: pointer;
@@ -8018,7 +8044,7 @@ select.bf-input option {
 }
 
 .rsuite-category {
-  font-size: 0.68rem;
+  font-size: 0.75rem;
   letter-spacing: 0.2em;
   text-transform: uppercase;
   font-weight: 700;
@@ -8077,7 +8103,7 @@ select.bf-input option {
 
 .rsuite-spec-label {
   display: block;
-  font-size: 0.62rem;
+  font-size: 0.75rem;
   letter-spacing: 0.12em;
   text-transform: uppercase;
   color: var(--muted);
@@ -8139,7 +8165,7 @@ select.bf-input option {
 }
 
 .rsuite-amenity-chip {
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   padding: 4px 10px;
   border-radius: 999px;
   background: rgba(20, 42, 37, 0.04);
@@ -8174,7 +8200,7 @@ select.bf-input option {
 }
 
 .rsuite-rate-label {
-  font-size: 0.66rem;
+  font-size: 0.75rem;
   letter-spacing: 0.14em;
   text-transform: uppercase;
   color: var(--muted);
@@ -8252,7 +8278,7 @@ select.bf-input option {
 
 .rsuite-lightbox-kicker {
   display: block;
-  font-size: 0.64rem;
+  font-size: 0.75rem;
   letter-spacing: 0.2em;
   text-transform: uppercase;
   color: var(--gold-soft);
@@ -8477,7 +8503,7 @@ select.bf-input option {
 
 .rstory-kicker {
   display: block;
-  font-size: 0.6rem;
+  font-size: 0.75rem;
   letter-spacing: 0.18em;
   text-transform: uppercase;
   color: var(--gold-soft);
@@ -8606,7 +8632,7 @@ select.bf-input option {
 
 .rooms-substrip-label {
   display: block;
-  font-size: 0.66rem;
+  font-size: 0.75rem;
   letter-spacing: 0.2em;
   text-transform: uppercase;
   color: var(--gold-soft);
@@ -8640,7 +8666,7 @@ select.bf-input option {
 }
 
 .rooms-mp-badge {
-  font-size: 0.6rem;
+  font-size: 0.75rem;
   letter-spacing: 0.12em;
   text-transform: uppercase;
   padding: 2px 8px;
@@ -8694,7 +8720,7 @@ select.bf-input option {
 
 .rooms-inc-item span {
   display: block;
-  font-size: 0.74rem;
+  font-size: 0.75rem;
   color: #DDD8CE;
   line-height: 1.38;
 }
@@ -8777,7 +8803,7 @@ select.bf-input option {
   background: rgba(20, 42, 37, 0.82);
   border: 1px solid rgba(185, 154, 98, 0.45);
   color: var(--gold-soft);
-  font-size: 0.6rem;
+  font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 0.14em;
   text-transform: uppercase;
@@ -8869,7 +8895,7 @@ select.bf-input option {
   }
 
   .rooms-hero-loc-pill {
-    font-size: 0.56rem;
+    font-size: 0.75rem;
     padding: 3px 10px;
     margin-bottom: 5px;
   }
@@ -8891,12 +8917,12 @@ select.bf-input option {
   }
 
   .rsuite-badge-pill {
-    font-size: 0.58rem;
+    font-size: 0.75rem;
     padding: 4px 9px;
   }
 
   .rsuite-expand-btn {
-    font-size: 0.66rem;
+    font-size: 0.75rem;
     padding: 4px 9px;
   }
 
@@ -8914,7 +8940,7 @@ select.bf-input option {
   }
 
   .rsuite-stage-caption {
-    font-size: 0.7rem;
+    font-size: 0.75rem;
     bottom: 8px;
     left: 10px;
     right: 10px;
@@ -8974,7 +9000,7 @@ select.bf-input option {
   }
 
   .rstory-kicker {
-    font-size: 0.48rem;
+    font-size: 0.75rem;
     letter-spacing: 0.12em;
     margin-bottom: 2px;
   }
@@ -8986,7 +9012,7 @@ select.bf-input option {
   }
 
   .rstory-caption p {
-    font-size: 0.66rem;
+    font-size: 0.75rem;
     line-height: 1.3;
     -webkit-line-clamp: 2;
     opacity: 0.86;
@@ -9165,7 +9191,7 @@ select.bf-input option {
   height: 20px;
   padding: 0 6px;
   border-radius: 999px;
-  font-size: 0.66rem;
+  font-size: 0.75rem;
   font-weight: 700;
   background: rgba(185, 154, 98, 0.22);
   color: var(--navy);
@@ -9259,7 +9285,7 @@ select.bf-input option {
 
 .rooms-mosaic-cat {
   display: inline-block;
-  font-size: 0.58rem;
+  font-size: 0.75rem;
   letter-spacing: 0.16em;
   text-transform: uppercase;
   color: var(--gold-soft);
@@ -9277,7 +9303,7 @@ select.bf-input option {
 }
 
 .rooms-mosaic-meta p {
-  font-size: 0.74rem;
+  font-size: 0.75rem;
   color: rgba(245, 240, 231, 0.82);
   line-height: 1.35;
   margin: 0;
@@ -9308,7 +9334,7 @@ select.bf-input option {
   }
 
   .rsuite-mosaic-more {
-    font-size: 0.66rem;
+    font-size: 0.75rem;
   }
 
   .rooms-gallery-filters {
@@ -9326,7 +9352,7 @@ select.bf-input option {
   .rooms-filter-pill {
     flex-shrink: 0;
     padding: 6px 12px;
-    font-size: 0.7rem;
+    font-size: 0.75rem;
   }
 
   .rooms-photo-mosaic {
@@ -9353,7 +9379,7 @@ select.bf-input option {
   }
 
   .rooms-mosaic-cat {
-    font-size: 0.5rem;
+    font-size: 0.75rem;
     margin-bottom: 1px;
   }
 
@@ -9459,7 +9485,7 @@ select.bf-input option {
 
 .contact-channel-kicker {
   display: block;
-  font-size: 0.58rem;
+  font-size: 0.75rem;
   letter-spacing: 0.16em;
   text-transform: uppercase;
   color: var(--gold-soft);
@@ -9479,7 +9505,7 @@ select.bf-input option {
 
 .contact-channel-meta {
   display: block;
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   color: #DDD8CE;
   margin-top: 2px;
   white-space: nowrap;
@@ -9541,7 +9567,7 @@ select.bf-input option {
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  font-size: 0.74rem;
+  font-size: 0.75rem;
   font-weight: 600;
   color: var(--navy);
 }
@@ -9600,7 +9626,7 @@ select.bf-input option {
   -webkit-backdrop-filter: blur(8px);
   border: 1px solid rgba(185, 154, 98, 0.45);
   color: var(--gold-soft);
-  font-size: 0.64rem;
+  font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 0.1em;
   text-transform: uppercase;
@@ -9650,7 +9676,7 @@ select.bf-input option {
 
 .contact-coord-row strong {
   display: block;
-  font-size: 0.7rem;
+  font-size: 0.75rem;
   letter-spacing: 0.12em;
   text-transform: uppercase;
   color: var(--gold-soft);
@@ -9667,7 +9693,7 @@ select.bf-input option {
 .contact-gps-tag {
   display: inline-block;
   margin-top: 5px;
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   color: var(--gold-soft);
   font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
   opacity: 0.92;
@@ -9705,7 +9731,7 @@ select.bf-input option {
 
 .contact-google-kicker {
   display: block;
-  font-size: 0.6rem;
+  font-size: 0.75rem;
   letter-spacing: 0.16em;
   text-transform: uppercase;
   color: var(--gold-dark, #876A37);
@@ -9828,7 +9854,7 @@ select.bf-input option {
   display: inline-flex;
   align-items: center;
   gap: 5px;
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 0.1em;
   text-transform: uppercase;
@@ -9866,7 +9892,7 @@ select.bf-input option {
 
 .contact-subkicker {
   display: block;
-  font-size: 0.62rem;
+  font-size: 0.75rem;
   letter-spacing: 0.18em;
   text-transform: uppercase;
   color: var(--gold-soft);
@@ -9902,7 +9928,7 @@ select.bf-input option {
 
 .contact-distance-tag {
   display: block;
-  font-size: 0.56rem;
+  font-size: 0.75rem;
   letter-spacing: 0.14em;
   text-transform: uppercase;
   color: var(--gold-soft);
@@ -9922,7 +9948,7 @@ select.bf-input option {
   display: flex;
   align-items: center;
   gap: 5px;
-  font-size: 0.73rem;
+  font-size: 0.75rem;
   color: #DDD8CE;
 }
 
@@ -9965,7 +9991,7 @@ select.bf-input option {
 
 .contact-airport-info span {
   display: block;
-  font-size: 0.73rem;
+  font-size: 0.75rem;
   color: #DDD8CE;
 }
 
@@ -10023,7 +10049,7 @@ select.bf-input option {
   }
 
   .contact-channel-kicker {
-    font-size: 0.5rem;
+    font-size: 0.75rem;
     letter-spacing: 0.13em;
   }
 
@@ -10032,7 +10058,7 @@ select.bf-input option {
   }
 
   .contact-channel-meta {
-    font-size: 0.65rem;
+    font-size: 0.75rem;
   }
 
   .contact-estate-actions {
@@ -10044,7 +10070,7 @@ select.bf-input option {
   .contact-estate-actions .btn {
     min-height: 40px !important;
     padding: 8px 10px !important;
-    font-size: 0.68rem !important;
+    font-size: 0.75rem !important;
   }
 
   .contact-map-topbar {
@@ -10052,7 +10078,7 @@ select.bf-input option {
   }
 
   .contact-map-pin-label {
-    font-size: 0.7rem;
+    font-size: 0.75rem;
   }
 
   .contact-map-iframe-wrap,
@@ -10075,7 +10101,7 @@ select.bf-input option {
   }
 
   .contact-distance-meta {
-    font-size: 0.67rem;
+    font-size: 0.75rem;
   }
 
   .contact-airport-strip .btn {
@@ -10179,7 +10205,7 @@ select.bf-input option {
 
 .exp-highlight-kicker {
   display: block;
-  font-size: 0.58rem;
+  font-size: 0.75rem;
   letter-spacing: 0.15em;
   text-transform: uppercase;
   color: var(--gold-soft);
@@ -10197,7 +10223,7 @@ select.bf-input option {
 }
 
 .exp-highlight-tile p {
-  font-size: 0.74rem;
+  font-size: 0.75rem;
   color: #DDD8CE;
   line-height: 1.35;
   margin: 0;
@@ -10312,7 +10338,7 @@ select.bf-input option {
   -webkit-backdrop-filter: blur(6px);
   border: 1px solid rgba(185, 154, 98, 0.48);
   color: var(--gold-soft);
-  font-size: 0.6rem;
+  font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 0.14em;
   text-transform: uppercase;
@@ -10340,7 +10366,7 @@ select.bf-input option {
   -webkit-backdrop-filter: blur(6px);
   border: 1px solid rgba(255, 255, 255, 0.22);
   color: #ffffff;
-  font-size: 0.7rem;
+  font-size: 0.75rem;
   font-weight: 600;
 }
 
@@ -10447,7 +10473,7 @@ select.bf-input option {
 }
 
 .exp-valley-code {
-  font-size: 0.58rem;
+  font-size: 0.75rem;
   letter-spacing: 0.16em;
   text-transform: uppercase;
   color: var(--gold-soft);
@@ -10466,7 +10492,7 @@ select.bf-input option {
   display: inline-flex;
   align-items: center;
   gap: 5px;
-  font-size: 0.74rem;
+  font-size: 0.75rem;
   color: var(--gold);
   font-weight: 600;
 }
@@ -10598,7 +10624,7 @@ select.bf-input option {
   }
 
   .exp-highlight-kicker {
-    font-size: 0.5rem;
+    font-size: 0.75rem;
   }
 
   .exp-highlight-tile strong {
@@ -10606,7 +10632,7 @@ select.bf-input option {
   }
 
   .exp-highlight-tile p {
-    font-size: 0.68rem;
+    font-size: 0.75rem;
   }
 
   .exp-sights-grid {
@@ -10638,7 +10664,7 @@ select.bf-input option {
     min-height: 33px !important;
     height: 33px !important;
     padding: 0 8px !important;
-    font-size: 0.58rem !important;
+    font-size: 0.75rem !important;
     letter-spacing: 0.06em !important;
     border-radius: 8px !important;
   }
@@ -10655,7 +10681,7 @@ select.bf-input option {
   }
 
   .exp-valley-code {
-    font-size: 0.5rem;
+    font-size: 0.75rem;
   }
 
   .exp-valley-card h3 {
@@ -10663,11 +10689,11 @@ select.bf-input option {
   }
 
   .exp-valley-dist {
-    font-size: 0.66rem;
+    font-size: 0.75rem;
   }
 
   .exp-valley-card p {
-    font-size: 0.72rem;
+    font-size: 0.75rem;
     line-height: 1.38;
   }
 
@@ -10714,7 +10740,7 @@ select.bf-input option {
   -webkit-backdrop-filter: blur(6px);
   border: 1px solid rgba(185, 154, 98, 0.45);
   color: #ffffff;
-  font-size: 0.65rem;
+  font-size: 0.75rem;
   font-weight: 700;
   transition: background 0.22s ease, color 0.22s ease;
 }
@@ -10790,7 +10816,7 @@ select.bf-input option {
     top: 7px;
     left: 7px;
     padding: 2px 7px;
-    font-size: 0.45rem;
+    font-size: 0.75rem;
     letter-spacing: 0.1em;
   }
 
@@ -10798,7 +10824,7 @@ select.bf-input option {
     top: 7px;
     right: 7px;
     padding: 3px 6px;
-    font-size: 0.52rem;
+    font-size: 0.75rem;
     gap: 3px;
   }
 
@@ -10811,7 +10837,7 @@ select.bf-input option {
 
   .exp-geo-chip {
     padding: 2px 7px;
-    font-size: 0.55rem;
+    font-size: 0.75rem;
   }
 
   .exp-geo-chip:not(.exp-geo-chip--gold) {
@@ -10841,7 +10867,7 @@ select.bf-input option {
   }
 
   .exp-sight-copy p {
-    font-size: 0.68rem;
+    font-size: 0.75rem;
     line-height: 1.32;
     display: -webkit-box;
     -webkit-line-clamp: 2;
@@ -10973,7 +10999,7 @@ select.bf-input option {
   background: #ffffff;
   border: 1px solid rgba(20, 42, 37, 0.14);
   color: var(--navy);
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 0.1em;
   text-transform: uppercase;
@@ -11004,7 +11030,7 @@ select.bf-input option {
   border-radius: 999px;
   background: rgba(20, 42, 37, 0.07);
   color: var(--muted);
-  font-size: 0.65rem;
+  font-size: 0.75rem;
   font-weight: 700;
 }
 
@@ -11033,7 +11059,7 @@ select.bf-input option {
   border: none;
   background: transparent;
   color: var(--muted);
-  font-size: 0.68rem;
+  font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 0.08em;
   text-transform: uppercase;
@@ -11135,7 +11161,7 @@ select.bf-input option {
   -webkit-backdrop-filter: blur(8px);
   border: 1px solid rgba(185, 154, 98, 0.48);
   color: var(--gold-soft);
-  font-size: 0.58rem;
+  font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 0.14em;
   text-transform: uppercase;
@@ -11176,7 +11202,7 @@ select.bf-input option {
   display: inline-flex;
   align-items: center;
   gap: 4px;
-  font-size: 0.64rem;
+  font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 0.11em;
   text-transform: uppercase;
@@ -11319,7 +11345,7 @@ select.bf-input option {
   -webkit-backdrop-filter: blur(6px);
   border: 1px solid rgba(185, 154, 98, 0.48);
   color: var(--gold-soft);
-  font-size: 0.58rem;
+  font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 0.14em;
   text-transform: uppercase;
@@ -11339,7 +11365,7 @@ select.bf-input option {
   -webkit-backdrop-filter: blur(6px);
   border: 1px solid rgba(255, 255, 255, 0.24);
   color: #ffffff;
-  font-size: 0.65rem;
+  font-size: 0.75rem;
   font-weight: 600;
   cursor: pointer;
   transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
@@ -11365,7 +11391,7 @@ select.bf-input option {
   align-items: center;
   flex-wrap: wrap;
   gap: 6px;
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   color: var(--gold-soft);
   font-weight: 600;
   margin-bottom: 6px;
@@ -11422,7 +11448,7 @@ select.bf-input option {
   background: var(--gold);
   border: 1px solid var(--gold);
   color: #142A25;
-  font-size: 0.68rem;
+  font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 0.1em;
   text-transform: uppercase;
@@ -11568,7 +11594,7 @@ select.bf-input option {
 
   .gal-filter-pill {
     padding: 7px 12px;
-    font-size: 0.64rem;
+    font-size: 0.75rem;
     gap: 5px;
   }
 
@@ -11622,7 +11648,7 @@ select.bf-input option {
 
   .gal-card-cat {
     padding: 2px 7px;
-    font-size: 0.46rem;
+    font-size: 0.75rem;
     letter-spacing: 0.1em;
   }
 
@@ -11645,7 +11671,7 @@ select.bf-input option {
   }
 
   .gal-card-mobile-loc {
-    font-size: 0.52rem;
+    font-size: 0.75rem;
     font-weight: 700;
     letter-spacing: 0.1em;
     text-transform: uppercase;
@@ -11671,7 +11697,7 @@ select.bf-input option {
     width: 100%;
     max-width: 340px;
     justify-content: center;
-    font-size: 0.68rem !important;
+    font-size: 0.75rem !important;
     padding: 12px 16px !important;
   }
 
@@ -11698,7 +11724,7 @@ select.bf-input option {
   }
 
   .gal-lightbox-desc {
-    font-size: 0.74rem;
+    font-size: 0.75rem;
     display: -webkit-box;
     -webkit-line-clamp: 2;
     -webkit-box-orient: vertical;
@@ -11861,7 +11887,7 @@ select.bf-input option {
   -webkit-backdrop-filter: blur(8px);
   border: 1px solid rgba(255, 255, 255, 0.22);
   color: #ffffff;
-  font-size: 0.66rem;
+  font-size: 0.75rem;
   font-weight: 600;
 }
 
@@ -11950,7 +11976,7 @@ select.bf-input option {
   background: #ffffff;
   border: 1px solid rgba(185, 154, 98, 0.38);
   color: var(--navy);
-  font-size: 0.73rem;
+  font-size: 0.75rem;
   font-weight: 600;
 }
 
@@ -11998,7 +12024,7 @@ select.bf-input option {
   border-radius: 999px;
   background: var(--gold);
   color: #142A25;
-  font-size: 0.58rem;
+  font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 0.12em;
   text-transform: uppercase;
@@ -12127,7 +12153,7 @@ select.bf-input option {
   -webkit-backdrop-filter: blur(6px);
   border: 1px solid rgba(185, 154, 98, 0.48);
   color: var(--gold-soft);
-  font-size: 0.58rem;
+  font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 0.14em;
   text-transform: uppercase;
@@ -12148,7 +12174,7 @@ select.bf-input option {
   -webkit-backdrop-filter: blur(6px);
   border: 1px solid rgba(74, 222, 128, 0.45);
   color: #86efac;
-  font-size: 0.6rem;
+  font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 0.08em;
   text-transform: uppercase;
@@ -12198,7 +12224,7 @@ select.bf-input option {
 .fac-amenity-note {
   display: inline-block;
   margin-top: 9px;
-  font-size: 0.66rem;
+  font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 0.08em;
   text-transform: uppercase;
@@ -12267,7 +12293,7 @@ select.bf-input option {
     left: 12px;
     right: 12px;
     bottom: 10px;
-    font-size: 0.72rem;
+    font-size: 0.75rem;
   }
 
   .fac-culinary-thumbs {
@@ -12283,7 +12309,7 @@ select.bf-input option {
   }
 
   .fac-dietary-chips span {
-    font-size: 0.66rem;
+    font-size: 0.75rem;
     padding: 5px 10px;
   }
 
@@ -12331,7 +12357,7 @@ select.bf-input option {
     top: 7px;
     left: 7px;
     padding: 2px 7px;
-    font-size: 0.46rem;
+    font-size: 0.75rem;
     letter-spacing: 0.1em;
   }
 
@@ -12357,7 +12383,7 @@ select.bf-input option {
   }
 
   .fac-amenity-body p {
-    font-size: 0.7rem;
+    font-size: 0.75rem;
     line-height: 1.38;
     display: -webkit-box;
     -webkit-line-clamp: 3;
@@ -12366,7 +12392,7 @@ select.bf-input option {
   }
 
   .fac-amenity-note {
-    font-size: 0.56rem;
+    font-size: 0.75rem;
     margin-top: 5px;
   }
 }
@@ -12504,7 +12530,7 @@ select.bf-input option {
   -webkit-backdrop-filter: blur(8px);
   border: 1px solid rgba(185, 154, 98, 0.52);
   color: var(--gold-soft);
-  font-size: 0.62rem;
+  font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 0.14em;
   text-transform: uppercase;
@@ -12523,7 +12549,7 @@ select.bf-input option {
   display: flex;
   align-items: center;
   gap: 8px;
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 0.1em;
   text-transform: uppercase;
@@ -12627,7 +12653,7 @@ select.bf-input option {
 
 .blog-author-chip span {
   display: block;
-  font-size: 0.7rem;
+  font-size: 0.75rem;
   color: var(--muted);
 }
 
@@ -12785,7 +12811,7 @@ select.bf-input option {
   -webkit-backdrop-filter: blur(8px);
   border: 1px solid rgba(185, 154, 98, 0.48);
   color: var(--gold-soft);
-  font-size: 0.58rem;
+  font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 0.14em;
   text-transform: uppercase;
@@ -12820,7 +12846,7 @@ select.bf-input option {
   display: flex;
   align-items: center;
   gap: 6px;
-  font-size: 0.68rem;
+  font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 0.08em;
   text-transform: uppercase;
@@ -12878,7 +12904,7 @@ select.bf-input option {
   min-height: 39px !important;
   height: 39px !important;
   padding: 0 10px !important;
-  font-size: 0.68rem !important;
+  font-size: 0.75rem !important;
 }
 
 .blog-empty-state {
@@ -12956,7 +12982,7 @@ select.bf-input option {
   background: rgba(185, 154, 98, 0.16);
   border: 1px solid rgba(185, 154, 98, 0.45);
   color: var(--gold-soft);
-  font-size: 0.64rem;
+  font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 0.16em;
   text-transform: uppercase;
@@ -13054,7 +13080,7 @@ select.bf-input option {
 
 .blog-takeaways-eyebrow {
   display: block;
-  font-size: 0.64rem;
+  font-size: 0.75rem;
   font-weight: 800;
   letter-spacing: 0.16em;
   text-transform: uppercase;
@@ -13136,7 +13162,7 @@ select.bf-input option {
   background: #F5F0E7;
   border: 1px solid rgba(185, 154, 98, 0.34);
   color: var(--navy);
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   font-weight: 600;
 }
 
@@ -13159,7 +13185,7 @@ select.bf-input option {
 
 .blog-sidebar-kicker {
   display: block;
-  font-size: 0.6rem;
+  font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 0.18em;
   text-transform: uppercase;
@@ -13193,7 +13219,7 @@ select.bf-input option {
   display: flex;
   flex-wrap: wrap;
   gap: 10px;
-  font-size: 0.74rem;
+  font-size: 0.75rem;
   color: var(--gold-soft);
   margin-bottom: 10px;
 }
@@ -13402,7 +13428,7 @@ select.bf-input option {
 
   .blog-card-cat {
     padding: 2px 7px;
-    font-size: 0.45rem;
+    font-size: 0.75rem;
     letter-spacing: 0.1em;
   }
 
@@ -13410,7 +13436,7 @@ select.bf-input option {
     min-width: 24px;
     height: 20px;
     padding: 0 5px;
-    font-size: 0.68rem;
+    font-size: 0.75rem;
   }
 
   .blog-card-body {
@@ -13419,7 +13445,7 @@ select.bf-input option {
   }
 
   .blog-card-meta {
-    font-size: 0.56rem;
+    font-size: 0.75rem;
     margin-bottom: 4px;
   }
 
@@ -13431,7 +13457,7 @@ select.bf-input option {
   }
 
   .blog-card-copy p {
-    font-size: 0.68rem;
+    font-size: 0.75rem;
     line-height: 1.38;
     min-height: calc(1.38em * 3);
   }
@@ -13445,7 +13471,7 @@ select.bf-input option {
   .blog-card-actions .btn {
     min-height: 33px !important;
     height: 33px !important;
-    font-size: 0.58rem !important;
+    font-size: 0.75rem !important;
     border-radius: 8px !important;
   }
 
@@ -13514,14 +13540,14 @@ select.bf-input option {
   background: rgba(185, 154, 98, 0.18);
   border: 1px solid rgba(185, 154, 98, 0.45);
   color: var(--gold-soft);
-  font-size: 0.66rem;
+  font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 0.06em;
   text-transform: uppercase;
 }
 
 .blog-gmb-loc-tag {
-  font-size: 0.62rem;
+  font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 0.14em;
   text-transform: uppercase;
@@ -13554,7 +13580,7 @@ select.bf-input option {
   min-height: 40px !important;
   height: 40px !important;
   padding: 0 12px !important;
-  font-size: 0.68rem !important;
+  font-size: 0.75rem !important;
   border-radius: 10px !important;
 }
 
@@ -13627,7 +13653,7 @@ select.bf-input option {
   background: rgba(20, 42, 37, 0.88);
   border: 1px solid rgba(185, 154, 98, 0.5);
   color: var(--gold-soft);
-  font-size: 0.62rem;
+  font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 0.06em;
   z-index: 2;
@@ -13647,7 +13673,7 @@ select.bf-input option {
   align-items: center;
   flex-wrap: wrap;
   gap: 5px;
-  font-size: 0.62rem;
+  font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 0.06em;
   text-transform: uppercase;
@@ -13694,7 +13720,7 @@ select.bf-input option {
   gap: 6px;
   padding-top: 10px;
   border-top: 1px solid rgba(185, 154, 98, 0.22);
-  font-size: 0.7rem;
+  font-size: 0.75rem;
   font-weight: 800;
   letter-spacing: 0.1em;
   text-transform: uppercase;
@@ -13757,7 +13783,7 @@ select.bf-input option {
     bottom: 7px;
     left: 7px;
     padding: 2px 7px;
-    font-size: 0.5rem;
+    font-size: 0.75rem;
   }
 
   .blog-nearby-body {
@@ -13766,7 +13792,7 @@ select.bf-input option {
   }
 
   .blog-nearby-meta {
-    font-size: 0.52rem;
+    font-size: 0.75rem;
     margin-bottom: 3px;
   }
 
@@ -13777,13 +13803,13 @@ select.bf-input option {
   }
 
   .blog-nearby-body p {
-    font-size: 0.66rem;
+    font-size: 0.75rem;
     line-height: 1.36;
     min-height: calc(1.36em * 3);
   }
 
   .blog-nearby-link {
-    font-size: 0.58rem;
+    font-size: 0.75rem;
     padding-top: 7px;
   }
 }
@@ -13814,9 +13840,9 @@ select.bf-input option {
 }
 
 .hero-scroll-label {
-  font-size: 0.58rem;
+  font-size: 0.75rem;
   font-weight: 600;
-  letter-spacing: 0.28em;
+  letter-spacing: 0.14em;
   text-transform: uppercase;
   writing-mode: vertical-rl;
 }
@@ -13906,7 +13932,7 @@ select.bf-input option {
 
 .about-secondary-inset-cap span {
   display: block;
-  font-size: 0.56rem;
+  font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 0.18em;
   text-transform: uppercase;
@@ -13936,7 +13962,7 @@ select.bf-input option {
 .room-card-book-btn {
   padding: 0.58rem 1.05rem !important;
   min-height: 38px !important;
-  font-size: 0.68rem !important;
+  font-size: 0.75rem !important;
   letter-spacing: 0.14em !important;
   flex-shrink: 0;
 }
@@ -14086,7 +14112,7 @@ select.bf-input option {
     background: rgba(13, 30, 26, 0.82);
     border: 1px solid rgba(185, 154, 98, 0.5);
     color: var(--gold-soft);
-    font-size: 0.6rem;
+    font-size: 0.75rem;
     font-weight: 700;
     letter-spacing: 0.16em;
     text-transform: uppercase;
@@ -14103,7 +14129,7 @@ select.bf-input option {
 
   .bf-summary-kicker {
     display: block;
-    font-size: 0.6rem;
+    font-size: 0.75rem;
     font-weight: 700;
     letter-spacing: 0.22em;
     text-transform: uppercase;
@@ -14145,7 +14171,7 @@ select.bf-input option {
 
   .bf-summary-fact span {
     color: #B8BEB6;
-    font-size: 0.72rem;
+    font-size: 0.75rem;
     text-transform: uppercase;
     letter-spacing: 0.08em;
   }
@@ -14163,14 +14189,14 @@ select.bf-input option {
   }
 
   .bf-summary-address {
-    font-size: 0.74rem;
+    font-size: 0.75rem;
     color: var(--gold-soft);
     margin: 0;
     line-height: 1.45;
   }
 
   .bf-summary-note {
-    font-size: 0.72rem;
+    font-size: 0.75rem;
     color: #B8BEB6;
     margin: 0;
     line-height: 1.48;
@@ -14346,7 +14372,7 @@ select.bf-input option {
 
   .hero-body .eyebrow,
   .hero-body .eyebrow-wide {
-    font-size: 0.58rem !important;
+    font-size: 0.75rem !important;
     letter-spacing: 0.16em !important;
     max-width: 100% !important;
     white-space: normal !important;
@@ -14396,7 +14422,7 @@ select.bf-input option {
     min-height: 40px !important;
     height: 40px !important;
     padding: 0 10px !important;
-    font-size: 0.64rem !important;
+    font-size: 0.75rem !important;
     letter-spacing: 0.08em !important;
     border-radius: 6px !important;
     white-space: nowrap !important;
@@ -14473,7 +14499,7 @@ select.bf-input option {
 
   .page-hero-content .breadcrumbs,
   .page-hero-inner .breadcrumbs {
-    font-size: 0.6rem !important;
+    font-size: 0.75rem !important;
     letter-spacing: 0.1em !important;
     margin-bottom: 6px !important;
     justify-content: center;
@@ -14483,7 +14509,7 @@ select.bf-input option {
   .page-hero-content .eyebrow,
   .page-hero-inner .eyebrow,
   .page-hero-eyebrow {
-    font-size: 0.56rem !important;
+    font-size: 0.75rem !important;
     letter-spacing: 0.16em !important;
     max-width: 100% !important;
     white-space: normal !important;
@@ -14543,7 +14569,7 @@ select.bf-input option {
     min-height: 40px !important;
     height: 40px !important;
     padding: 0 10px !important;
-    font-size: 0.64rem !important;
+    font-size: 0.75rem !important;
     letter-spacing: 0.08em !important;
     border-radius: 6px !important;
     white-space: nowrap !important;
@@ -14612,7 +14638,7 @@ select.bf-input option {
     min-height: 42px !important;
     height: 42px !important;
     padding: 0 8px !important;
-    font-size: 0.62rem !important;
+    font-size: 0.75rem !important;
     letter-spacing: 0.06em !important;
     border-radius: 6px !important;
     white-space: nowrap !important;

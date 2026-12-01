@@ -71,7 +71,7 @@ export default function RelatedPages({
                     <span
                       style={{
                         display: 'inline-block',
-                        fontSize: '0.68rem',
+                        fontSize: '0.75rem',
                         textTransform: 'uppercase',
                         letterSpacing: '0.14em',
                         fontWeight: 700,

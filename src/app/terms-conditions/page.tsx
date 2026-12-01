@@ -44,7 +44,7 @@ export default function TermsConditionsPage() {
           <div className="policy-doc-card">
             <div className="policy-summary-strip">
               <div>
-                <span style={{ fontSize: '0.7rem', textTransform: 'uppercase', letterSpacing: '0.14em', color: 'var(--gold-dark)', fontWeight: 700, display: 'block' }}>
+                <span style={{ fontSize: '0.75rem', textTransform: 'uppercase', letterSpacing: '0.14em', color: 'var(--gold-dark)', fontWeight: 700, display: 'block' }}>
                   Check-In
                 </span>
                 <strong style={{ color: 'var(--navy)', fontSize: '0.96rem', display: 'inline-flex', alignItems: 'center', gap: 6 }}>
@@ -53,13 +53,13 @@ export default function TermsConditionsPage() {
                 </strong>
               </div>
               <div>
-                <span style={{ fontSize: '0.7rem', textTransform: 'uppercase', letterSpacing: '0.14em', color: 'var(--gold-dark)', fontWeight: 700, display: 'block' }}>
+                <span style={{ fontSize: '0.75rem', textTransform: 'uppercase', letterSpacing: '0.14em', color: 'var(--gold-dark)', fontWeight: 700, display: 'block' }}>
                   Check-Out
                 </span>
                 <strong style={{ color: 'var(--navy)', fontSize: '0.96rem' }}>{HOTEL_INFO.checkOut}</strong>
               </div>
               <div>
-                <span style={{ fontSize: '0.7rem', textTransform: 'uppercase', letterSpacing: '0.14em', color: 'var(--gold-dark)', fontWeight: 700, display: 'block' }}>
+                <span style={{ fontSize: '0.75rem', textTransform: 'uppercase', letterSpacing: '0.14em', color: 'var(--gold-dark)', fontWeight: 700, display: 'block' }}>
                   Reservations
                 </span>
                 <Link href="/contact" style={{ color: 'var(--navy)', fontWeight: 600, fontSize: '0.94rem', textDecoration: 'underline' }}>

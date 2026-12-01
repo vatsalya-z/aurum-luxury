@@ -95,7 +95,7 @@ export default function RoomDetailPage({ params }: RoomPageProps) {
                   <div style={{ display: 'flex', alignItems: 'flex-start', gap: 10 }}>
                     <Users style={{ width: 18, height: 18, color: 'var(--gold-dark)', marginTop: 2, flexShrink: 0 }} />
                     <div>
-                      <span style={{ fontSize: '0.7rem', textTransform: 'uppercase', color: 'var(--muted)', display: 'block', letterSpacing: '0.06em' }}>
+                      <span style={{ fontSize: '0.75rem', textTransform: 'uppercase', color: 'var(--muted)', display: 'block', letterSpacing: '0.06em' }}>
                         Occupancy
                       </span>
                       <strong style={{ fontSize: '0.96rem', color: 'var(--navy)' }}>
@@ -106,7 +106,7 @@ export default function RoomDetailPage({ params }: RoomPageProps) {
                   <div style={{ display: 'flex', alignItems: 'flex-start', gap: 10 }}>
                     <BedDouble style={{ width: 18, height: 18, color: 'var(--gold-dark)', marginTop: 2, flexShrink: 0 }} />
                     <div>
-                      <span style={{ fontSize: '0.7rem', textTransform: 'uppercase', color: 'var(--muted)', display: 'block', letterSpacing: '0.06em' }}>
+                      <span style={{ fontSize: '0.75rem', textTransform: 'uppercase', color: 'var(--muted)', display: 'block', letterSpacing: '0.06em' }}>
                         Bed Arrangement
                       </span>
                       <strong style={{ fontSize: '0.96rem', color: 'var(--navy)' }}>
@@ -117,7 +117,7 @@ export default function RoomDetailPage({ params }: RoomPageProps) {
                   <div style={{ display: 'flex', alignItems: 'flex-start', gap: 10 }}>
                     <Mountain style={{ width: 18, height: 18, color: 'var(--gold-dark)', marginTop: 2, flexShrink: 0 }} />
                     <div>
-                      <span style={{ fontSize: '0.7rem', textTransform: 'uppercase', color: 'var(--muted)', display: 'block', letterSpacing: '0.06em' }}>
+                      <span style={{ fontSize: '0.75rem', textTransform: 'uppercase', color: 'var(--muted)', display: 'block', letterSpacing: '0.06em' }}>
                         Balcony & View
                       </span>
                       <strong style={{ fontSize: '0.96rem', color: 'var(--navy)' }}>
@@ -128,7 +128,7 @@ export default function RoomDetailPage({ params }: RoomPageProps) {
                   <div style={{ display: 'flex', alignItems: 'flex-start', gap: 10 }}>
                     <Maximize2 style={{ width: 18, height: 18, color: 'var(--gold-dark)', marginTop: 2, flexShrink: 0 }} />
                     <div>
-                      <span style={{ fontSize: '0.7rem', textTransform: 'uppercase', color: 'var(--muted)', display: 'block', letterSpacing: '0.06em' }}>
+                      <span style={{ fontSize: '0.75rem', textTransform: 'uppercase', color: 'var(--muted)', display: 'block', letterSpacing: '0.06em' }}>
                         Living Area
                       </span>
                       <strong style={{ fontSize: '0.96rem', color: 'var(--navy)' }}>
@@ -142,7 +142,7 @@ export default function RoomDetailPage({ params }: RoomPageProps) {
               {/* Mobile Quick-Reserve Jump Card */}
               <div className="mobile-quick-reserve-bar">
                 <div style={{ minWidth: 0 }}>
-                  <span style={{ display: 'block', fontSize: '0.68rem', letterSpacing: '0.16em', textTransform: 'uppercase', color: 'var(--gold)', fontWeight: 700 }}>
+                  <span style={{ display: 'block', fontSize: '0.75rem', letterSpacing: '0.16em', textTransform: 'uppercase', color: 'var(--gold)', fontWeight: 700 }}>
                     Direct Reservation
                   </span>
                   <strong style={{ fontSize: '0.96rem', color: '#fff', display: 'block', lineHeight: 1.25 }}>
@@ -230,7 +230,7 @@ export default function RoomDetailPage({ params }: RoomPageProps) {
                         </div>
                         <span
                           style={{
-                            fontSize: '0.72rem',
+                            fontSize: '0.75rem',
                             color: 'var(--gold)',
                             textTransform: 'uppercase',
                             letterSpacing: '0.1em',
@@ -387,7 +387,7 @@ export default function RoomDetailPage({ params }: RoomPageProps) {
                         </div>
                         <span
                           style={{
-                            fontSize: '0.72rem',
+                            fontSize: '0.75rem',
                             color: 'var(--gold)',
                             textTransform: 'uppercase',
                             letterSpacing: '0.1em',

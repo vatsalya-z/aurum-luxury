@@ -44,13 +44,13 @@ export default function PrivacyPolicyPage() {
           <div className="policy-doc-card">
             <div className="policy-summary-strip">
               <div>
-                <span style={{ fontSize: '0.7rem', textTransform: 'uppercase', letterSpacing: '0.14em', color: 'var(--gold-dark)', fontWeight: 700, display: 'block' }}>
+                <span style={{ fontSize: '0.75rem', textTransform: 'uppercase', letterSpacing: '0.14em', color: 'var(--gold-dark)', fontWeight: 700, display: 'block' }}>
                   Property
                 </span>
                 <strong style={{ color: 'var(--navy)', fontSize: '0.94rem' }}>{HOTEL_INFO.brand}</strong>
               </div>
               <div>
-                <span style={{ fontSize: '0.7rem', textTransform: 'uppercase', letterSpacing: '0.14em', color: 'var(--gold-dark)', fontWeight: 700, display: 'block' }}>
+                <span style={{ fontSize: '0.75rem', textTransform: 'uppercase', letterSpacing: '0.14em', color: 'var(--gold-dark)', fontWeight: 700, display: 'block' }}>
                   Data Protection
                 </span>
                 <strong style={{ color: 'var(--navy)', fontSize: '0.94rem', display: 'inline-flex', alignItems: 'center', gap: 6 }}>
@@ -59,7 +59,7 @@ export default function PrivacyPolicyPage() {
                 </strong>
               </div>
               <div>
-                <span style={{ fontSize: '0.7rem', textTransform: 'uppercase', letterSpacing: '0.14em', color: 'var(--gold-dark)', fontWeight: 700, display: 'block' }}>
+                <span style={{ fontSize: '0.75rem', textTransform: 'uppercase', letterSpacing: '0.14em', color: 'var(--gold-dark)', fontWeight: 700, display: 'block' }}>
                   Concierge Desk
                 </span>
                 <Link href="/contact" style={{ color: 'var(--navy)', fontWeight: 600, fontSize: '0.94rem', textDecoration: 'underline' }}>

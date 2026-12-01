@@ -67,7 +67,7 @@ export default function LocationSection() {
               >
                 <span
                   style={{
-                    fontSize: '0.72rem',
+                    fontSize: '0.75rem',
                     letterSpacing: '0.2em',
                     textTransform: 'uppercase',
                     color: 'var(--gold-soft)',

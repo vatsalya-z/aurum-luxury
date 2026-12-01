@@ -86,7 +86,7 @@ export default function RoomGalleryClient({ images, roomName }: RoomGalleryClien
             background: 'rgba(13, 30, 26, 0.78)',
             border: '1px solid rgba(185, 154, 98, 0.4)',
             color: '#fff',
-            fontSize: '0.74rem',
+            fontSize: '0.75rem',
             fontWeight: 700,
             letterSpacing: '0.08em',
             backdropFilter: 'blur(8px)',

@@ -452,7 +452,7 @@ export default function AboutPageContent() {
                         color: 'var(--gold)',
                         padding: '5px 12px',
                         borderRadius: 4,
-                        fontSize: '0.72rem',
+                        fontSize: '0.75rem',
                         letterSpacing: '0.14em',
                         textTransform: 'uppercase',
                         fontWeight: 700,
@@ -710,7 +710,7 @@ export default function AboutPageContent() {
                       <h4 style={{ color: 'var(--navy)', fontSize: '1.05rem', margin: 0 }}>{dest.name}</h4>
                       <span
                         style={{
-                          fontSize: '0.72rem',
+                          fontSize: '0.75rem',
                           fontWeight: 700,
                           color: 'var(--gold-dark)',
                           background: 'var(--beige)',
