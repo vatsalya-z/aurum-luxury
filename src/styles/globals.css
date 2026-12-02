@@ -34,9 +34,7 @@
   --wa: #25d366;
   --wa-hover: #1fb457;
 
-  /* Editorial Typography (Loaded in src/app/layout.tsx) */
-  --font-cormorant: "Cormorant Garamond";
-  --font-manrope: "Manrope";
+  /* Editorial Typography (Self-hosted via next/font/google in src/app/layout.tsx) */
   --serif: var(--font-cormorant, "Cormorant Garamond"), Georgia, serif;
   --sans: var(--font-manrope, "Manrope"), -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
 

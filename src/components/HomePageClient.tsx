@@ -1,20 +1,22 @@
 'use client';
 
 import React from 'react';
+import dynamic from 'next/dynamic';
 import Hero from '@/components/Hero';
 import TrustBar from '@/components/TrustBar';
 import AboutHotel from '@/components/AboutHotel';
-import RoomsSection from '@/components/RoomsSection';
-import Experiences from '@/components/Experiences';
-import FacilitiesSection from '@/components/FacilitiesSection';
-import BeyondHospitality from '@/components/BeyondHospitality';
-import Gallery from '@/components/Gallery';
-import Reviews from '@/components/Reviews';
-import LocationSection from '@/components/LocationSection';
-import CTASection from '@/components/CTASection';
-import FAQSection from '@/components/FAQSection';
-import RelatedPages from '@/components/seo/RelatedPages';
 import { useBooking } from '@/components/ClientLayout';
+
+const RoomsSection = dynamic(() => import('@/components/RoomsSection'));
+const BeyondHospitality = dynamic(() => import('@/components/BeyondHospitality'));
+const FacilitiesSection = dynamic(() => import('@/components/FacilitiesSection'));
+const Gallery = dynamic(() => import('@/components/Gallery'));
+const Experiences = dynamic(() => import('@/components/Experiences'));
+const LocationSection = dynamic(() => import('@/components/LocationSection'));
+const Reviews = dynamic(() => import('@/components/Reviews'));
+const FAQSection = dynamic(() => import('@/components/FAQSection'));
+const RelatedPages = dynamic(() => import('@/components/seo/RelatedPages'));
+const CTASection = dynamic(() => import('@/components/CTASection'));
 
 export default function HomePageClient() {
   const { openBooking } = useBooking();

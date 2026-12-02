@@ -2,6 +2,7 @@
 
 import React from 'react';
 import Link from 'next/link';
+import Image from 'next/image';
 import { ArrowRight, Utensils, Compass, Mountain } from 'lucide-react';
 import { motion } from 'framer-motion';
 import FadeIn from './animations/FadeIn';
@@ -16,10 +17,13 @@ export default function BeyondHospitality() {
     <section id="experience" className="beyond-editorial-section relative overflow-hidden">
       {/* Full-Bleed Panoramic Dal Lake Background */}
       <div className="beyond-bg-media" aria-hidden="true">
-        <img
+        <Image
           src="/images/destinations/dal-lake-shikara.jpg"
           alt="Shikara gliding across Dal Lake at golden hour in Srinagar"
-          loading="lazy"
+          fill
+          sizes="100vw"
+          quality={70}
+          style={{ objectFit: 'cover' }}
           data-gsap="parallax"
         />
         <div className="beyond-bg-scrim" />
@@ -64,11 +68,14 @@ export default function BeyondHospitality() {
                 whileHover={reducedMotion ? {} : { y: -4 }}
                 transition={{ duration: 0.3, ease: luxuryEase }}
               >
-                <div className="beyond-pillar-thumb" data-gsap="reveal-image">
-                  <img
+                <div className="beyond-pillar-thumb" data-gsap="reveal-image" style={{ position: 'relative' }}>
+                  <Image
                     src="/images/facilities/royal-wazwan-trami-dining.jpg"
                     alt="Royal Kashmiri Wazwan and saffron Samovar Kahwa served at The Aurum Srinagar"
-                    loading="lazy"
+                    fill
+                    sizes="(max-width: 768px) 92vw, 240px"
+                    quality={75}
+                    style={{ objectFit: 'cover' }}
                   />
                 </div>
                 <div className="beyond-pillar-body">
@@ -95,11 +102,14 @@ export default function BeyondHospitality() {
                 whileHover={reducedMotion ? {} : { y: -4 }}
                 transition={{ duration: 0.3, ease: luxuryEase }}
               >
-                <div className="beyond-pillar-thumb" data-gsap="reveal-image">
-                  <img
+                <div className="beyond-pillar-thumb" data-gsap="reveal-image" style={{ position: 'relative' }}>
+                  <Image
                     src="/images/gallery/dal-lake-panoramic-shikara-view.jpg"
                     alt="Dal Lake panoramic shikara view near Brein Hills Srinagar"
-                    loading="lazy"
+                    fill
+                    sizes="(max-width: 768px) 92vw, 240px"
+                    quality={75}
+                    style={{ objectFit: 'cover' }}
                   />
                 </div>
                 <div className="beyond-pillar-body">
@@ -126,11 +136,14 @@ export default function BeyondHospitality() {
                 whileHover={reducedMotion ? {} : { y: -4 }}
                 transition={{ duration: 0.3, ease: luxuryEase }}
               >
-                <div className="beyond-pillar-thumb" data-gsap="reveal-image">
-                  <img
+                <div className="beyond-pillar-thumb" data-gsap="reveal-image" style={{ position: 'relative' }}>
+                  <Image
                     src="/images/gallery/aurum-sunset-deck-srinagar-panorama.jpg"
                     alt="Open-air sunset terrace and Himalayan valley excursions from Brein Hills"
-                    loading="lazy"
+                    fill
+                    sizes="(max-width: 768px) 92vw, 240px"
+                    quality={75}
+                    style={{ objectFit: 'cover' }}
                   />
                 </div>
                 <div className="beyond-pillar-body">

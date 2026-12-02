@@ -726,9 +726,14 @@ export default function InteractiveSnowAccumulation() {
       }
     };
 
-    rafId = window.requestAnimationFrame(renderFrame);
+    const startTimer = window.setTimeout(() => {
+      lastTime = performance.now();
+      accumStartTime = lastTime;
+      rafId = window.requestAnimationFrame(renderFrame);
+    }, 400);
 
     return () => {
+      window.clearTimeout(startTimer);
       window.cancelAnimationFrame(rafId);
       window.removeEventListener('resize', resizeCanvas);
       activeTween?.kill();

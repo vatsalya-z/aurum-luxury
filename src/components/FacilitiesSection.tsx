@@ -2,6 +2,7 @@
 
 import React, { useState } from 'react';
 import Link from 'next/link';
+import Image from 'next/image';
 import {
   FaTemperatureHigh, FaMugHot, FaShower, FaWifi,
   FaUtensils, FaEgg, FaBellConcierge, FaBowlFood, FaLeaf,
@@ -171,13 +172,14 @@ export default function FacilitiesSection({
                 transition={{ duration: 0.35, ease: luxuryEase }}
               >
                 {/* Context-Matched Amenity Photograph */}
-                <div className="comfort-card-media">
-                  <motion.img
+                <div className="comfort-card-media" style={{ position: 'relative' }}>
+                  <Image
                     src={item.image}
                     alt={`${item.name} at The Aurum Luxury Collection Srinagar`}
-                    loading="lazy"
-                    whileHover={reducedMotion ? {} : { scale: 1.07 }}
-                    transition={{ duration: 0.75, ease: luxuryEase }}
+                    fill
+                    sizes="(max-width: 768px) 92vw, (max-width: 1200px) 46vw, 380px"
+                    quality={74}
+                    style={{ objectFit: 'cover' }}
                   />
                   <div className="comfort-card-scrim" aria-hidden="true" />
                   <span className="comfort-card-category">{item.categoryTitle}</span>

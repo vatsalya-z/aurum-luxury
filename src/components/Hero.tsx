@@ -143,16 +143,16 @@ export default function Hero({ onOpenBooking }: HeroProps) {
             '--hero-pos-mobile': s.mobilePosition,
           } as React.CSSProperties;
 
-          const loadProps = index === 0 ? { priority: true as const } : { loading: 'eager' as const };
+          const loadProps = index === 0 ? { priority: true as const } : { loading: 'lazy' as const };
 
           const {
             props: { srcSet: desktopSrcSet },
           } = getImageProps({
             alt: s.alt,
-            width: 2560,
-            height: 1440,
+            width: 1920,
+            height: 1080,
             sizes: '100vw',
-            quality: 95,
+            quality: 78,
             src: s.desktopImage,
             ...loadProps,
           });
@@ -161,10 +161,10 @@ export default function Hero({ onOpenBooking }: HeroProps) {
             props: { srcSet: mobileSrcSet, ...imgRest },
           } = getImageProps({
             alt: s.alt,
-            width: 1200,
-            height: 1760,
+            width: 900,
+            height: 1320,
             sizes: '100vw',
-            quality: 95,
+            quality: 78,
             src: s.mobileImage,
             ...loadProps,
           });
@@ -185,6 +185,8 @@ export default function Hero({ onOpenBooking }: HeroProps) {
                 <img
                   {...imgRest}
                   alt={s.alt}
+                  fetchPriority={index === 0 ? 'high' : 'low'}
+                  decoding={index === 0 ? 'sync' : 'async'}
                   className="hero-slide-img"
                   style={{
                     ...imgRest.style,
@@ -204,7 +206,7 @@ export default function Hero({ onOpenBooking }: HeroProps) {
 
       {/* Hero Body Content */}
       <div className="hero-body">
-        <AnimatePresence mode="wait">
+        <AnimatePresence mode="wait" initial={false}>
           <motion.div
             key={current}
             initial={reducedMotion ? false : { opacity: 0, y: 18 }}

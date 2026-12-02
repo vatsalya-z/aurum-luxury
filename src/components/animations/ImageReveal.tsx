@@ -1,6 +1,7 @@
 'use client';
 
 import React from 'react';
+import Image from 'next/image';
 import { motion } from 'framer-motion';
 import { useReducedMotion } from '@/hooks/useReducedMotion';
 import { luxuryEase } from './variants';
@@ -33,9 +34,17 @@ export function ImageReveal({
     return (
       <div
         className={className}
-        style={{ overflow: 'hidden', aspectRatio, ...style }}
+        style={{ overflow: 'hidden', position: 'relative', aspectRatio, ...style }}
       >
-        <img src={src} alt={alt} loading={loading} className={imgClassName} />
+        <Image
+          src={src}
+          alt={alt}
+          fill
+          sizes="(max-width: 768px) 100vw, 50vw"
+          quality={76}
+          className={imgClassName}
+          style={{ objectFit: 'cover' }}
+        />
       </div>
     );
   }
@@ -49,20 +58,21 @@ export function ImageReveal({
       className={className}
       style={{ overflow: 'hidden', position: 'relative', aspectRatio, ...style }}
     >
-      <motion.img
-        src={src}
-        alt={alt}
-        loading={loading}
-        className={imgClassName}
+      <motion.div
         whileHover={{ scale: hoverScale }}
         transition={{ duration: 0.55, ease: luxuryEase }}
-        style={{
-          width: '100%',
-          height: '100%',
-          objectFit: 'cover',
-          display: 'block',
-        }}
-      />
+        style={{ position: 'relative', width: '100%', height: '100%' }}
+      >
+        <Image
+          src={src}
+          alt={alt}
+          fill
+          sizes="(max-width: 768px) 100vw, 50vw"
+          quality={76}
+          className={imgClassName}
+          style={{ objectFit: 'cover' }}
+        />
+      </motion.div>
     </motion.div>
   );
 }

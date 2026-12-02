@@ -55,10 +55,10 @@ export default function PageHero({
       props: { srcSet: desktopSrcSet },
     } = getImageProps({
       alt,
-      width: 2560,
-      height: 1200,
+      width: 1920,
+      height: 900,
       sizes: '100vw',
-      quality: 94,
+      quality: 78,
       priority: true,
       src: image,
     });
@@ -67,10 +67,10 @@ export default function PageHero({
       props: { srcSet: mobileSrcSet, ...imgRest },
     } = getImageProps({
       alt,
-      width: 1200,
-      height: 1500,
+      width: 900,
+      height: 1125,
       sizes: '100vw',
-      quality: 94,
+      quality: 78,
       priority: true,
       src: mobileImage,
     });
@@ -82,6 +82,8 @@ export default function PageHero({
         <img
           {...imgRest}
           alt={alt}
+          fetchPriority="high"
+          decoding="sync"
           className="page-hero-img page-hero-img--art"
           style={imgRest.style}
         />
@@ -95,7 +97,7 @@ export default function PageHero({
         fill
         priority
         sizes="100vw"
-        quality={92}
+        quality={78}
         className="page-hero-img"
       />
     );

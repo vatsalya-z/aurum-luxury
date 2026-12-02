@@ -2,6 +2,7 @@
 
 import React, { useState, useEffect, useCallback, useRef } from 'react';
 import Link from 'next/link';
+import Image from 'next/image';
 import { X, ChevronLeft, ChevronRight, ChevronDown, ChevronUp, ZoomIn, ArrowRight } from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { GALLERY_ITEMS, GALLERY_CATEGORIES, GalleryCategory } from '@/data/gallery';
@@ -155,14 +156,15 @@ export default function Gallery({
                   aria-label={`Open photo: ${item.title}`}
                   whileHover={reducedMotion ? {} : { scale: 1.02, y: -4 }}
                   transition={{ duration: 0.35, ease: luxuryEase }}
-                  style={{ overflow: 'hidden', cursor: 'pointer' }}
+                  style={{ overflow: 'hidden', cursor: 'pointer', position: 'relative' }}
                 >
-                  <motion.img
+                  <Image
                     src={item.src}
                     alt={item.title}
-                    loading="lazy"
-                    whileHover={reducedMotion ? {} : { scale: 1.08 }}
-                    transition={{ duration: 0.7, ease: luxuryEase }}
+                    fill
+                    sizes="(max-width: 768px) 92vw, (max-width: 1200px) 48vw, 440px"
+                    quality={75}
+                    style={{ objectFit: 'cover' }}
                   />
                   <figcaption>
                     <span

@@ -2,6 +2,7 @@
 
 import React from 'react';
 import Link from 'next/link';
+import Image from 'next/image';
 import { Users, Bed, Mountain, ArrowRight } from 'lucide-react';
 import { motion } from 'framer-motion';
 import { Room } from '@/data/rooms';
@@ -50,12 +51,13 @@ export default function RoomCard({ room, index = 0, isActive = false, onEnquire 
         data-gsap="reveal-image"
         aria-label={`Explore ${room.name}`}
       >
-        <motion.img
+        <Image
           src={primaryImage.src}
           alt={primaryImage.alt}
-          loading="lazy"
-          whileHover={reducedMotion ? {} : { scale: 1.05 }}
-          transition={{ duration: 0.85, ease: luxuryEase }}
+          fill
+          sizes="(max-width: 768px) 92vw, (max-width: 1200px) 48vw, 420px"
+          quality={76}
+          style={{ objectFit: 'cover' }}
         />
         <div
           aria-hidden="true"

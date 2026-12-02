@@ -2,6 +2,7 @@
 
 import React from 'react';
 import Link from 'next/link';
+import Image from 'next/image';
 import { Calendar, ArrowRight } from 'lucide-react';
 import { FaWhatsapp } from 'react-icons/fa';
 import { motion } from 'framer-motion';
@@ -157,15 +158,14 @@ export default function CTASection({
 
   return (
     <section className={`cta cta-${variant}`} style={{ overflow: 'hidden' }}>
-      <motion.img
+      <Image
         src={displayBg}
         alt={`The Aurum Luxury Collection - ${displayHeading}`}
+        fill
+        sizes="100vw"
+        quality={72}
         className="cta-bg"
-        loading="lazy"
-        initial={reducedMotion ? {} : { scale: 1 }}
-        whileInView={reducedMotion ? {} : { scale: 1.05 }}
-        viewport={{ once: true }}
-        transition={{ duration: 7, ease: 'easeOut' }}
+        style={{ objectFit: 'cover' }}
       />
       <div className="cta-overlay" />
 

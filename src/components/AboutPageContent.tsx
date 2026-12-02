@@ -430,18 +430,13 @@ export default function AboutPageContent() {
                 >
                   {/* Card Visual with Zoom on Hover */}
                   <div style={{ position: 'relative', height: 260, overflow: 'hidden' }}>
-                    <motion.img
+                    <Image
                       src={exp.image}
                       alt={exp.alt}
-                      style={{
-                        width: '100%',
-                        height: '100%',
-                        objectFit: 'cover',
-                        display: 'block',
-                      }}
-                      loading="lazy"
-                      whileHover={reducedMotion ? {} : { scale: 1.08 }}
-                      transition={{ duration: 0.7, ease: [0.22, 1, 0.36, 1] }}
+                      fill
+                      sizes="(max-width: 768px) 92vw, (max-width: 1200px) 46vw, 400px"
+                      quality={75}
+                      style={{ objectFit: 'cover' }}
                     />
                     <div
                       style={{

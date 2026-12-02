@@ -2,6 +2,7 @@
 
 import React from 'react';
 import Link from 'next/link';
+import Image from 'next/image';
 import { ArrowRight } from 'lucide-react';
 import { FaCompass, FaMountainSun, FaShieldHalved } from 'react-icons/fa6';
 import { motion } from 'framer-motion';
@@ -104,14 +105,14 @@ export default function AboutHotel() {
             <div className="about-media-composition">
               <div className="about-img-frame about-img-frame--editorial winter-window-frame">
                 <div className="img-inner" data-gsap="reveal-image">
-                  <MountainParallax offset={20} style={{ width: '100%', height: '100%' }}>
-                    <motion.img
+                  <MountainParallax offset={20} style={{ width: '100%', height: '100%', position: 'relative' }}>
+                    <Image
                       src="/images/hero/aurum-estate-brein-hills.png"
                       alt="The Aurum Luxury Collection property nestled in Brein Hills Srinagar overlooking Dal Lake"
-                      loading="lazy"
-                      whileHover={reducedMotion ? {} : { scale: 1.04 }}
-                      transition={{ duration: 0.85, ease: luxuryEase }}
-                      style={{ width: '100%', height: '112%', marginTop: '-6%', objectFit: 'cover' }}
+                      fill
+                      sizes="(max-width: 768px) 100vw, 50vw"
+                      quality={76}
+                      style={{ objectFit: 'cover' }}
                     />
                   </MountainParallax>
                   <div className="about-media-scrim" aria-hidden="true" />
@@ -124,10 +125,13 @@ export default function AboutHotel() {
 
               {/* Asymmetric Architectural Craft Inset */}
               <div className="about-secondary-inset" data-gsap="reveal-image">
-                <img
+                <Image
                   src="/images/gallery/aurum-aframe-chalets-courtyard-dusk.jpg"
                   alt="Handcrafted Kashmiri timber A-frame chalets glowing softly at twilight in Brein Hills"
-                  loading="lazy"
+                  fill
+                  sizes="(max-width: 768px) 70vw, 240px"
+                  quality={75}
+                  style={{ objectFit: 'cover' }}
                 />
                 <div className="about-secondary-inset-cap">
                   <span>Kashmiri Craft</span>

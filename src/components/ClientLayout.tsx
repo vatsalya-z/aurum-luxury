@@ -1,15 +1,20 @@
 'use client';
 
 import React, { useState, createContext, useContext } from 'react';
+import dynamic from 'next/dynamic';
 import Header from './Header';
 import Footer from './Footer';
-import BookingModal from './BookingModal';
 import FloatingActions from './FloatingActions';
 import FloatingBookingBar from './FloatingBookingBar';
 import MobileStickyBar from './MobileStickyBar';
 import PageTransition from './animations/PageTransition';
-import GsapScrollEffects from './animations/GsapScrollEffects';
-import InteractiveSnowAccumulation from './animations/InteractiveSnowAccumulation';
+
+const BookingModal = dynamic(() => import('./BookingModal'), { ssr: false });
+const GsapScrollEffects = dynamic(() => import('./animations/GsapScrollEffects'), { ssr: false });
+const InteractiveSnowAccumulation = dynamic(
+  () => import('./animations/InteractiveSnowAccumulation'),
+  { ssr: false }
+);
 
 export interface BookingOptions {
   roomName?: string;
@@ -74,13 +79,15 @@ export default function ClientLayout({ children }: { children: React.ReactNode }
 
       <Footer />
 
-      <BookingModal
-        isOpen={isModalOpen}
-        onClose={closeBooking}
-        initialRoom={selectedRoom}
-        initialCheckIn={selectedCheckIn}
-        initialCheckOut={selectedCheckOut}
-      />
+      {isModalOpen && (
+        <BookingModal
+          isOpen={isModalOpen}
+          onClose={closeBooking}
+          initialRoom={selectedRoom}
+          initialCheckIn={selectedCheckIn}
+          initialCheckOut={selectedCheckOut}
+        />
+      )}
 
       {/* Floating Actions on Desktop */}
       <FloatingActions onOpenBooking={() => openBooking()} />

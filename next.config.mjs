@@ -1,17 +1,23 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   reactStrictMode: true,
+  compress: true,
+  poweredByHeader: false,
+  experimental: {
+    optimizePackageImports: ['lucide-react', 'react-icons', 'framer-motion'],
+  },
   webpack: (config, { dev }) => {
-    if (dev) {
-      // Disable Webpack disk packfile caching in development on Windows
-      // This eliminates "ENOENT: no such file or directory, stat ...\10.pack.gz" crashes and chunk 500 errors
+    if (dev && process.platform === 'win32') {
+      // Disable Webpack disk packfile caching in development on Windows only
       config.cache = false;
     }
     return config;
   },
   images: {
     formats: ['image/avif', 'image/webp'],
-    deviceSizes: [360, 480, 640, 750, 828, 1080, 1200, 1440, 1920, 2560],
+    minimumCacheTTL: 2592000,
+    deviceSizes: [360, 480, 640, 750, 828, 1080, 1200, 1440, 1920],
+    imageSizes: [64, 128, 256, 384],
     remotePatterns: [
       {
         protocol: 'https',
@@ -30,6 +36,19 @@ const nextConfig = {
         hostname: 'images.unsplash.com',
       },
     ],
+  },
+  async headers() {
+    return [
+      {
+        source: '/images/:path*',
+        headers: [
+          {
+            key: 'Cache-Control',
+            value: 'public, max-age=31536000, immutable',
+          },
+        ],
+      },
+    ];
   },
 };
 

@@ -172,7 +172,7 @@ export default function WinterSnowfall({
       const rect = parent ? parent.getBoundingClientRect() : canvas.getBoundingClientRect();
       width = Math.max(1, Math.floor(rect.width));
       height = Math.max(1, Math.floor(rect.height));
-      dpr = Math.min(window.devicePixelRatio || 1, 2);
+      dpr = Math.min(window.devicePixelRatio || 1, width < 768 ? 1.25 : 1.75);
 
       canvas.width = Math.floor(width * dpr);
       canvas.height = Math.floor(height * dpr);
@@ -292,9 +292,10 @@ export default function WinterSnowfall({
 
     window.addEventListener('resize', resize, { passive: true });
     document.addEventListener('visibilitychange', handleVisibility);
-    startLoop();
+    const startTimer = window.setTimeout(startLoop, 350);
 
     return () => {
+      window.clearTimeout(startTimer);
       stopLoop();
       observer?.disconnect();
       window.removeEventListener('resize', resize);
