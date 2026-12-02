@@ -34,8 +34,8 @@ import { useReducedMotion } from '@/hooks/useReducedMotion';
 import { luxuryEase } from '@/components/animations/variants';
 
 const DISCOVERY_MEDIA: Record<string, string> = {
-  '/rooms': '/images/rooms/elegant-chalet-lounge.png',
-  '/facilities': '/images/gallery/evening-property-illumination.png',
+  '/rooms': '/images/rooms/elegant-chalet-lounge.jpg',
+  '/facilities': '/images/gallery/evening-property-illumination.jpg',
   '/experiences': '/images/experience/srinagar-attractions-itinerary-guide.jpg',
 };
 
@@ -97,10 +97,10 @@ export default function ContactPageContent() {
     props: { srcSet: desktopHeroSrcSet },
   } = getImageProps({
     alt: 'Illuminated A-frame mountain chalets and stone courtyard at The Aurum Luxury Collection in Brein Hills, Srinagar',
-    width: 2560,
-    height: 1200,
+    width: 1920,
+    height: 900,
     sizes: '100vw',
-    quality: 94,
+    quality: 78,
     priority: true,
     src: '/images/hero/aurum-contact-hero-desktop.jpg',
   });
@@ -109,10 +109,10 @@ export default function ContactPageContent() {
     props: { srcSet: mobileHeroSrcSet, ...heroImgRest },
   } = getImageProps({
     alt: 'Illuminated A-frame mountain chalets and stone courtyard at The Aurum Luxury Collection in Brein Hills, Srinagar',
-    width: 1200,
-    height: 1500,
+    width: 900,
+    height: 1125,
     sizes: '100vw',
-    quality: 94,
+    quality: 78,
     priority: true,
     src: '/images/hero/aurum-contact-hero-mobile.jpg',
   });

@@ -23,11 +23,11 @@ export const ATTRACTIONS: Attraction[] = [
     description:
       'The iconic jewel of Srinagar. Experience tranquil Shikara rides, vibrant floating vegetable markets, and traditional wooden houseboats framed by snow-dusted mountains.',
     highlight: 'Sunset Shikara cruises & floating flower bazaars',
-    image: '/images/rooms/sunset-chalet-panoramic-view.png',
+    image: '/images/rooms/sunset-chalet-panoramic-view.jpg',
     alt: 'Traditional Shikara boat gliding across shimmering golden sunset reflections on Dal Lake Srinagar',
     gallery: [
       {
-        src: '/images/rooms/sunset-chalet-panoramic-view.png',
+        src: '/images/rooms/sunset-chalet-panoramic-view.jpg',
         caption: 'Golden Sunset Reflections & Houseboats on Dal Lake',
       },
       {

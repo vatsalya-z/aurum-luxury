@@ -195,10 +195,10 @@ export default function FacilitiesPageContent() {
     props: { srcSet: desktopHeroSrcSet },
   } = getImageProps({
     alt: 'Handcrafted Kashmiri walnut Khatamband lounge, copper Samovar Kahwa service, and panoramic Dal Lake mountain views at The Aurum Srinagar',
-    width: 2560,
-    height: 1440,
+    width: 1920,
+    height: 1080,
     sizes: '100vw',
-    quality: 96,
+    quality: 78,
     priority: true,
     src: '/images/hero/aurum-facilities-hero-desktop.jpg',
   });
@@ -207,10 +207,10 @@ export default function FacilitiesPageContent() {
     props: { srcSet: mobileHeroSrcSet, ...heroImgRest },
   } = getImageProps({
     alt: 'Handcrafted Kashmiri Khatamband hospitality lounge and Dal Lake mountain vista at The Aurum Srinagar',
-    width: 1200,
-    height: 1500,
+    width: 900,
+    height: 1125,
     sizes: '100vw',
-    quality: 96,
+    quality: 78,
     priority: true,
     src: '/images/hero/aurum-facilities-hero-mobile.jpg',
   });

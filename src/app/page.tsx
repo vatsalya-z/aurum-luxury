@@ -10,7 +10,7 @@ export const metadata: Metadata = buildPageMetadata({
     'Experience refined luxury in Brein Hills, Astanpora, Srinagar. Handcrafted timber cottages, panoramic Dal View chalets, dining, and warm Kashmir hospitality.',
   path: '/',
   keywords: KEYWORD_MAP.home.secondaryKeywords,
-  image: '/images/hero/aurum-estate-brein-hills.png',
+  image: '/images/hero/aurum-estate-brein-hills.jpg',
 });
 
 export default function HomePage() {

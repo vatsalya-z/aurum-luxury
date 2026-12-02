@@ -65,7 +65,7 @@ export const metadata: Metadata = {
     siteName: HOTEL_INFO.fullName,
     images: [
       {
-        url: `${SITE_URL}/images/hero/aurum-estate-brein-hills.png`,
+        url: `${SITE_URL}/images/hero/aurum-estate-brein-hills.jpg`,
         width: 1200,
         height: 630,
         alt: 'The Aurum Luxury Collection property nestled in Brein Hills Srinagar',
@@ -78,7 +78,7 @@ export const metadata: Metadata = {
     description:
       'Discover an exceptional stay in Brein Hills, Astanpora. Handcrafted cottages, panoramic Dal Lake views, and refined Kashmiri hospitality.',
     images: [
-      `${SITE_URL}/images/hero/aurum-estate-brein-hills.png`,
+      `${SITE_URL}/images/hero/aurum-estate-brein-hills.jpg`,
     ],
   },
   alternates: {

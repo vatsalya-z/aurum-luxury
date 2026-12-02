@@ -169,7 +169,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     title: 'Luxury Bedroom Cottage Handcrafted Interior',
     description:
       'Bespoke wooden panelling, warm ambient lighting, and plush king-size bed inside our hillside cottage.',
-    src: '/images/rooms/luxury-cottage-bedroom.png',
+    src: '/images/rooms/luxury-cottage-bedroom.jpg',
     featured: true,
     locationTag: 'Luxury Cottage',
   },
@@ -179,7 +179,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     title: 'Luxury Cottage Fireside Seating Nook',
     description:
       'Intimate living corner crafted with regional Kashmiri woodwork and plush upholstered seating.',
-    src: '/images/rooms/luxury-cottage-seating.png',
+    src: '/images/rooms/luxury-cottage-seating.jpg',
     locationTag: 'Cottage Lounge',
   },
   {
@@ -188,7 +188,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     title: 'Cottage Dressing & Wardrobe Alcove',
     description:
       'Spacious suite layout featuring built-in timber wardrobes, luggage bench, and curated guest amenities.',
-    src: '/images/rooms/luxury-cottage-interior.png',
+    src: '/images/rooms/luxury-cottage-interior.jpg',
     locationTag: 'Luxury Cottage',
   },
   {
@@ -197,7 +197,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     title: 'Designer Ensuite Marble & Rain Shower',
     description:
       'Pristine modern bathroom fittings with 24-hour hot water, backlit vanity mirror, and premium toiletries.',
-    src: '/images/rooms/luxury-cottage-bathroom.png',
+    src: '/images/rooms/luxury-cottage-bathroom.jpg',
     locationTag: 'Ensuite Bath',
   },
   {
@@ -206,7 +206,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     title: 'Bespoke Stone Vanity & Bath Suite',
     description:
       'Contemporary stonework vanity counter and refined fixtures designed for effortless mountain comfort.',
-    src: '/images/rooms/luxury-cottage-vanity.png',
+    src: '/images/rooms/luxury-cottage-vanity.jpg',
     locationTag: 'Suite Bath',
   },
   {
@@ -215,7 +215,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     title: 'Sunset View Chalet Private Viewing Terrace',
     description:
       'Elevated private timber deck offering sweeping views across the Zabarwan foothills and Dal Lake.',
-    src: '/images/rooms/sunset-chalet-terrace.png',
+    src: '/images/rooms/sunset-chalet-terrace.jpg',
     locationTag: 'Private Terrace',
   },
   {
@@ -224,7 +224,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     title: 'Chalet Panoramic Window Lounge',
     description:
       'Natural cedar woodwork and relaxing armchair corner framing the Srinagar valley sky.',
-    src: '/images/rooms/elegant-chalet-lounge.png',
+    src: '/images/rooms/elegant-chalet-lounge.jpg',
     locationTag: 'Chalet Lounge',
   },
   {
@@ -261,7 +261,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     title: 'The Aurum Dining Hall & Authentic Wazwan',
     description:
       'Warm ambient restaurant serving traditional Kashmiri Wazwan specialties alongside Indian and continental favourites.',
-    src: '/images/facilities/dining-hall-wazwan.png',
+    src: '/images/facilities/dining-hall-wazwan.jpg',
     locationTag: 'Wazwan Kitchen',
   },
   {
@@ -288,7 +288,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     title: 'Bespoke Breakfast & Table Setting',
     description:
       'Freshly prepared morning spreads and personalized family dining arrangements.',
-    src: '/images/facilities/breakfast-dining-spread.png',
+    src: '/images/facilities/breakfast-dining-spread.jpg',
     locationTag: 'Morning Service',
   },
   {
@@ -306,7 +306,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     title: 'Landscaped Hillside Walkway',
     description:
       'Gentle stone paths and manicured greenery connecting the cottages, chalets, and dining pavilion.',
-    src: '/images/gallery/courtyard-hillside-walkway.png',
+    src: '/images/gallery/courtyard-hillside-walkway.jpg',
     locationTag: 'Estate Grounds',
   },
   {
@@ -315,7 +315,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     title: 'Evening Estate Illumination',
     description:
       'Atmospheric architectural lighting creating an inviting mountain sanctuary after sunset.',
-    src: '/images/gallery/evening-property-illumination.png',
+    src: '/images/gallery/evening-property-illumination.jpg',
     locationTag: 'Dusk Ambience',
   },
   {

@@ -46,8 +46,8 @@ const SIGHT_FILTERS: SightFilter[] = [
 ];
 
 const DISCOVERY_MEDIA: Record<string, string> = {
-  '/rooms': '/images/rooms/elegant-chalet-lounge.png',
-  '/facilities': '/images/gallery/evening-property-illumination.png',
+  '/rooms': '/images/rooms/elegant-chalet-lounge.jpg',
+  '/facilities': '/images/gallery/evening-property-illumination.jpg',
   '/contact': '/images/hero/aurum-contact-hero-desktop.jpg',
 };
 
@@ -110,10 +110,10 @@ export default function ExperiencesPageContent() {
     props: { srcSet: desktopHeroSrcSet },
   } = getImageProps({
     alt: 'Snow-capped Himalayan mountains rising above Dal Lake with traditional Kashmiri Shikaras in Srinagar',
-    width: 2560,
-    height: 1708,
+    width: 1920,
+    height: 1280,
     sizes: '100vw',
-    quality: 96,
+    quality: 78,
     priority: true,
     src: '/images/hero/aurum-experiences-hero-desktop.jpg',
   });
@@ -122,10 +122,10 @@ export default function ExperiencesPageContent() {
     props: { srcSet: mobileHeroSrcSet, ...heroImgRest },
   } = getImageProps({
     alt: 'Snow-capped Himalayan mountains rising above Dal Lake with traditional Kashmiri Shikaras in Srinagar',
-    width: 1200,
-    height: 1500,
+    width: 900,
+    height: 1125,
     sizes: '100vw',
-    quality: 96,
+    quality: 78,
     priority: true,
     src: '/images/hero/aurum-experiences-hero-mobile.jpg',
   });

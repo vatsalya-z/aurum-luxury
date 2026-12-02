@@ -107,7 +107,7 @@ export default function AboutHotel() {
                 <div className="img-inner" data-gsap="reveal-image">
                   <MountainParallax offset={20} style={{ width: '100%', height: '100%', position: 'relative' }}>
                     <Image
-                      src="/images/hero/aurum-estate-brein-hills.png"
+                      src="/images/hero/aurum-estate-brein-hills.jpg"
                       alt="The Aurum Luxury Collection property nestled in Brein Hills Srinagar overlooking Dal Lake"
                       fill
                       sizes="(max-width: 768px) 100vw, 50vw"

@@ -40,7 +40,7 @@ export async function generateMetadata({ params }: RoomPageProps): Promise<Metad
       'Brein Hills luxury stay',
       'Kashmir chalet booking',
     ],
-    image: room.images[0]?.src || '/images/hero/aurum-estate-brein-hills.png',
+    image: room.images[0]?.src || '/images/hero/aurum-estate-brein-hills.jpg',
   });
 }
 

@@ -81,10 +81,10 @@ export default function GalleryPageContent() {
     props: { srcSet: desktopHeroSrcSet },
   } = getImageProps({
     alt: 'Illuminated glass-fronted A-frame chalets and stone courtyard at twilight against the Zabarwan mountains at The Aurum Srinagar',
-    width: 2560,
-    height: 1437,
+    width: 1920,
+    height: 1078,
     sizes: '100vw',
-    quality: 96,
+    quality: 78,
     priority: true,
     src: '/images/hero/aurum-gallery-hero-desktop.jpg',
   });
@@ -93,10 +93,10 @@ export default function GalleryPageContent() {
     props: { srcSet: mobileHeroSrcSet, ...heroImgRest },
   } = getImageProps({
     alt: 'Illuminated glass-fronted A-frame chalets and stone walkway at blue hour at The Aurum Srinagar',
-    width: 1200,
-    height: 1600,
+    width: 900,
+    height: 1200,
     sizes: '100vw',
-    quality: 96,
+    quality: 78,
     priority: true,
     src: '/images/hero/aurum-gallery-hero-mobile.jpg',
   });

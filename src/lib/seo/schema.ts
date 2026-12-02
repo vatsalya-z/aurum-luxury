@@ -17,14 +17,14 @@ export function generateHotelSchema() {
     description:
       'The Aurum Luxury Collection by Stay Pattern is a 4-star boutique hotel in 23A Brein Hills, Astanpora, Srinagar, Jammu & Kashmir, offering luxury cottages, Dal View chalets, dining, and warm Kashmiri hospitality.',
     url: SITE_URL,
-    logo: `${SITE_URL}/images/hero/aurum-estate-brein-hills.png`,
+    logo: `${SITE_URL}/images/hero/aurum-estate-brein-hills.jpg`,
     image: [
-      `${SITE_URL}/images/hero/aurum-estate-brein-hills.png`,
+      `${SITE_URL}/images/hero/aurum-estate-brein-hills.jpg`,
       `${SITE_URL}/images/gallery/aurum-sunset-deck-srinagar-panorama.jpg`,
       `${SITE_URL}/images/gallery/aurum-aframe-chalets-mountain-panorama.jpg`,
       `${SITE_URL}/images/gallery/aurum-sunset-chalet-emerald-suite.jpg`,
       `${SITE_URL}/images/gallery/aurum-luxury-cottage-master-suite.jpg`,
-      `${SITE_URL}/images/facilities/dining-hall-wazwan.png`,
+      `${SITE_URL}/images/facilities/dining-hall-wazwan.jpg`,
     ],
     sameAs: [
       HOTEL_INFO.urls.googleHotels,
@@ -144,7 +144,7 @@ export function generateWebSiteSchema() {
       '@type': 'Organization',
       '@id': `${SITE_URL}/#organization`,
       name: HOTEL_INFO.fullName,
-      logo: `${SITE_URL}/images/hero/aurum-estate-brein-hills.png`,
+      logo: `${SITE_URL}/images/hero/aurum-estate-brein-hills.jpg`,
     },
     inLanguage: 'en-IN',
   };
@@ -158,7 +158,7 @@ export function generateOrganizationSchema() {
     name: HOTEL_INFO.fullName,
     alternateName: 'Stay Pattern Kashmir',
     url: SITE_URL,
-    logo: `${SITE_URL}/images/hero/aurum-estate-brein-hills.png`,
+    logo: `${SITE_URL}/images/hero/aurum-estate-brein-hills.jpg`,
     contactPoint: [
       {
         '@type': 'ContactPoint',

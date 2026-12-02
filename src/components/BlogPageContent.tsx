@@ -81,10 +81,10 @@ export default function BlogPageContent() {
     props: { srcSet: desktopHeroSrcSet },
   } = getImageProps({
     alt: 'Open-air sunset terrace at The Aurum overlooking Brein Hills pines, Dal Lake and golden twilight over Srinagar',
-    width: 2560,
-    height: 1440,
+    width: 1920,
+    height: 1080,
     sizes: '100vw',
-    quality: 96,
+    quality: 78,
     priority: true,
     src: '/images/hero/aurum-blog-hero-desktop.jpg',
   });
@@ -93,10 +93,10 @@ export default function BlogPageContent() {
     props: { srcSet: mobileHeroSrcSet, ...heroImgRest },
   } = getImageProps({
     alt: 'Sunrise and Dal Lake panorama framed from The Aurum chalet balcony in Srinagar',
-    width: 1200,
-    height: 1500,
+    width: 900,
+    height: 1125,
     sizes: '100vw',
-    quality: 96,
+    quality: 78,
     priority: true,
     src: '/images/hero/aurum-blog-hero-mobile.jpg',
   });
