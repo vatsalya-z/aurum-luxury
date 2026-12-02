@@ -1,4 +1,5 @@
 import type { Metadata, Viewport } from 'next';
+import Script from 'next/script';
 import { Cormorant_Garamond, Manrope } from 'next/font/google';
 import '@/styles/globals.css';
 import ClientLayout from '@/components/ClientLayout';
@@ -96,7 +97,9 @@ export const metadata: Metadata = {
     },
   },
   verification: {
-    google: process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION || undefined,
+    google:
+      process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION ||
+      '_6sLkhoUeF08gXueMX9GC4K1cjbpkXqZhgqrqcmlc1s',
     other: {
       'msvalidate.01': process.env.NEXT_PUBLIC_BING_SITE_VERIFICATION || '',
     },
@@ -115,6 +118,18 @@ export default function RootLayout({
         <meta name="mobile-web-app-capable" content="yes" />
       </head>
       <body>
+        {/* Google Tag Manager (Non-blocking afterInteractive) */}
+        <Script
+          id="gtm-script"
+          src="https://www.googletagmanager.com/gtm.js?id=GTM-NDHBPXPP"
+          strategy="afterInteractive"
+        />
+        <Script id="gtm-init" strategy="afterInteractive">
+          {`window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());`}
+        </Script>
+
         {/* Core Global Structured Data */}
         <JsonLd type="Hotel" />
         <JsonLd type="WebSite" />
