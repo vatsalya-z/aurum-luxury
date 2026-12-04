@@ -48,15 +48,15 @@ export default function AboutHotel() {
         {/* Main Editorial Split: Copy Left (Desktop) / Centered Top (Mobile), Landscape Image Right */}
         <div className="about-editorial-grid">
           <FadeIn direction="up" className="about-editorial-copy">
-            {/* Mobile Monogram Emblem (Visible in Mobile Reference Layout) */}
+            {/* Mobile Original Brand Logo Emblem */}
             <div className="about-mobile-emblem">
-              <motion.span
-                className="brand-mark brand-mark--luxe"
-                whileHover={reducedMotion ? {} : { rotate: 4, scale: 1.05 }}
-                transition={{ duration: 0.3 }}
-              >
-                A
-              </motion.span>
+              <Image
+                src="/images/aurum-logo-dark.png"
+                alt={HOTEL_INFO.fullName}
+                width={156}
+                height={91}
+                className="about-mobile-logo-img"
+              />
             </div>
 
             <span className="eyebrow eyebrow-wide about-eyebrow">

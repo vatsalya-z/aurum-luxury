@@ -2,6 +2,7 @@
 
 import React, { useState, useEffect } from 'react';
 import Link from 'next/link';
+import Image from 'next/image';
 import { usePathname, useRouter } from 'next/navigation';
 import {
   Calendar,
@@ -119,12 +120,15 @@ export default function Header({ onOpenBooking }: HeaderProps) {
               </button>
             )}
 
-            <Link href="/" className="brand" aria-label="The Aurum Luxury Collection Home">
-              <span className="brand-mark brand-mark--luxe">A</span>
-              <div className="brand-info">
-                <span className="brand-title">THE AURUM</span>
-                <span className="brand-sub">by Stay Pattern</span>
-              </div>
+            <Link href="/" className="brand brand--logo" aria-label={HOTEL_INFO.fullName}>
+              <Image
+                src="/images/aurum-logo-white.png"
+                alt={HOTEL_INFO.fullName}
+                width={160}
+                height={93}
+                priority
+                className="brand-logo-img"
+              />
             </Link>
           </div>
 
@@ -212,10 +216,14 @@ export default function Header({ onOpenBooking }: HeaderProps) {
               {/* Compact Hotel Summary Card */}
               <div className="sheet-header-card">
                 <div style={{ minWidth: 0 }}>
-                  <div style={{ display: 'flex', alignItems: 'center', gap: 8, flexWrap: 'wrap' }}>
-                    <strong style={{ color: '#fff', fontFamily: 'var(--serif)', fontSize: '1.15rem', letterSpacing: '0.02em' }}>
-                      THE AURUM
-                    </strong>
+                  <div style={{ display: 'flex', alignItems: 'center', gap: 10, flexWrap: 'wrap' }}>
+                    <Image
+                      src="/images/aurum-logo-white.png"
+                      alt={HOTEL_INFO.fullName}
+                      width={116}
+                      height={68}
+                      className="sheet-brand-logo-img"
+                    />
                     <span
                       style={{
                         fontSize: '0.75rem',

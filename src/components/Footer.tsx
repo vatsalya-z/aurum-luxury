@@ -2,6 +2,7 @@
 
 import React from 'react';
 import Link from 'next/link';
+import Image from 'next/image';
 import { MapPin, Mail, ArrowUpRight } from 'lucide-react';
 import { FaPhoneAlt } from 'react-icons/fa';
 import { HOTEL_INFO } from '@/data/hotelInfo';
@@ -20,12 +21,14 @@ export default function Footer() {
         <ScrollReveal className="cols" staggerChildren={0.1}>
           {/* Column 1: Brand Logo & Mission (Footer About Us) */}
           <ScrollRevealItem className="footer-about">
-            <Link href="/" className="brand" style={{ marginBottom: 20 }}>
-              <span className="brand-mark">A</span>
-              <div className="brand-info">
-                <span className="brand-title">THE AURUM</span>
-                <span className="brand-sub">by Stay Pattern</span>
-              </div>
+            <Link href="/" className="brand brand--logo" style={{ marginBottom: 16 }} aria-label={HOTEL_INFO.fullName}>
+              <Image
+                src="/images/aurum-logo-white.png"
+                alt={HOTEL_INFO.fullName}
+                width={200}
+                height={117}
+                className="footer-brand-logo-img"
+              />
             </Link>
 
             <p style={{ marginTop: 20, color: '#DDD8CE', fontSize: '0.94rem', lineHeight: 1.75, maxWidth: 360 }}>

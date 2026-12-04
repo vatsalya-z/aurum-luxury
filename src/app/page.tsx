@@ -5,7 +5,7 @@ import { KEYWORD_MAP } from '@/data/seo/keywordMap';
 import HomePageClient from '@/components/HomePageClient';
 
 export const metadata: Metadata = buildPageMetadata({
-  title: 'The Aurum Luxury Collection | Luxury Boutique Hotel in Srinagar',
+  title: 'Aurum Luxury Collection by Stay Pattern - Dal View | Luxury Hotel in Srinagar',
   description:
     'Experience refined luxury in Brein Hills, Astanpora, Srinagar. Handcrafted timber cottages, panoramic Dal View chalets, dining, and warm Kashmir hospitality.',
   path: '/',

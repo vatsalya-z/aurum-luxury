@@ -1,11 +1,11 @@
 {
-  "name": "The Aurum Luxury Collection",
-  "short_name": "The Aurum",
+  "name": "Aurum Luxury Collection by Stay Pattern - Dal View",
+  "short_name": "Aurum Dal View",
   "description": "Boutique hillside sanctuary in Brein Hills, Astanpora, Srinagar overlooking Dal Lake.",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#0A1628",
-  "theme_color": "#0A1628",
+  "background_color": "#142A25",
+  "theme_color": "#142A25",
   "orientation": "portrait-primary",
   "icons": [
     {

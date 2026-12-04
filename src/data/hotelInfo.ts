@@ -51,8 +51,8 @@ export interface HotelInfo {
 
 export const HOTEL_INFO: HotelInfo = {
   name: 'The Aurum',
-  brand: 'The Aurum Luxury Collection',
-  fullName: 'The Aurum Luxury Collection by Stay Pattern',
+  brand: 'Aurum Luxury Collection',
+  fullName: 'Aurum Luxury Collection by Stay Pattern - Dal View',
   address: {
     line1: '23A, Brein Hills',
     locality: 'Astanpora',
@@ -63,10 +63,10 @@ export const HOTEL_INFO: HotelInfo = {
     full: '23A, Brein Hills, Astanpora, Srinagar, Jammu and Kashmir, India – 191121',
   },
   contact: {
-    phone: '+919906973130',
-    phoneDisplay: '+91 99069 73130',
-    whatsapp: '919906973130',
-    whatsappDisplay: '+91 99069 73130',
+    phone: '+919622333330',
+    phoneDisplay: '+91 96223 33330',
+    whatsapp: '919622333330',
+    whatsappDisplay: '+91 96223 33330',
     email: 'reservations@staypattern.com',
     isVerifiedPhone: true,
     isVerifiedEmail: false,
