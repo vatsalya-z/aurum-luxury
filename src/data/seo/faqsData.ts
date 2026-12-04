@@ -41,7 +41,7 @@ export const PAGE_FAQS: Record<string, FAQData[]> = {
       id: 'home-6-direct-booking',
       category: 'General',
       question: 'How can I book directly with the hotel for the best seasonal tariffs?',
-      answer: 'You can submit an enquiry directly through our website booking form, which connects immediately to our official WhatsApp reservation desk (+91 94190 00000). Direct bookings receive our best guaranteed seasonal tariffs with zero third-party OTA surcharges.',
+      answer: 'You can submit an enquiry directly through our website booking form, which connects immediately to our official WhatsApp reservation desk (+91 99069 73130). Direct bookings receive our best guaranteed seasonal tariffs with zero third-party OTA surcharges.',
     },
   ],
 
@@ -191,7 +191,7 @@ export const PAGE_FAQS: Record<string, FAQData[]> = {
       id: 'gallery-5-walkthrough-videos',
       category: 'Gallery',
       question: 'Can I request additional photos or video walkthroughs of a specific cottage before booking?',
-      answer: 'Yes, our reservations team will gladly share current smartphone video walkthroughs and additional detailed photos of any specific cottage or chalet via WhatsApp (+91 94190 00000) prior to your reservation.',
+      answer: 'Yes, our reservations team will gladly share current smartphone video walkthroughs and additional detailed photos of any specific cottage or chalet via WhatsApp (+91 99069 73130) prior to your reservation.',
     },
     {
       id: 'gallery-6-dining-facilities-photos',
@@ -224,7 +224,7 @@ export const PAGE_FAQS: Record<string, FAQData[]> = {
       id: 'contact-4-fastest-contact',
       category: 'Location',
       question: 'What is the easiest way to contact the reservation desk for immediate assistance?',
-      answer: 'Our WhatsApp desk at +91 94190 00000 operates 24/7 and is the fastest way to check real-time cottage availability, request tariffs, or get navigation assistance while en route.',
+      answer: 'Our WhatsApp desk at +91 99069 73130 operates 24/7 and is the fastest way to check real-time cottage availability, request tariffs, or get navigation assistance while en route.',
     },
     {
       id: 'contact-5-modify-enquiry',

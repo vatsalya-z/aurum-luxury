@@ -63,13 +63,12 @@ export const HOTEL_INFO: HotelInfo = {
     full: '23A, Brein Hills, Astanpora, Srinagar, Jammu and Kashmir, India – 191121',
   },
   contact: {
-    // Kept in centralized configuration fields until directly verified by property management
-    phone: '+919419000000',
-    phoneDisplay: '+91 (0) 9419 000000',
-    whatsapp: '919419000000',
-    whatsappDisplay: '+91 94190 00000',
+    phone: '+919906973130',
+    phoneDisplay: '+91 99069 73130',
+    whatsapp: '919906973130',
+    whatsappDisplay: '+91 99069 73130',
     email: 'reservations@staypattern.com',
-    isVerifiedPhone: false,
+    isVerifiedPhone: true,
     isVerifiedEmail: false,
   },
   checkIn: '2:00 PM',
