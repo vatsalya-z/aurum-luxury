@@ -349,11 +349,13 @@ export default function ContactPageContent() {
               <div className="contact-estate-card">
                 <div className="contact-estate-media">
                   <Image
-                    src="/images/facilities/estate-private-parking.jpg"
+                    src="/images/gallery/courtyard-hillside-walkway.jpg"
                     alt="Gated cobblestone driveway and private parking court at The Aurum Luxury Collection Dal Lake Boulevard Road"
                     width={960}
                     height={540}
-                    quality={88}
+                    quality={75}
+                    loading="eager"
+                    decoding="async"
                     sizes="(max-width: 1024px) 100vw, 44vw"
                     className="contact-estate-img"
                   />
@@ -606,7 +608,9 @@ export default function ContactPageContent() {
                         alt={link.title}
                         width={640}
                         height={420}
-                        quality={86}
+                        quality={75}
+                        loading="eager"
+                        decoding="async"
                         sizes="(max-width: 768px) 50vw, 33vw"
                         className="rooms-discover-img"
                       />

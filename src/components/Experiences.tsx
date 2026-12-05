@@ -74,7 +74,9 @@ export default function Experiences({
                         alt={item.alt}
                         width={760}
                         height={480}
-                        quality={90}
+                        quality={75}
+                        loading="eager"
+                        decoding="async"
                         sizes="(max-width: 639px) 84vw, (max-width: 1024px) 50vw, 33vw"
                         className="exp-escape-img"
                       />

@@ -27,6 +27,8 @@ export default function Footer() {
                 alt={HOTEL_INFO.fullName}
                 width={200}
                 height={117}
+                loading="eager"
+                decoding="async"
                 className="footer-brand-logo-img"
               />
             </Link>

@@ -136,7 +136,10 @@ export default function RoomShowcaseSuite({
                   alt={currentImg.alt}
                   width={1448}
                   height={1086}
-                  quality={92}
+                  quality={75}
+                  priority={index === 0}
+                  loading={index === 0 ? undefined : 'eager'}
+                  decoding="async"
                   sizes="(max-width: 1024px) 100vw, 56vw"
                   className="rsuite-stage-img"
                 />
@@ -219,7 +222,9 @@ export default function RoomShowcaseSuite({
                       alt={tile.img.alt}
                       width={480}
                       height={360}
-                      quality={84}
+                      quality={75}
+                      loading="eager"
+                      decoding="async"
                       sizes="(max-width: 768px) 33vw, 18vw"
                       className="rsuite-mosaic-img"
                     />
@@ -418,7 +423,7 @@ export default function RoomShowcaseSuite({
                     alt={currentImg.alt}
                     width={1448}
                     height={1086}
-                    quality={95}
+                    quality={82}
                     sizes="95vw"
                     className="rsuite-lightbox-img"
                   />

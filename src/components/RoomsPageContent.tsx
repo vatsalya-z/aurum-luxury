@@ -528,10 +528,7 @@ export default function RoomsPageContent() {
                   activeFilter === 'All' && photo.featured ? 'rooms-mosaic-card--wide' : ''
                 }`}
                 onClick={() => setGalleryLightboxIdx(idx)}
-                initial={reducedMotion ? { opacity: 1 } : { opacity: 0, y: 20 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true, amount: 0.1 }}
-                transition={{ duration: 0.45, delay: (idx % 4) * 0.05, ease: luxuryEase }}
+                transition={{ duration: 0.35, ease: luxuryEase }}
                 aria-label={`Enlarge ${photo.title}`}
               >
                 <Image
@@ -539,7 +536,9 @@ export default function RoomsPageContent() {
                   alt={`${photo.title} — ${photo.subtitle}`}
                   width={900}
                   height={675}
-                  quality={88}
+                  quality={75}
+                  loading="eager"
+                  decoding="async"
                   sizes="(max-width: 768px) 50vw, 33vw"
                   className="rooms-mosaic-card-img"
                 />
@@ -602,7 +601,9 @@ export default function RoomsPageContent() {
                     alt={ch.alt}
                     width={1448}
                     height={1086}
-                    quality={90}
+                    quality={75}
+                    loading="eager"
+                    decoding="async"
                     sizes="50vw"
                     className="rstory-img"
                   />
@@ -764,7 +765,9 @@ export default function RoomsPageContent() {
                         alt={link.title}
                         width={640}
                         height={420}
-                        quality={85}
+                        quality={75}
+                        loading="eager"
+                        decoding="async"
                         sizes="(max-width: 768px) 100vw, 33vw"
                         className="rooms-discover-img"
                       />
@@ -874,7 +877,7 @@ export default function RoomsPageContent() {
                     alt={activeModalPhoto.title}
                     width={1448}
                     height={1086}
-                    quality={95}
+                    quality={82}
                     sizes="95vw"
                     className="rsuite-lightbox-img"
                   />

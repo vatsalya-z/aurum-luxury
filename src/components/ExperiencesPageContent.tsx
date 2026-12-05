@@ -445,7 +445,9 @@ export default function ExperiencesPageContent() {
                         alt={`${item.name} — ${currentPhoto.caption}`}
                         width={1280}
                         height={854}
-                        quality={90}
+                        quality={75}
+                        loading="eager"
+                        decoding="async"
                         sizes={
                           isFeatured
                             ? '(max-width: 768px) 50vw, (max-width: 1024px) 100vw, 60vw'
@@ -596,7 +598,9 @@ export default function ExperiencesPageContent() {
                   alt="The Aurum concierge helping guests plan a bespoke Kashmir sightseeing itinerary"
                   width={600}
                   height={448}
-                  quality={88}
+                  quality={75}
+                  loading="eager"
+                  decoding="async"
                   sizes="(max-width: 768px) 100vw, 320px"
                   className="exp-concierge-banner-img"
                 />
@@ -670,7 +674,9 @@ export default function ExperiencesPageContent() {
                         alt={link.title}
                         width={640}
                         height={420}
-                        quality={86}
+                        quality={75}
+                        loading="eager"
+                        decoding="async"
                         sizes="(max-width: 768px) 50vw, 33vw"
                         className="rooms-discover-img"
                       />
@@ -772,7 +778,7 @@ export default function ExperiencesPageContent() {
                     alt={activeLightboxItem.caption}
                     width={1600}
                     height={1066}
-                    quality={94}
+                    quality={82}
                     sizes="95vw"
                     className="rsuite-lightbox-img"
                   />

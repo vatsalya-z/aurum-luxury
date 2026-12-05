@@ -451,7 +451,9 @@ export default function GalleryPageContent() {
                       alt={item.title}
                       width={isMosaicWide ? 1100 : 720}
                       height={isMosaicWide ? 660 : 540}
-                      quality={90}
+                      quality={75}
+                      loading="eager"
+                      decoding="async"
                       sizes={
                         isMosaicWide
                           ? '(max-width: 768px) 50vw, (max-width: 1024px) 100vw, 66vw'
@@ -559,7 +561,9 @@ export default function GalleryPageContent() {
                       alt={room.name}
                       width={680}
                       height={460}
-                      quality={88}
+                      quality={75}
+                      loading="eager"
+                      decoding="async"
                       sizes="(max-width: 768px) 100vw, 33vw"
                       className="gal-res-img"
                     />
@@ -650,7 +654,9 @@ export default function GalleryPageContent() {
                         alt={link.title}
                         width={640}
                         height={420}
-                        quality={86}
+                        quality={75}
+                        loading="eager"
+                        decoding="async"
                         sizes="(max-width: 768px) 50vw, 33vw"
                         className="rooms-discover-img"
                       />
@@ -783,7 +789,7 @@ export default function GalleryPageContent() {
                     alt={activeLightboxItem.title}
                     width={1800}
                     height={1200}
-                    quality={95}
+                    quality={82}
                     sizes="95vw"
                     className="rsuite-lightbox-img"
                   />

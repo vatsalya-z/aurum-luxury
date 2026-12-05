@@ -413,7 +413,9 @@ export default function FacilitiesPageContent() {
                       alt={currentCulinary.caption}
                       width={960}
                       height={680}
-                      quality={92}
+                      quality={75}
+                      loading="eager"
+                      decoding="async"
                       sizes="(max-width: 1024px) 100vw, 52vw"
                       className="fac-culinary-img"
                     />
@@ -470,7 +472,9 @@ export default function FacilitiesPageContent() {
                       alt={slide.badge}
                       width={180}
                       height={116}
-                      quality={80}
+                      quality={75}
+                      loading="eager"
+                      decoding="async"
                       className="fac-culinary-thumb-img"
                     />
                   </button>
@@ -625,7 +629,9 @@ export default function FacilitiesPageContent() {
                     alt={`${item.name} at The Aurum Luxury Collection Srinagar`}
                     width={640}
                     height={420}
-                    quality={88}
+                    quality={75}
+                    loading="eager"
+                    decoding="async"
                     sizes="(max-width: 768px) 50vw, (max-width: 1024px) 50vw, 33vw"
                     className="fac-amenity-img"
                   />
@@ -724,11 +730,13 @@ export default function FacilitiesPageContent() {
             <div className="exp-concierge-banner">
               <div className="exp-concierge-banner-media">
                 <Image
-                  src="/images/facilities/front-desk-concierge.jpg"
+                  src="/images/gallery/aurum-restaurant-lounge.jpg"
                   alt="24-hour reception and concierge desk at The Aurum Luxury Collection Srinagar"
                   width={680}
                   height={460}
-                  quality={88}
+                  quality={75}
+                  loading="eager"
+                  decoding="async"
                   sizes="(max-width: 1024px) 100vw, 340px"
                   className="exp-concierge-banner-img"
                 />
@@ -806,7 +814,9 @@ export default function FacilitiesPageContent() {
                         alt={link.title}
                         width={640}
                         height={420}
-                        quality={86}
+                        quality={75}
+                        loading="eager"
+                        decoding="async"
                         sizes="(max-width: 768px) 50vw, 25vw"
                         className="rooms-discover-img"
                       />

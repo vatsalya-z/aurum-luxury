@@ -163,7 +163,9 @@ export default function CTASection({
         alt={`The Aurum Luxury Collection - ${displayHeading}`}
         fill
         sizes="100vw"
-        quality={72}
+        quality={75}
+        loading="eager"
+        decoding="async"
         className="cta-bg"
         style={{ objectFit: 'cover' }}
       />

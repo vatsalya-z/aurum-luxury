@@ -304,7 +304,9 @@ export default function AboutPageContent() {
                     alt="The Aurum Luxury Collection hillside sunset terrace 10 minutes’ drive from Dal Lake overlooking shimmering Dal Lake and the Srinagar valley"
                     width={1600}
                     height={1200}
-                    quality={95}
+                    quality={78}
+                    loading="eager"
+                    decoding="async"
                     sizes="(max-width: 1024px) 100vw, 52vw"
                     className="about-story-photo"
                   />

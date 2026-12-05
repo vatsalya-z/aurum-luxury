@@ -89,7 +89,7 @@ export default function BlogArticleContent({ post }: BlogArticleContentProps) {
               alt={post.alt}
               width={1600}
               height={940}
-              quality={94}
+              quality={78}
               priority
               sizes="(max-width: 1024px) 100vw, 1140px"
               className="blog-article-cover-img"
@@ -153,7 +153,9 @@ export default function BlogArticleContent({ post }: BlogArticleContentProps) {
                     alt={relatedRoom.name}
                     width={640}
                     height={400}
-                    quality={88}
+                    quality={75}
+                    loading="eager"
+                    decoding="async"
                     className="blog-sidebar-room-img"
                   />
                 </div>
@@ -244,7 +246,9 @@ export default function BlogArticleContent({ post }: BlogArticleContentProps) {
                     alt={rel.alt}
                     width={720}
                     height={450}
-                    quality={88}
+                    quality={75}
+                    loading="eager"
+                    decoding="async"
                     sizes="(max-width: 768px) 50vw, 33vw"
                     className="blog-card-img"
                   />

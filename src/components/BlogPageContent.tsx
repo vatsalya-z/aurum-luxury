@@ -294,7 +294,9 @@ export default function BlogPageContent() {
                   alt={featuredPost.alt}
                   width={1080}
                   height={720}
-                  quality={92}
+                  quality={75}
+                  loading="eager"
+                  decoding="async"
                   sizes="(max-width: 1024px) 100vw, 54vw"
                   className="blog-featured-img"
                 />
@@ -462,7 +464,9 @@ export default function BlogPageContent() {
                     alt={activity.alt}
                     width={640}
                     height={390}
-                    quality={88}
+                    quality={75}
+                    loading="eager"
+                    decoding="async"
                     sizes="(max-width: 768px) 50vw, (max-width: 1120px) 33vw, 25vw"
                     className="blog-nearby-img"
                   />
@@ -566,7 +570,9 @@ export default function BlogPageContent() {
                       alt={post.alt}
                       width={720}
                       height={450}
-                      quality={88}
+                      quality={75}
+                      loading="eager"
+                      decoding="async"
                       sizes="(max-width: 768px) 50vw, (max-width: 1024px) 50vw, 33vw"
                       className="blog-card-img"
                     />
@@ -668,7 +674,9 @@ export default function BlogPageContent() {
                         alt={link.title}
                         width={640}
                         height={420}
-                        quality={86}
+                        quality={75}
+                        loading="eager"
+                        decoding="async"
                         sizes="(max-width: 768px) 50vw, 25vw"
                         className="rooms-discover-img"
                       />
