@@ -15,7 +15,7 @@ export function generateHotelSchema() {
     name: HOTEL_INFO.fullName,
     alternateName: ['The Aurum', 'The Aurum Hotel Kashmir', 'The Aurum Luxury Collection'],
     description:
-      'The Aurum Luxury Collection by Stay Pattern is a 4-star boutique hotel in 23A Brein Hills, Astanpora, Srinagar, Jammu & Kashmir, offering luxury cottages, Dal View chalets, dining, and warm Kashmiri hospitality.',
+      'The Aurum Luxury Collection by Stay Pattern is a 4-star boutique hotel in Close Proximity to Dal Lake Boulevard Road, Srinagar, Jammu & Kashmir, offering luxury cottages, Dal View chalets, dining, and warm Kashmiri hospitality.',
     url: SITE_URL,
     logo: `${SITE_URL}/images/aurum-logo-white.png`,
     image: [
@@ -41,7 +41,7 @@ export function generateHotelSchema() {
       'Dal Lake Sunset Views',
       'Authentic Kashmiri Wazwan Cuisine',
       'Zabarwan Mountain Stays',
-      'Brein Hills Astanpora Hospitality',
+      'close proximity to Dal Lake Boulevard Road Hospitality',
     ],
     starRating: {
       '@type': 'Rating',
@@ -260,7 +260,7 @@ export function generateGallerySchema(items?: { title: string; description: stri
     '@type': 'ImageGallery',
     name: `Photo Gallery - ${HOTEL_INFO.fullName}`,
     description:
-      'Authentic property photography of The Aurum Luxury Collection: handcrafted wooden chalets, luxury cottage suites, dining hall, and panoramic Dal Lake views in Brein Hills, Srinagar.',
+      'Authentic property photography of The Aurum Luxury Collection: handcrafted wooden chalets, luxury cottage suites, dining hall, and panoramic Dal Lake views in close proximity to Dal Lake Boulevard Road, Srinagar.',
     url: `${SITE_URL}/gallery`,
     image: galleryList.map((item) => ({
       '@type': 'ImageObject',

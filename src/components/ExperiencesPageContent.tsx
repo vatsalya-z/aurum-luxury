@@ -244,7 +244,7 @@ export default function ExperiencesPageContent() {
             transition={{ duration: 0.48, delay: 0.05, ease: luxuryEase }}
           >
             <MapPin style={{ width: 12, height: 12, color: 'var(--gold)' }} />
-            <span>4.5 km from Dal Lake · Brein Hills Sanctuary</span>
+            <span>4.5 km from Dal Lake · Dal Lake Boulevard Road Sanctuary</span>
           </motion.div>
 
           <motion.span
@@ -273,7 +273,7 @@ export default function ExperiencesPageContent() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.56, delay: 0.24, ease: luxuryEase }}
           >
-            Perched peacefully in Brein Hills, Astanpora — placing you minutes from Dal Lake
+            Perched peacefully in close proximity to Dal Lake Boulevard Road — placing you minutes from Dal Lake
             Shikara cruises, royal Mughal gardens, and Zabarwan mountain trails.
           </motion.p>
 
@@ -651,7 +651,7 @@ export default function ExperiencesPageContent() {
               </h2>
               <p>
                 Pair unforgettable Kashmir sightseeing with handcrafted pine chalets, authentic
-                Wazwan dining, and serene Brein Hills views.
+                Wazwan dining, and serene Dal Lake Boulevard Road views.
               </p>
             </div>
           </FadeIn>

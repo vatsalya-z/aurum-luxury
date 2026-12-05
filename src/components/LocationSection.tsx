@@ -27,7 +27,7 @@ export default function LocationSection() {
               Plan Your <span className="italic font-medium text-gold">Escape</span>
             </h2>
             <p style={{ color: '#DDD8CE', fontSize: '1rem', margin: '0 auto', maxWidth: 580, lineHeight: 1.6 }}>
-              Our dedicated reservations team in Brein Hills is available around the clock to help tailor
+              Our dedicated reservations team 10 minutes’ drive from Dal Lake is available around the clock to help tailor
               your stay, coordinate airport transfers, and verify seasonal availability.
             </p>
           </div>
@@ -167,7 +167,7 @@ export default function LocationSection() {
                   </motion.a>
 
                   <motion.a
-                    href={`https://wa.me/${HOTEL_INFO.contact.whatsapp}?text=${encodeURIComponent('Hello, I am enquiring about location and directions to The Aurum Luxury Collection in Brein Hills Srinagar.')}`}
+                    href={`https://wa.me/${HOTEL_INFO.contact.whatsapp}?text=${encodeURIComponent('Hello, I am enquiring about location and directions to The Aurum Luxury Collection 10 minutes’ drive from Dal Lake Srinagar.')}`}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="btn btn-wa btn-sm"
@@ -217,7 +217,7 @@ export default function LocationSection() {
           <div className="location-map-header" style={{ textAlign: 'center', marginBottom: 16 }}>
             <span className="eyebrow" style={{ color: 'var(--gold)' }}>Interactive Map</span>
             <h3 style={{ color: '#fff', fontSize: '1.45rem', margin: '4px 0 0' }}>
-              Prime Location in Brein Hills
+              Prime Location 10 minutes’ drive from Dal Lake
             </h3>
           </div>
 

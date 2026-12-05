@@ -4,6 +4,7 @@ import React, { useState } from 'react';
 import { MapPin, CalendarDays, Home, ArrowRight } from 'lucide-react';
 import { motion } from 'framer-motion';
 import { ROOMS } from '@/data/rooms';
+import { HOTEL_INFO } from '@/data/hotelInfo';
 import { useReducedMotion } from '@/hooks/useReducedMotion';
 import { luxuryEase } from './animations/variants';
 import type { BookingOptions } from './ClientLayout';
@@ -39,11 +40,9 @@ export default function FloatingBookingBar({ onOpenBooking }: FloatingBookingBar
 
   const handleQuickBook = (e: React.FormEvent) => {
     e.preventDefault();
-    onOpenBooking({
-      roomName: room,
-      checkIn,
-      checkOut,
-    });
+    if (typeof window !== 'undefined') {
+      window.open(HOTEL_INFO.urls.bookingEngine, '_blank', 'noopener,noreferrer');
+    }
   };
 
   return (
@@ -63,7 +62,7 @@ export default function FloatingBookingBar({ onOpenBooking }: FloatingBookingBar
           </div>
           <div>
             <p className="bar-dest-eyebrow">Reserve Stay</p>
-            <p className="bar-dest-title">Brein Hills · Dal View</p>
+            <p className="bar-dest-title">Dal Lake · 10 Min Drive</p>
           </div>
         </div>
 
@@ -101,7 +100,7 @@ export default function FloatingBookingBar({ onOpenBooking }: FloatingBookingBar
         <div className="bar-input-group">
           <Home className="bar-field-icon" aria-hidden="true" />
           <div className="bar-field-inner">
-            <label htmlFor="bar-room">Residence</label>
+            <label htmlFor="bar-room">Cottage / Chalet</label>
             <select
               id="bar-room"
               value={room}

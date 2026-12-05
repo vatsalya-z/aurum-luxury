@@ -24,7 +24,7 @@ export default function NotFound() {
       eyebrow="ERROR 404 — PAGE NOT LOCATED"
       title="Your Path Took an"
       titleHighlight="Unexpected Turn"
-      subtitle="The page you are looking for may have been relocated, updated, or does not exist. Let us guide you back to our serene hillside retreat in Brein Hills, Srinagar."
+      subtitle="The page you are looking for may have been relocated, updated, or does not exist. Let us guide you back to our serene hillside retreat in close proximity to Dal Lake Boulevard Road, Srinagar."
       desktopPosition="center 45%"
       mobilePosition="center 40%"
     >

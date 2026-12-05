@@ -43,10 +43,10 @@ export const metadata: Metadata = {
     template: `%s | ${HOTEL_INFO.brand}`,
   },
   description:
-    'Experience refined luxury in Brein Hills, Astanpora, Srinagar. The Aurum Luxury Collection offers handcrafted wooden cottages, panoramic Dal View chalets, dining, and warm Kashmir hospitality.',
+    'Experience refined luxury in close proximity to Dal Lake Boulevard Road, Srinagar. The Aurum Luxury Collection offers handcrafted wooden cottages, panoramic Dal View chalets, dining, and warm Kashmir hospitality.',
   keywords: [
     'Luxury hotel in Srinagar',
-    'Hotel in Brein Hills Srinagar',
+    'Hotel 10 minutes’ drive from Dal Lake Srinagar',
     'Luxury stay in Kashmir',
     'Dal View Chalet Srinagar',
     'Premium accommodation in Srinagar',
@@ -62,14 +62,14 @@ export const metadata: Metadata = {
     url: SITE_URL,
     title: `${HOTEL_INFO.fullName} | Luxury Hotel in Srinagar`,
     description:
-      'Discover an exceptional stay in Brein Hills, Astanpora. Handcrafted cottages, panoramic Dal Lake views, and refined Kashmiri hospitality.',
+      'Discover an exceptional stay in close proximity to Dal Lake Boulevard Road. Handcrafted cottages, panoramic Dal Lake views, and refined Kashmiri hospitality.',
     siteName: HOTEL_INFO.fullName,
     images: [
       {
         url: `${SITE_URL}/images/hero/aurum-estate-brein-hills.jpg`,
         width: 1200,
         height: 630,
-        alt: 'The Aurum Luxury Collection property nestled in Brein Hills Srinagar',
+        alt: 'The Aurum Luxury Collection property nestled 10 minutes’ drive from Dal Lake Srinagar',
       },
     ],
   },
@@ -77,7 +77,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: `${HOTEL_INFO.fullName} | Luxury Hotel in Srinagar`,
     description:
-      'Discover an exceptional stay in Brein Hills, Astanpora. Handcrafted cottages, panoramic Dal Lake views, and refined Kashmiri hospitality.',
+      'Discover an exceptional stay in close proximity to Dal Lake Boulevard Road. Handcrafted cottages, panoramic Dal Lake views, and refined Kashmiri hospitality.',
     images: [
       `${SITE_URL}/images/hero/aurum-estate-brein-hills.jpg`,
     ],

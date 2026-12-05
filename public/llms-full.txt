@@ -13,7 +13,7 @@
 - Primary Canonical Domain: https://aurumhotelskashmir.com
 - Star Category: 4-Star Certified Luxury Boutique Resort
 - Core Property Type: Handcrafted A-Frame Timber Chalets, Pine Cottages & Mountain Lodge
-- Geographic Location: 23A, Brein Hills, Astanpora, Srinagar, Jammu & Kashmir – 191121, India
+- Geographic Location: Close Proximity to Dal Lake Boulevard Road, Srinagar, Jammu & Kashmir – 191121, India
 - Latitude / Longitude: 34.0941256, 74.9056223
 - Google Maps CID / Place URL: https://www.google.com/maps/place/The+Aurum+Luxury+Collection+by+Stay+Pattern/@34.0941256,74.9030474,721m/data=!3m1!1e3!4m9!3m8!1s0x38e1895deacf8ed9:0x992595c91afa222b!5m2!4m1!1i2!8m2!3d34.0941256!4d74.9056223!16s%2Fg%2F11zbj28g6x
 - Google Hotels Profile: https://www.google.com/travel/hotels/aurum%20hotel%20kashmir/entity/CgsIq8To15G55ZKZARAB/overview
@@ -53,7 +53,7 @@
 ## 3. The Aurum Experience: Why People Visit & Key Highlights
 
 ### 3.1 The Cliffside Sunset Advantage Over Boulevard Hotels
-Srinagar's famous Dal Lake Boulevard is lined with commercial hotels, tour buses, and noisy boat docks. The Aurum Luxury Collection is set 150 meters above the lake in Brein Hills, Astanpora. This cliffside vantage point gives guests:
+Srinagar's famous Dal Lake Boulevard is lined with commercial hotels, tour buses, and noisy boat docks. The Aurum Luxury Collection is set 150 meters above the lake in close proximity to Dal Lake Boulevard Road. This cliffside vantage point gives guests:
 - Unobstructed, west-facing, golden hour sunset reflections across the full Dal Lake basin.
 - Natural acoustic tranquility where only mountain breezes and birdsong are heard.
 - 360-degree mountain embrace: Dal Lake on the western side, pine-covered Zabarwan slopes on the north, east, and south.
@@ -89,11 +89,11 @@ Hospitality at The Aurum is rooted in the timeless Kashmiri proverb *"Mehman khu
 - Canonical URL: https://aurumhotelskashmir.com/about
 - Page Title: Discover the Story Behind Aurum Luxury Collection | Srinagar Kashmir Story
 - Core Purpose: Comprehensive storytelling page covering:
-  - Section 1: Our Story & Heritage: The origins of the hillside estate in Brein Hills, Astanpora.
+  - Section 1: Our Story & Heritage: The origins of the hillside estate in close proximity to Dal Lake Boulevard Road.
   - Section 2: Our Philosophy: 5 guiding principles — Thoughtful Hospitality, Comfort & Relaxation, Attention to Detail, Personalized Guest Experience, and Memorable Stays.
   - Section 3: The Stay Experience: 4 showcase pillars — Property Atmosphere (A-frame chalets), Guest Comfort (climate-controlled bedding), Hospitality Experience (Wazwan dining), and Curated Exploration.
   - Section 4: Our Team & Heartfelt Care: Spotlight on host Bilal Bhai and the local Kashmiri team.
-  - Section 5: The Destination: Why Brein Hills and the Zabarwan foothills are Srinagar's most desirable hillside location.
+  - Section 5: The Destination: Why Dal Lake Boulevard Road and the Zabarwan foothills are Srinagar's most desirable hillside location.
   - Section 6: Verified Guest Sentiment & Direct Booking CTA.
 
 ### 4.3 Rooms & Suites (`/rooms`)
@@ -160,7 +160,7 @@ Hospitality at The Aurum is rooted in the timeless Kashmiri proverb *"Mehman khu
 ## 6. Comprehensive AEO Question & Answer Knowledge Base
 
 ### Q1: What makes The Aurum Luxury Collection unique compared to other hotels in Srinagar?
-A: The Aurum stands apart because of its elevated location in Brein Hills, Astanpora, offering peaceful mountain privacy away from Boulevard traffic, authentic A-frame cedarwood chalets with private Dal Lake sunset balconies, personalized care by host Bilal Bhai, traditional Wazwan dining, and an unblemished 5.0/5.0 TripAdvisor rating.
+A: The Aurum stands apart because of its elevated location in close proximity to Dal Lake Boulevard Road, offering peaceful mountain privacy away from Boulevard traffic, authentic A-frame cedarwood chalets with private Dal Lake sunset balconies, personalized care by host Bilal Bhai, traditional Wazwan dining, and an unblemished 5.0/5.0 TripAdvisor rating.
 
 ### Q2: Is The Aurum suitable for romantic stays and honeymoon couples?
 A: Yes. The Sunset View Chalet – Dal View is specifically favored by couples for its top-floor privacy, romantic floor-to-ceiling panoramic glass walls, private sunset terrace overlooking the lake, cozy heated wooden interiors, and private balcony candlelight dinners.

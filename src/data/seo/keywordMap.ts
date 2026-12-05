@@ -17,7 +17,7 @@ export const KEYWORD_MAP: Record<string, PageKeywordTarget> = {
     pageName: 'Home',
     primaryKeyword: 'luxury hotel in Srinagar',
     secondaryKeywords: [
-      'hotel in Brein Hills Srinagar',
+      'hotel 10 minutes’ drive from Dal Lake Srinagar',
       'luxury chalets in Kashmir',
       'Dal Lake view luxury hotel',
       'boutique hotel in Srinagar',
@@ -27,14 +27,14 @@ export const KEYWORD_MAP: Record<string, PageKeywordTarget> = {
     longTailKeywords: [
       'handcrafted wooden cottages with Dal Lake view Srinagar',
       'quiet luxury hotel near Mughal Gardens Srinagar',
-      'best 4 star boutique hotel in Brein Hills Srinagar',
+      'best 4 star boutique hotel 10 minutes’ drive from Dal Lake Srinagar',
       'peaceful mountain view resort in Srinagar Kashmir',
     ],
     searchIntent: 'Commercial',
     targetAudience: 'Discerning couples, honeymooners, and families looking for a peaceful luxury stay overlooking Dal Lake in Srinagar.',
     relatedQuestions: [
       'What is the best luxury hotel overlooking Dal Lake in Srinagar?',
-      'Where can I find peaceful chalets in Brein Hills Srinagar?',
+      'Where can I find peaceful chalets 10 minutes’ drive from Dal Lake Srinagar?',
       'How far is The Aurum Luxury Collection from Srinagar Airport and Dal Lake?',
       'Does The Aurum Srinagar offer dining and climate-controlled cottages?',
     ],
@@ -42,8 +42,8 @@ export const KEYWORD_MAP: Record<string, PageKeywordTarget> = {
       'The Aurum Luxury Collection',
       'Stay Pattern',
       'Dal Lake',
-      'Brein Hills',
-      'Astanpora',
+      'Dal Lake Boulevard Road',
+      'Dal Lake Boulevard Road',
       'Srinagar',
       'Jammu and Kashmir',
       'Kashmiri Wazwan',
@@ -61,7 +61,7 @@ export const KEYWORD_MAP: Record<string, PageKeywordTarget> = {
       'luxury cottages in Srinagar',
       'cottage stay in Kashmir',
       'wooden chalets Dal Lake view',
-      'hotel rooms in Brein Hills Srinagar',
+      'hotel rooms 10 minutes’ drive from Dal Lake Srinagar',
     ],
     longTailKeywords: [
       'handcrafted timber chalets with panoramic Dal Lake balcony',
@@ -92,22 +92,22 @@ export const KEYWORD_MAP: Record<string, PageKeywordTarget> = {
     primaryKeyword: 'luxury bedroom cottage Srinagar',
     secondaryKeywords: [
       'wooden cottage stay Srinagar',
-      'intimate cottage Brein Hills',
+      'intimate cottage Dal Lake Boulevard Road',
       'garden view cottage Srinagar',
       'heated luxury cottage Kashmir',
     ],
     longTailKeywords: [
-      'handcrafted wood paneled cottage in Brein Hills Srinagar',
+      'handcrafted wood paneled cottage 10 minutes’ drive from Dal Lake Srinagar',
       'cozy luxury cottage for couples in Srinagar Kashmir',
     ],
     searchIntent: 'Transactional',
-    targetAudience: 'Couples and solo travelers seeking an authentic timber-crafted cottage shelter amidst peaceful Brein Hills.',
+    targetAudience: 'Couples and solo travelers seeking an authentic timber-crafted cottage shelter amidst peaceful Dal Lake Boulevard Road.',
     relatedQuestions: [
       'What amenities are included in the Luxury Bedroom Cottage?',
       'Does the luxury cottage have high-speed Wi-Fi and heating?',
       'Can an extra bed be accommodated in the luxury cottage?',
     ],
-    semanticEntities: ['Handcrafted Deodar Pine Woodwork', 'En-suite Luxury Bath', 'Brein Hills Valley View'],
+    semanticEntities: ['Handcrafted Deodar Pine Woodwork', 'En-suite Luxury Bath', 'Dal Lake Boulevard Road Valley View'],
     internalLinkTargets: ['/rooms', '/rooms/elegant-chalet-dal-view', '/facilities', '/contact'],
   },
   'room-elegant-chalet': {
@@ -139,7 +139,7 @@ export const KEYWORD_MAP: Record<string, PageKeywordTarget> = {
     primaryKeyword: 'sunset view chalet Dal Lake',
     secondaryKeywords: [
       'golden hour view chalet Srinagar',
-      'panoramic chalet Brein Hills',
+      'panoramic chalet Dal Lake Boulevard Road',
       'luxury suite Dal Lake view',
       'signature master chalet Srinagar',
     ],
@@ -168,7 +168,7 @@ export const KEYWORD_MAP: Record<string, PageKeywordTarget> = {
       'concierge services Srinagar',
     ],
     longTailKeywords: [
-      'verified hotel facilities Brein Hills Srinagar with on-site restaurant and parking',
+      'verified hotel facilities Dal Lake Boulevard Road Srinagar with on-site restaurant and parking',
       'luxury hotel with 24 hour room service and heated rooms Srinagar',
     ],
     searchIntent: 'Commercial',
@@ -185,7 +185,7 @@ export const KEYWORD_MAP: Record<string, PageKeywordTarget> = {
   experiences: {
     path: '/experiences',
     pageName: 'Experiences & Sights',
-    primaryKeyword: 'places to visit near Brein Hills Srinagar',
+    primaryKeyword: 'places to visit near Dal Lake Boulevard Road Srinagar',
     secondaryKeywords: [
       'Mughal Gardens Srinagar attractions',
       'Dal Lake Shikara ride location',
@@ -194,7 +194,7 @@ export const KEYWORD_MAP: Record<string, PageKeywordTarget> = {
       'things to do in Srinagar Kashmir',
     ],
     longTailKeywords: [
-      'curated sightseeing tours and experiences near Brein Hills Srinagar',
+      'curated sightseeing tours and experiences near Dal Lake Boulevard Road Srinagar',
       'distance from The Aurum to Dal Lake Nishat Bagh and Shalimar Bagh',
     ],
     searchIntent: 'Informational',
@@ -202,7 +202,7 @@ export const KEYWORD_MAP: Record<string, PageKeywordTarget> = {
     relatedQuestions: [
       'How far is The Aurum from Nishat Bagh and Shalimar Bagh?',
       'Can the hotel arrange Shikara rides and airport transfers?',
-      'What are the best seasonal attractions in Srinagar near Brein Hills?',
+      'What are the best seasonal attractions in Srinagar near Dal Lake Boulevard Road?',
     ],
     semanticEntities: ['Dal Lake', 'Nishat Bagh', 'Shalimar Bagh', 'Indira Gandhi Memorial Tulip Garden', 'Pari Mahal', 'Hari Parbat Fort'],
     internalLinkTargets: ['/rooms', '/facilities', '/gallery', '/contact'],
@@ -214,11 +214,11 @@ export const KEYWORD_MAP: Record<string, PageKeywordTarget> = {
     secondaryKeywords: [
       'Srinagar luxury hotel photos',
       'Dal View chalets images',
-      'Brein Hills Srinagar property gallery',
+      'Dal Lake Boulevard Road Srinagar property gallery',
       'wooden cottage pictures Srinagar',
     ],
     longTailKeywords: [
-      'authentic property photographs of The Aurum Luxury Collection in Brein Hills Srinagar',
+      'authentic property photographs of The Aurum Luxury Collection 10 minutes’ drive from Dal Lake Srinagar',
       'real interior and exterior pictures of Dal View Chalets Srinagar',
     ],
     searchIntent: 'Navigational',
@@ -236,14 +236,14 @@ export const KEYWORD_MAP: Record<string, PageKeywordTarget> = {
     primaryKeyword: 'The Aurum Luxury Collection contact number',
     secondaryKeywords: [
       'The Aurum Srinagar address',
-      'hotel in Astanpora Brein Hills phone',
+      'hotel in Dal Lake Boulevard Road Dal Lake Boulevard Road phone',
       'The Aurum Google Maps location',
       'Srinagar luxury hotel booking desk',
       'The Aurum WhatsApp desk',
     ],
     longTailKeywords: [
       'official reservation phone number and address for The Aurum Luxury Collection Srinagar',
-      'how to reach 23A Brein Hills Astanpora Srinagar from airport',
+      'how to reach Close Proximity to Dal Lake Boulevard Road, Srinagar from airport',
     ],
     searchIntent: 'Local',
     targetAudience: 'Guests ready to enquire, check live seasonal availability, or get GPS driving directions to the property.',
@@ -252,7 +252,7 @@ export const KEYWORD_MAP: Record<string, PageKeywordTarget> = {
       'How do I contact the reservation desk via phone or WhatsApp?',
       'Can I request airport pickup arrangements when contacting the hotel?',
     ],
-    semanticEntities: ['23A Brein Hills Astanpora', 'Google Maps Coordinates', 'Direct Reservation Desk', 'WhatsApp Concierge'],
+    semanticEntities: ['Dal Lake Boulevard Road Dal Lake Boulevard Road', 'Google Maps Coordinates', 'Direct Reservation Desk', 'WhatsApp Concierge'],
     internalLinkTargets: ['/rooms', '/facilities', '/experiences'],
   },
   about: {
@@ -261,14 +261,14 @@ export const KEYWORD_MAP: Record<string, PageKeywordTarget> = {
     primaryKeyword: 'About The Aurum Luxury Collection Srinagar',
     secondaryKeywords: [
       'The Aurum Srinagar story',
-      'luxury boutique hotel Brein Hills',
+      'luxury boutique hotel Dal Lake Boulevard Road',
       'Stay Pattern Kashmir hospitality',
       'hillside retreat Dal Lake',
       'Kashmir luxury chalets history',
     ],
     longTailKeywords: [
       'discover the story behind The Aurum Luxury Collection by Stay Pattern in Srinagar',
-      'handcrafted wooden chalets and hospitality philosophy in Brein Hills Srinagar',
+      'handcrafted wooden chalets and hospitality philosophy 10 minutes’ drive from Dal Lake Srinagar',
     ],
     searchIntent: 'Informational',
     targetAudience: 'Travelers, couples, and families seeking an authentic luxury mountain sanctuary in Srinagar, Kashmir.',
@@ -280,7 +280,7 @@ export const KEYWORD_MAP: Record<string, PageKeywordTarget> = {
     semanticEntities: [
       'The Aurum Luxury Collection',
       'Stay Pattern',
-      'Brein Hills Astanpora',
+      'close proximity to Dal Lake Boulevard Road',
       'Kashmiri Woodwork Architecture',
       'Dal Lake Panoramas',
       'Authentic Wazwan Hospitality',
@@ -314,10 +314,10 @@ export const KEYWORD_MAP: Record<string, PageKeywordTarget> = {
   blog: {
     path: '/blog',
     pageName: 'The Aurum Travel Journal',
-    primaryKeyword: 'Srinagar travel guide and things to do near Brein Hills',
+    primaryKeyword: 'Srinagar travel guide and things to do near Dal Lake Boulevard Road',
     secondaryKeywords: [
       'Dal Lake Shikara and kayaking guide',
-      'Astanmarg paragliding near Nishat Brein',
+      'Astanmarg paragliding near Nishat & Dal Lake',
       'Zabarwan Hills trekking and Dachigam National Park',
       'Royal Springs Golf Course Srinagar',
       'Shankaracharya Temple Hazratbal Pampore saffron guide',
@@ -325,15 +325,15 @@ export const KEYWORD_MAP: Record<string, PageKeywordTarget> = {
       'Mughal Gardens itinerary Srinagar',
     ],
     longTailKeywords: [
-      'activities and sightseeing near The Aurum Brein Hills Astanpora Srinagar',
+      'activities and sightseeing near The Aurum close proximity to Dal Lake Boulevard Road, Srinagar',
       'day excursions to Gulmarg Sonamarg and Pahalgam from Srinagar',
     ],
     searchIntent: 'Informational',
     targetAudience: 'Luxury travelers planning Srinagar itineraries, Dal Lake visits, adventure sports, seasonal Kashmir trips, and mountain chalet stays.',
     relatedQuestions: [
-      'What outdoor activities are near Brein Hills in Srinagar?',
+      'What outdoor activities are near Dal Lake Boulevard Road in Srinagar?',
       'What is the best time of day for a Dal Lake Shikara ride?',
-      'How do guests plan Astanmarg paragliding, Zabarwan hikes, and Gulmarg day trips from Brein Hills?',
+      'How do guests plan Astanmarg paragliding, Zabarwan hikes, and Gulmarg day trips from Dal Lake Boulevard Road?',
     ],
     semanticEntities: [
       'Dal Lake',
@@ -344,7 +344,7 @@ export const KEYWORD_MAP: Record<string, PageKeywordTarget> = {
       'Shankaracharya Temple',
       'Pampore',
       'Mughal Gardens',
-      'Brein Hills',
+      'Dal Lake Boulevard Road',
     ],
     internalLinkTargets: ['/rooms', '/experiences', '/facilities', '/contact'],
   },

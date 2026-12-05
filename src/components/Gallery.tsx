@@ -99,7 +99,7 @@ export default function Gallery({
                 Capturing <span style={{ color: 'var(--gold)', fontStyle: 'italic' }}>Memories</span>
               </h2>
               <p style={{ color: '#DDD8CE', maxWidth: '680px', margin: '0 auto', fontSize: '1rem', lineHeight: 1.7 }}>
-                Explore authentic views of our Brein Hills estate, handcrafted wooden cottages,
+                Explore authentic views of our Dal Lake Boulevard Road estate, handcrafted wooden cottages,
                 panoramic Dal View chalets, dining spaces, and the surrounding Kashmir valley.
               </p>
             </div>

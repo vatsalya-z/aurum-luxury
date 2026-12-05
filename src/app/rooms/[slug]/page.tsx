@@ -31,13 +31,13 @@ export async function generateMetadata({ params }: RoomPageProps): Promise<Metad
 
   return buildPageMetadata({
     title: `${room.name} | The Aurum Luxury Collection Srinagar`,
-    description: `${room.shortDescription} Handcrafted woodwork, individual climate control, and scenic vistas in Brein Hills, Srinagar.`,
+    description: `${room.shortDescription} Handcrafted woodwork, individual climate control, and scenic vistas in close proximity to Dal Lake Boulevard Road, Srinagar.`,
     path: `/rooms/${room.slug}`,
     keywords: [
       room.name,
       `${room.name} Srinagar`,
       'Dal View Chalet Srinagar',
-      'Brein Hills luxury stay',
+      'Dal Lake Boulevard Road luxury stay',
       'Kashmir chalet booking',
     ],
     image: room.images[0]?.src || '/images/hero/aurum-estate-brein-hills.jpg',
@@ -61,7 +61,7 @@ export default function RoomDetailPage({ params }: RoomPageProps) {
       ? 'Signature West-Facing Dal Lake Chalet'
       : room.slug === 'elegant-chalet-dal-view'
         ? 'Panoramic Dal View Chalet'
-        : `${room.category} Residence · Brein Hills`;
+        : `${room.category} Residence · Dal Lake Boulevard Road`;
 
   return (
     <>
@@ -203,7 +203,7 @@ export default function RoomDetailPage({ params }: RoomPageProps) {
                       marginBottom: 22,
                     }}
                   >
-                    Positioned on the premier upper tier along the Brein hillside in Astanpora, this signature chalet commands an unobstructed western vista directly across Dal Lake. As dusk approaches, the peaceful waters transform into a glowing mirror of amber, rose, and violet, framing the timeless silhouettes of drifting shikaras, distant houseboats, and the majestic Zabarwan mountain ranges.
+                    Positioned on the premier upper tier along the scenic hillside near Dal Lake in Dal Lake Boulevard Road, this signature chalet commands an unobstructed western vista directly across Dal Lake. As dusk approaches, the peaceful waters transform into a glowing mirror of amber, rose, and violet, framing the timeless silhouettes of drifting shikaras, distant houseboats, and the majestic Zabarwan mountain ranges.
                   </p>
 
                   {/* Feature Image with Overlay Badge */}

@@ -184,7 +184,7 @@ export const INTERNAL_LINKS: Record<string, InternalLinkItem[]> = {
     {
       title: 'Srinagar Attractions Guide',
       href: '/experiences',
-      description: 'Plan your itinerary with distances from our Brein Hills retreat.',
+      description: 'Plan your itinerary with distances from our Dal Lake Boulevard Road retreat.',
       category: 'Experiences',
     },
   ],
@@ -192,7 +192,7 @@ export const INTERNAL_LINKS: Record<string, InternalLinkItem[]> = {
     {
       title: 'Rooms & Luxury Chalets',
       href: '/rooms',
-      description: 'Handcrafted timber cottages and panoramic Dal View chalets in Brein Hills.',
+      description: 'Handcrafted timber cottages and panoramic Dal View chalets 10 minutes’ drive from Dal Lake.',
       category: 'Residences',
     },
     {

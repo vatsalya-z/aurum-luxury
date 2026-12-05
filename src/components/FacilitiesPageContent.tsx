@@ -288,7 +288,7 @@ export default function FacilitiesPageContent() {
             transition={{ duration: 0.6, delay: 0.06, ease: luxuryEase }}
           >
             <ShieldCheck style={{ width: 13, height: 13 }} />
-            <span>{allFacilities.length} Verified Amenities · Brein Hills, Srinagar</span>
+            <span>{allFacilities.length} Verified Amenities · Dal Lake Boulevard Road, Srinagar</span>
           </motion.div>
 
           <motion.span
@@ -492,7 +492,7 @@ export default function FacilitiesPageContent() {
               </h2>
               <p className="fac-culinary-lead">
                 Dine beneath intricately carved Khatamband ceilings or request private
-                terrace service overlooking Brein Hills. Our kitchen prepares aromatic
+                terrace service overlooking Dal Lake Boulevard Road. Our kitchen prepares aromatic
                 slow-cooked Kashmiri delicacies, comforting North Indian favourites, and
                 continental classics using fresh valley produce.
               </p>
@@ -567,7 +567,7 @@ export default function FacilitiesPageContent() {
               </h2>
               <p>
                 Every amenity below is inspected, operational, and maintained across our
-                Brein Hills cottages, chalets, and dining spaces.
+                Dal Lake Boulevard Road cottages, chalets, and dining spaces.
               </p>
             </div>
           </FadeIn>
@@ -742,8 +742,7 @@ export default function FacilitiesPageContent() {
                 </span>
                 <h3>Our Commitment to Verified Mountain Hospitality</h3>
                 <p>
-                  Every amenity listed on this page is genuinely operational at our Brein
-                  Hills estate. To preserve an intimate, peaceful Himalayan chalet sanctuary,
+                  Every amenity listed on this page is genuinely operational at our Dal Lake Boulevard Road estate. To preserve an intimate, peaceful Himalayan chalet sanctuary,
                   we do not operate a commercial swimming pool, gym, or nightclub — focusing
                   instead on bespoke timber comfort, authentic Wazwan dining, and 24/7
                   personal care.
@@ -780,7 +779,7 @@ export default function FacilitiesPageContent() {
                 The Aurum Sanctuary
               </span>
               <h2>
-                Explore Residences &amp;{' '}
+                Explore Cottages, Chalets &amp;{' '}
                 <span className="italic-serif text-gold">Experiences</span>
               </h2>
               <p>

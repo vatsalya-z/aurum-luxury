@@ -46,7 +46,7 @@ const ACTIVITY_ZONES: ActivityZoneFilter[] = [
   'Zabarwan Adventure',
   'Lakes & Water',
   'Heritage & Gardens',
-  'On-Site & Brein',
+  'On-Site & Dal View',
   'Valley Excursions',
 ];
 
@@ -80,7 +80,7 @@ export default function BlogPageContent() {
   const {
     props: { srcSet: desktopHeroSrcSet },
   } = getImageProps({
-    alt: 'Open-air sunset terrace at The Aurum overlooking Brein Hills pines, Dal Lake and golden twilight over Srinagar',
+    alt: 'Open-air sunset terrace at The Aurum overlooking Dal Lake Boulevard Road pines, Dal Lake and golden twilight over Srinagar',
     width: 1920,
     height: 1080,
     sizes: '100vw',
@@ -176,7 +176,7 @@ export default function BlogPageContent() {
             transition={{ duration: 0.6, delay: 0.06, ease: luxuryEase }}
           >
             <BookOpen style={{ width: 13, height: 13 }} />
-            <span>The Aurum Travel Journal · Brein Hills, Srinagar</span>
+            <span>The Aurum Travel Journal · Dal Lake Boulevard Road, Srinagar</span>
           </motion.div>
 
           <motion.span
@@ -203,7 +203,7 @@ export default function BlogPageContent() {
             transition={{ duration: 0.8, delay: 0.24, ease: luxuryEase }}
           >
             Every adventure, shikara dawn, Zabarwan ridge trek, golf fairway, Mughal terrace,
-            and Wazwan ritual surrounding The Aurum Luxury Collection in Brein Hills.
+            and Wazwan ritual surrounding The Aurum Luxury Collection 10 minutes’ drive from Dal Lake.
           </motion.p>
 
           <motion.div
@@ -359,7 +359,7 @@ export default function BlogPageContent() {
       </section>
 
       {/* ========================================================
-          SECTION 04 — NEARBY ACTIVITIES DIRECTORY AROUND BREIN HILLS & GMB HUB
+          SECTION 04 — NEARBY ACTIVITIES DIRECTORY near Dal Lake Boulevard Road & GMB HUB
           ======================================================== */}
       <section id="nearby-activities" className="blog-nearby-section">
         <div className="wrap">
@@ -368,7 +368,7 @@ export default function BlogPageContent() {
               <div className="blog-nearby-head-copy">
                 <span className="eyebrow eyebrow-wide">
                   <MapPin style={{ width: 13, height: 13, display: 'inline', marginRight: 6 }} />
-                  Around 23A Brein Hills · Astanpora, Srinagar
+                  Around 10 Min Drive from Dal Lake · Dal View, Srinagar
                 </span>
                 <h2>
                   Activities Around <span className="italic-serif text-gold">The Aurum</span>
@@ -387,7 +387,7 @@ export default function BlogPageContent() {
                 <div className="blog-gmb-hub-top">
                   <span className="blog-gmb-rating-pill">
                     <Star style={{ width: 12, height: 12, fill: 'currentColor' }} />
-                    <span>{HOTEL_INFO.googleRating} Google Rating · Brein Hills</span>
+                    <span>{HOTEL_INFO.googleRating} Google Rating · Dal Lake Boulevard Road</span>
                   </span>
                   <span className="blog-gmb-loc-tag">Official Listing</span>
                 </div>
@@ -698,7 +698,7 @@ export default function BlogPageContent() {
       <FAQSection
         page="experiences"
         title="Srinagar Travel & Activities FAQ"
-        subtitle="Answers on outdoor activities near Brein Hills, Dal Lake water sports, Dachigam permits, and reserving your stay."
+        subtitle="Answers on outdoor activities near Dal Lake Boulevard Road, Dal Lake water sports, Dachigam permits, and reserving your stay."
       />
 
       <CTASection variant="blog" onOpenBooking={() => openBooking()} />

@@ -21,7 +21,7 @@ interface RoomsSectionProps {
 export default function RoomsSection({
   onEnquire,
   title = 'Signature',
-  subtitle = 'Our thoughtfully designed residences blend Kashmiri craftsmanship with contemporary luxury and panoramic mountain views.',
+  subtitle = 'Our thoughtfully designed cottages and chalets blend Kashmiri craftsmanship with contemporary luxury and panoramic Dal Lake views.',
 }: RoomsSectionProps) {
   const reducedMotion = useReducedMotion();
   const trackRef = useRef<HTMLDivElement | null>(null);
@@ -97,7 +97,7 @@ export default function RoomsSection({
             <div className="rooms-header-copy">
               <span className="eyebrow eyebrow-wide">Accommodations</span>
               <h2>
-                {title} <span className="italic font-medium text-gold">Residences</span>
+                {title} <span className="italic font-medium text-gold">Cottages &amp; Chalets</span>
               </h2>
               <motion.div
                 className="rooms-header-gold-rule"
@@ -111,7 +111,7 @@ export default function RoomsSection({
 
             <div className="rooms-header-actions">
               <Link href="/rooms" className="rooms-view-all-link">
-                <span>View All Residences</span>
+                <span>View All Cottages &amp; Chalets</span>
                 <ArrowRight style={{ width: 15, height: 15 }} />
               </Link>
               <div className="rooms-carousel-arrows" aria-label="Scroll residences">
@@ -229,7 +229,7 @@ export default function RoomsSection({
                 className="btn btn-outline-gold"
                 style={{ padding: '0.82rem 2.1rem', fontSize: '0.78rem', letterSpacing: '0.14em' }}
               >
-                <span>View All Residences</span>
+                <span>View All Cottages &amp; Chalets</span>
                 <ArrowRight style={{ width: 14, height: 14 }} />
               </Link>
             </motion.div>

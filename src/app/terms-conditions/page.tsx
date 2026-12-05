@@ -12,7 +12,7 @@ import { buildPageMetadata } from '@/lib/seo/metadata';
 export const metadata: Metadata = buildPageMetadata({
   title: 'Terms & Conditions | The Aurum Luxury Collection Srinagar',
   description:
-    'Official reservation terms, check-in policies, and guest guidelines for The Aurum Luxury Collection by Stay Pattern in Brein Hills, Srinagar.',
+    'Official reservation terms, check-in policies, and guest guidelines for The Aurum Luxury Collection by Stay Pattern in close proximity to Dal Lake Boulevard Road, Srinagar.',
   path: '/terms-conditions',
   keywords: ['The Aurum reservation terms', 'check in policy Srinagar hotel', 'guest guidelines Kashmir hotel'],
   image: '/images/hero/aurum-luxury-estate-hero.jpg',
@@ -74,7 +74,7 @@ export default function TermsConditionsPage() {
             </div>
 
             <p style={{ marginBottom: 24, fontSize: '0.98rem', lineHeight: 1.75 }}>
-              Welcome to The Aurum Luxury Collection by Stay Pattern. By making an inquiry or booking a stay at our property located at 23A, Brein Hills, Astanpora, Srinagar, Jammu & Kashmir, you agree to adhere to the following terms and lodging guidelines.
+              Welcome to The Aurum Luxury Collection by Stay Pattern. By making an inquiry or booking a stay at our property located at Close Proximity to Dal Lake Boulevard Road, Srinagar, Jammu & Kashmir, you agree to adhere to the following terms and lodging guidelines.
             </p>
 
             <div className="policy-clause">

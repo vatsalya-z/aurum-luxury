@@ -11,6 +11,7 @@ export interface Room {
   name: string;
   tagline: string;
   category: 'Cottage' | 'Chalet';
+  stayLabel: string;
   maxGuests: number;
   bedrooms: number;
   bedType: string;
@@ -57,8 +58,9 @@ export const ROOMS: Room[] = [
     id: 'luxury-bedroom-cottage',
     slug: 'luxury-bedroom-cottage',
     name: 'Luxury Bedroom Cottage',
-    tagline: 'Warm Wooden Sanctuary in the Brein Hills',
+    tagline: 'Warm Wooden Sanctuary · 10 Minutes’ Drive from Dal Lake',
     category: 'Cottage',
+    stayLabel: 'Cottage Stay',
     maxGuests: 3,
     bedrooms: 1,
     bedType: '1 King Bed',
@@ -66,9 +68,9 @@ export const ROOMS: Room[] = [
     sizeSqFt: 380,
     rateDisplay: 'Contact us for current rates',
     isPopular: false,
-    shortDescription: 'Nestled along the tranquil slopes of Brein Hills, this cottage combines handcrafted Kashmiri wood finishings with intimate, contemporary comfort.',
+    shortDescription: 'Nestled along the tranquil slopes of Dal Lake Boulevard Road, this cottage combines handcrafted Kashmiri wood finishings with intimate, contemporary comfort.',
     fullDescription: [
-      'The Luxury Bedroom Cottage offers a serene hideaway surrounded by the peaceful atmosphere of Brein Hills, Astanpora. Built with traditional regional timber accents and warm earthy textures, the interior creates an immediate sense of mountain sanctuary.',
+      'The Luxury Bedroom Cottage offers a serene hideaway surrounded by the peaceful atmosphere of close proximity to Dal Lake Boulevard Road. Built with traditional regional timber accents and warm earthy textures, the interior creates an immediate sense of mountain sanctuary.',
       'Guests enjoy a plush king-size bed draped with premium linens, an ensuite designer bathroom with luxury fittings and hot water around the clock, a private sitting nook, and dedicated tea/coffee facilities.',
       'Whether returning from a day gliding across Dal Lake or strolling through Srinagar’s historic Mughal Gardens, the cottage provides a deeply restful atmosphere with attentive personalized hospitality.',
     ],
@@ -116,7 +118,7 @@ export const ROOMS: Room[] = [
       {
         src: '/images/rooms/luxury-cottage-bedroom.jpg',
         alt: 'Illuminated evening courtyard and hillside cottages against the Zabarwan mountains',
-        caption: 'Tranquil Brein Hills courtyard illuminated against the misty Zabarwan pine slopes',
+        caption: 'Tranquil Dal Lake Boulevard Road courtyard illuminated against the misty Zabarwan pine slopes',
       },
     ],
   },
@@ -126,6 +128,7 @@ export const ROOMS: Room[] = [
     name: 'Elegant Chalet – Dal View',
     tagline: 'Panoramic Dal Lake & Valley Horizon',
     category: 'Chalet',
+    stayLabel: 'Chalet Stay',
     maxGuests: 3,
     bedrooms: 1,
     bedType: '1 King Bed',
@@ -135,7 +138,7 @@ export const ROOMS: Room[] = [
     isPopular: true,
     shortDescription: 'Elevated wooden chalet crafted with natural cedar and pine, featuring generous panoramic windows overlooking Dal Lake and the Srinagar valley.',
     fullDescription: [
-      'Perched higher along the Brein hillside, the Elegant Chalet – Dal View brings the iconic natural beauty of Srinagar directly into your living space. Broad windows open to reveal changing hues across the Dal Lake basin from sunrise to dusk.',
+      'Perched higher along the scenic hillside near Dal Lake, the Elegant Chalet – Dal View brings the iconic natural beauty of Srinagar directly into your living space. Broad windows open to reveal changing hues across the Dal Lake basin from sunrise to dusk.',
       'The chalet combines generous room proportions with refined architectural woodwork, a private view terrace, deep-cushioned armchairs, and an expansive bathroom equipped with fine toiletries.',
       'Ideal for couples and discerning travellers seeking an elevated retreat where morning mist over Dal Lake greets you directly from the warmth of your room.',
     ],
@@ -167,8 +170,8 @@ export const ROOMS: Room[] = [
       },
       {
         src: '/images/rooms/elegant-chalet-timber-craft.jpg',
-        alt: 'Elegant Chalet – Dal View king bed and panoramic picture window framing Dal Lake and Brein Hills',
-        caption: 'Elevated panoramic window framing shimmering Dal Lake and emerald Brein Hills slopes',
+        alt: 'Elegant Chalet – Dal View king bed and panoramic picture window framing Dal Lake and Dal Lake Boulevard Road',
+        caption: 'Elevated panoramic window framing shimmering Dal Lake and emerald Dal Lake Boulevard Road slopes',
       },
       {
         src: '/images/rooms/elegant-chalet-balcony.jpg',
@@ -198,6 +201,7 @@ export const ROOMS: Room[] = [
     name: 'Sunset View Chalet – Dal View',
     tagline: 'Signature Western Horizon & Golden Hour Dal Panorama',
     category: 'Chalet',
+    stayLabel: 'Duplex Premium Chalet',
     maxGuests: 3,
     bedrooms: 1,
     bedType: '1 Master King Bed',
@@ -207,7 +211,7 @@ export const ROOMS: Room[] = [
     isPopular: true,
     shortDescription: 'The crown jewel of The Aurum Luxury Collection, oriented directly toward the western horizon for unforgettable golden sunsets glowing across Dal Lake.',
     fullDescription: [
-      'The Sunset View Chalet – Dal View is the premier accommodation at The Aurum Luxury Collection, perched high along the Brein hillside in Astanpora. Oriented facing directly west across Dal Lake, this signature chalet frames Srinagar’s world-renowned golden hour in all its splendour.',
+      'The Sunset View Chalet – Dal View is the premier accommodation at The Aurum Luxury Collection, perched high along the scenic hillside near Dal Lake in Dal Lake Boulevard Road. Oriented facing directly west across Dal Lake, this signature chalet frames Srinagar’s world-renowned golden hour in all its splendour.',
       'As twilight descends, watch the tranquil waters of Dal Lake transform into a glowing mirror of amber and rose, reflecting the silhouettes of gliding shikaras, traditional houseboats, and the majestic Zabarwan and Pir Panjal mountain ranges. Wide floor-to-ceiling glass doors open seamlessly to an expansive private timber viewing deck.',
       'Inside, rich deodar cedar timbers, handcrafted Kashmiri walnut furniture, bespoke handwoven fabrics, and a plush master king bed create an ambiance of refined mountain sanctuary. Complete with climate control heating, personalized host assistance, artisanal coffee facilities, and an evening sunset Kahwa ritual, every moment is curated for sublime luxury.',
     ],

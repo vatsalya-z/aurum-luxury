@@ -6,6 +6,7 @@ import Image from 'next/image';
 import { Users, Bed, Mountain, ArrowRight } from 'lucide-react';
 import { motion } from 'framer-motion';
 import { Room } from '@/data/rooms';
+import { HOTEL_INFO } from '@/data/hotelInfo';
 import { useBooking } from './ClientLayout';
 import { useReducedMotion } from '@/hooks/useReducedMotion';
 import { luxuryEase } from './animations/variants';
@@ -83,7 +84,7 @@ export default function RoomCard({ room, index = 0, isActive = false, onEnquire 
       <div className="card-content">
         <div className="room-card-eyebrow">
           <span>✦</span>
-          <span>{room.category} Residence</span>
+          <span>{room.stayLabel}</span>
         </div>
 
         <h3>
@@ -113,19 +114,20 @@ export default function RoomCard({ room, index = 0, isActive = false, onEnquire 
           <div className="room-card-rate-block">
             <span className="room-card-rate">{room.rateDisplay}</span>
             <Link href={`/rooms/${room.slug}`} className="room-card-details-link">
-              Explore Residence →
+              Explore Stay →
             </Link>
           </div>
 
-          <button
-            type="button"
-            onClick={handleEnquire}
+          <a
+            href={HOTEL_INFO.urls.bookingEngine}
+            target="_blank"
+            rel="noopener noreferrer"
             className="btn btn-gold btn-sm room-card-book-btn"
-            aria-label={`Book Your Stay in ${room.name}`}
+            aria-label={`Book Stay in ${room.name}`}
           >
             <span>Book Stay</span>
             <ArrowRight style={{ width: 13, height: 13 }} />
-          </button>
+          </a>
         </div>
       </div>
     </motion.article>

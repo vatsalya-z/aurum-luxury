@@ -48,7 +48,7 @@ export interface BlogPost {
 export interface NearbyActivityItem {
   id: string;
   title: string;
-  zone: 'On-Site & Brein' | 'Lakes & Water' | 'Zabarwan Adventure' | 'Heritage & Gardens' | 'Valley Excursions';
+  zone: 'On-Site & Dal View' | 'Lakes & Water' | 'Zabarwan Adventure' | 'Heritage & Gardens' | 'Valley Excursions';
   distance: string;
   bestTime: string;
   summary: string;
@@ -156,20 +156,20 @@ export const HOTEL_NEARBY_ACTIVITIES: NearbyActivityItem[] = [
   },
   {
     id: 'act-sunset-deck-bonfire',
-    title: 'Brein Hills Sunset Deck & Kahwa Fires',
-    zone: 'On-Site & Brein',
+    title: 'Dal Lake Boulevard Road Sunset Deck & Kahwa Fires',
+    zone: 'On-Site & Dal View',
     distance: '0 km · On-Site',
     bestTime: '5:30 PM – 9:30 PM',
     summary:
       'Unwind on our hillside pine veranda with saffron Kahwa, twilight Dal views, bonfire warmth, and mountain stargazing.',
     image: '/images/gallery/aurum-sunset-deck-srinagar-panorama.jpg',
-    alt: 'Twilight panorama from The Aurum open-air Sunset Deck in Brein Hills',
+    alt: 'Twilight panorama from The Aurum open-air Sunset Deck 10 minutes’ drive from Dal Lake',
     articleSlug: 'inside-handcrafted-aframe-chalets-kashmiri-timber-architecture',
   },
   {
     id: 'act-wazwan-feast',
     title: 'Khatamband Wazwan & Samovar Tea',
-    zone: 'On-Site & Brein',
+    zone: 'On-Site & Dal View',
     distance: '0 km · On-Site',
     bestTime: 'Breakfast & Dinner',
     summary:
@@ -193,13 +193,13 @@ export const HOTEL_NEARBY_ACTIVITIES: NearbyActivityItem[] = [
   {
     id: 'act-winter-snow-retreat',
     title: 'Heated Chalet Snowfall & Birding',
-    zone: 'On-Site & Brein',
+    zone: 'On-Site & Dal View',
     distance: '0 km · Winter Season',
     bestTime: 'Dec – Feb',
     summary:
       'Cosy up inside climate-controlled cedar suites while crisp snow blankets Zabarwan slopes and winter mist drifts across Dal Lake.',
     image: '/images/hero/aurum-hero-1-desktop.jpg',
-    alt: 'Warm glowing A-frame chalets against twilight Brein Hills pines',
+    alt: 'Warm glowing A-frame chalets against twilight Dal Lake Boulevard Road pines',
     articleSlug: 'winter-escape-srinagar-heated-cottages-snowfall-hospitality',
   },
 ];
@@ -209,10 +209,10 @@ export const BLOG_POSTS: BlogPost[] = [
     id: 'blog-dal-lake-insider-guide',
     slug: 'dal-lake-shikara-sunrise-sunset-guide-from-brein-hills',
     category: 'Srinagar Guides',
-    title: 'Sunrise to Sunset on Dal Lake: A Connoisseur’s Guide from Brein Hills',
+    title: 'Sunrise to Sunset on Dal Lake: A Connoisseur’s Guide from Dal Lake Boulevard Road',
     subtitle: 'Floating flower markets, cedarwood Shikara ghats, and quiet golden-hour routes just 12 minutes from The Aurum.',
     excerpt:
-      'Discover the timeless rhythm of Dal Lake—from misty 5:30 AM floating vegetable markets to tranquil golden-hour Shikara cruises past Char Chinar island, curated by our Brein Hills concierge.',
+      'Discover the timeless rhythm of Dal Lake—from misty 5:30 AM floating vegetable markets to tranquil golden-hour Shikara cruises past Char Chinar island, curated by our Dal Lake Boulevard Road concierge.',
     distanceFromHotel: '4.5 km · 12 min drive',
     bestTime: '5:30 AM & 5:15 PM',
     publishedAt: 'November 2026',
@@ -224,7 +224,7 @@ export const BLOG_POSTS: BlogPost[] = [
     image: '/images/hero/aurum-experiences-hero-desktop.jpg',
     alt: 'Snow-capped Zabarwan mountains rising behind traditional Kashmiri Shikaras gliding on tranquil Dal Lake',
     featured: true,
-    tags: ['Dal Lake', 'Shikara Cruise', 'Floating Market', 'Brein Hills'],
+    tags: ['Dal Lake', 'Shikara Cruise', 'Floating Market', 'Dal Lake Boulevard Road'],
     highlights: [
       'Just 4.5 km (12-minute chauffeur drive) from The Aurum estate',
       'Best hours: 5:30 AM floating bazaar & 5:15 PM golden-hour ridge reflections',
@@ -235,7 +235,7 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         heading: 'Why Staying Elevated Above Boulevard Road Changes Everything',
         paragraphs: [
-          'Most first-time visitors to Srinagar stay right on noisy, congested lakeside lanes where car horns travel late into the night. Staying elevated in Brein Hills, Astanpora gives you the rare luxury of complete pine-scented serenity while placing Dal Lake’s Nishat and Ghat No. 16 landings only 10 to 15 minutes away.',
+          'Most first-time visitors to Srinagar stay right on noisy, congested lakeside lanes where car horns travel late into the night. Staying elevated in close proximity to Dal Lake Boulevard Road gives you the rare luxury of complete pine-scented serenity while placing Dal Lake’s Nishat and Ghat No. 16 landings only 10 to 15 minutes away.',
           'From your Sunset View Chalet veranda at The Aurum, you can watch mist lifting off the surface of the lake before descending with your pre-booked chauffeur for a private cedarwood Shikara cruise.',
         ],
       },
@@ -260,7 +260,7 @@ export const BLOG_POSTS: BlogPost[] = [
     id: 'blog-astanmarg-paragliding-harwan',
     slug: 'astanmarg-paragliding-harwan-adventure-near-brein-hills',
     category: 'Outdoor & Adventure',
-    title: 'Paragliding Over Dal Lake: Astanmarg Ridge & Harwan Trails Near Brein Hills',
+    title: 'Paragliding Over Dal Lake: Astanmarg Ridge & Harwan Trails near Dal Lake Boulevard Road',
     subtitle: 'Take off at 2,255 metres above the Zabarwan slopes for panoramic tandem flights overlooking Srinagar, Dal Lake, and Dachigam pines.',
     excerpt:
       'Located right along the upper Zabarwan ridge above Harwan, Astanmarg brings tandem paragliding within a 22-minute drive of The Aurum—offering unforgettable aerial views across Dal Lake.',
@@ -274,7 +274,7 @@ export const BLOG_POSTS: BlogPost[] = [
     },
     image: '/images/blog/astanmarg-paragliding-srinagar.jpg',
     alt: 'Tandem paraglider soaring above Astanmarg green ridge overlooking Dal Lake and Zabarwan mountains',
-    tags: ['Paragliding', 'Astanmarg', 'Harwan', 'Adventure Near Brein Hills'],
+    tags: ['Paragliding', 'Astanmarg', 'Harwan', 'Adventure near Dal Lake Boulevard Road'],
     highlights: [
       'Astanmarg launchpad sits at ~2,255m (7,400 ft) just 20–25 minutes north-east of The Aurum',
       'Certified tandem pilots guide 12–20 minute flights landing down near Chandpora / Harwan meadow',
@@ -285,7 +285,7 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         heading: 'Soaring Above Srinagar from Our Backyard Ridge',
         paragraphs: [
-          'Few guests realise that Kashmir’s premier tandem paragliding takeoff point—Astanmarg—sits right along the Zabarwan mountain ridge overlooking Harwan, barely 9.5 km from our Astanpora estate gates. Instead of enduring a multi-hour highway commute for adventure sports, you can leave The Aurum after an unhurried Kashmiri breakfast and be clipped into a harness overlooking Dal Lake before noon.',
+          'Few guests realise that Kashmir’s premier tandem paragliding takeoff point—Astanmarg—sits right along the Zabarwan mountain ridge overlooking Harwan, barely 9.5 km from our Dal Lake Boulevard Road estate gates. Instead of enduring a multi-hour highway commute for adventure sports, you can leave The Aurum after an unhurried Kashmiri breakfast and be clipped into a harness overlooking Dal Lake before noon.',
           'At 2,255 metres above sea level, warm valley thermals carry gliders out over shimmering water channels, historic Nishat terraces, and deep emerald cedar forests lining the boundary of Dachigam.',
         ],
       },
@@ -310,10 +310,10 @@ export const BLOG_POSTS: BlogPost[] = [
     id: 'blog-zabarwan-dachigam-hiking',
     slug: 'zabarwan-hills-trekking-dachigam-wildlife-srinagar',
     category: 'Outdoor & Adventure',
-    title: 'Zabarwan Hills Trekking & Dachigam Wildlife Trails Right Behind Brein',
+    title: 'Zabarwan Hills Trekking & Dachigam Wildlife Trails Minutes From Dal Lake',
     subtitle: 'Pine-scented dawn hikes along the New Theed–Dachigam trail, Mahadev Peak routes, and rare Kashmiri Hangul spotting.',
     excerpt:
-      'Staying at Brein Hills places the Zabarwan foothills and Dachigam National Park practically at your doorstep—ideal for guided forest walks, birdwatching, and alpine day treks.',
+      'Staying at Dal Lake Boulevard Road places the Zabarwan foothills and Dachigam National Park practically at your doorstep—ideal for guided forest walks, birdwatching, and alpine day treks.',
     distanceFromHotel: '5 – 12 km · 15–25 min',
     bestTime: '6:30 AM – 11:00 AM',
     publishedAt: 'November 2026',
@@ -326,7 +326,7 @@ export const BLOG_POSTS: BlogPost[] = [
     alt: 'Lush forest trail in Zabarwan Hills and Dachigam National Park framed by golden morning rays',
     tags: ['Zabarwan Trek', 'Dachigam National Park', 'Birdwatching', 'Hiking Srinagar'],
     highlights: [
-      'Gentle morning ridge walks begin directly near Brein Hills, New Theed & Harwan foothills',
+      'Gentle morning ridge walks begin directly near Dal Lake Boulevard Road, New Theed & Harwan foothills',
       'Dachigam National Park Lower Gate lies ~12 km away—home to the endangered Hangul stag',
       'Mahadev Peak (3,966m) & Shankaracharya-to-Pari Mahal ridge circuits for experienced trekkers',
     ],
@@ -335,11 +335,11 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         heading: 'A Forest Amphitheatre Immediately Beyond Your Chalet',
         paragraphs: [
-          'The Aurum sits tucked into the tranquil foothills of the Zabarwan Range—the same forested limestone amphitheatre that shelters Srinagar’s Mughal springs and feeds Dachigam’s glacial streams. Even a gentle 45-minute dawn walk out from Brein Hills into surrounding walnut orchards rewards early risers with chorus songbirds, crisp pine oxygen, and unobstructed sunlight pouring over Dal Lake.',
+          'The Aurum sits tucked into the tranquil foothills of the Zabarwan Range—the same forested limestone amphitheatre that shelters Srinagar’s Mughal springs and feeds Dachigam’s glacial streams. Even a gentle 45-minute dawn walk out from Dal Lake Boulevard Road into surrounding walnut orchards rewards early risers with chorus songbirds, crisp pine oxygen, and unobstructed sunlight pouring over Dal Lake.',
         ],
       },
       {
-        heading: 'Top Trails Around Brein, New Theed & Mahadev',
+        heading: 'Top Trails Around Dal Lake Boulevard, New Theed & Mahadev',
         paragraphs: [
           'Guests seeking moderate half-day hikes love the scenic New Theed–Dachigam perimeter walk and forested bridle paths winding upward past Harwan toward Dara. Stronger hikers tackling Srinagar’s signature skyline summit—Mahadev Peak at 3,966 metres—start early at first light with local certified trekking guides and packed mountain lunches from our kitchen.',
         ],
@@ -392,7 +392,7 @@ export const BLOG_POSTS: BlogPost[] = [
           'Connected to Dal Lake by a narrow willow-fringed channel, Nigeen Lake is deeper, quieter, and ringed by centuries-old residential gardens—making it Kashmir’s premier spot for calm kayaking, stand-up paddleboarding, and summer open-water swims. Meanwhile, sheltered coaching zones near Nehru Park and Boulevard shoreline host summer canoeing and towed water-skiing sessions.',
         ],
         callout:
-          'Active Afternoon Pair-Up: Combine morning paddling with an evening promenade walk or bicycle ride along Zabarwan Park directly beside Boulevard Road before heading up to Brein Hills.',
+          'Active Afternoon Pair-Up: Combine morning paddling with an evening promenade walk or bicycle ride along Zabarwan Park directly beside Boulevard Road before heading up to Dal Lake Boulevard Road.',
       },
       {
         heading: 'Safety Gear, Guides & Warm Return Comforts',
@@ -407,7 +407,7 @@ export const BLOG_POSTS: BlogPost[] = [
     slug: 'royal-springs-golf-course-zabarwan-srinagar',
     category: 'Outdoor & Adventure',
     title: 'Teeing Off Beneath Zabarwan Peaks: Visiting Royal Springs Golf Course',
-    subtitle: 'Just 12 minutes from Brein Hills, play or walk one of Asia’s most scenic lakeside courses beside Chashme Shahi.',
+    subtitle: 'Just 12 minutes from Dal Lake Boulevard Road, play or walk one of Asia’s most scenic lakeside courses beside Chashme Shahi.',
     excerpt:
       'Designed by Robert Trent Jones Jr. along the wooded slopes overlooking Dal Lake, Royal Springs Golf Course sits virtually in The Aurum’s neighbourhood for memorable morning rounds.',
     distanceFromHotel: '5.0 km · 12 min drive',
@@ -432,7 +432,7 @@ export const BLOG_POSTS: BlogPost[] = [
         heading: 'One of the World’s Most Dramatic Alpine Fairways',
         paragraphs: [
           'Spread over rolling forest land once reserved as a royal orchard preserve, the 18-hole Royal Springs Golf Course curves gracefully between Pari Mahal’s cliffside arches and the shimmering eastern shore of Dal Lake. Every backswing here unfolds against crisp Himalayan air, shimmering water hazards, and towering snow ridges.',
-          'Because The Aurum occupies the quiet upper Brein Hills corridor right up the same foothill belt, reaching the Royal Springs clubhouse gate takes only 10 to 15 minutes.',
+          'Because The Aurum occupies the quiet upper Dal Lake Boulevard Road corridor right up the same foothill belt, reaching the Royal Springs clubhouse gate takes only 10 to 15 minutes.',
         ],
       },
       {
@@ -474,7 +474,7 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         heading: 'Above the City Mist: Shankaracharya Temple on Gopadri Hill',
         paragraphs: [
-          'Crowning forested Gopadri Hill high above Boulevard Road, the ancient grey-stone Shankaracharya Temple commands one of North India’s most breathtaking 360-degree sunrise views. After a scenic 25-minute wooded uphill drive from Brein Hills to the security checkpoint, guests ascend 243 broad stone stairs lined with cool pines—emerging onto a quiet circular stone terrace gazing over every winding channel of Dal Lake and Jhelum River.',
+          'Crowning forested Gopadri Hill high above Boulevard Road, the ancient grey-stone Shankaracharya Temple commands one of North India’s most breathtaking 360-degree sunrise views. After a scenic 25-minute wooded uphill drive from Dal Lake Boulevard Road to the security checkpoint, guests ascend 243 broad stone stairs lined with cool pines—emerging onto a quiet circular stone terrace gazing over every winding channel of Dal Lake and Jhelum River.',
         ],
       },
       {
@@ -508,7 +508,7 @@ export const BLOG_POSTS: BlogPost[] = [
     alt: 'Vibrant violet saffron crocus flowers blooming in Pampore fields with Himalayan foothill mist',
     tags: ['Pampore Saffron', 'Pashmina', 'Polo View Market', 'Kashmiri Handicrafts'],
     highlights: [
-      'Polo View Heritage Market & Residency Road craft showrooms lie ~22 min down from Brein Hills',
+      'Polo View Heritage Market & Residency Road craft showrooms lie ~22 min down from Dal Lake Boulevard Road',
       'Watch master weavers on wooden looms producing pure Changthangi Pashmina & silk carpets',
       'Pampore Karewa saffron fields bloom vivid purple in late October & early November (~45 min)',
     ],
@@ -557,9 +557,9 @@ export const BLOG_POSTS: BlogPost[] = [
     relatedRoomSlug: 'sunset-view-chalet-dal-view',
     sections: [
       {
-        heading: 'Why Brein Hills Sits Right Beside Srinagar’s Mughal Corridor',
+        heading: 'Why Dal Lake Boulevard Road Sits Right Beside Srinagar’s Mughal Corridor',
         paragraphs: [
-          'The great Mughal emperors chose the eastern shoreline of Dal Lake beneath the Zabarwan mountains precisely for cool mountain springs, fertile orchard soil, and unbroken sunset light across the water. Since The Aurum rests directly along these same Brein Hills slopes, Nishat Bagh (5.2 km), Indira Gandhi Memorial Tulip Garden (6.0 km), Chashme Shahi (5.5 km), Shalimar Bagh (8.0 km), and Pari Mahal (8.5 km) all lie practically in our neighbourhood.',
+          'The great Mughal emperors chose the eastern shoreline of Dal Lake beneath the Zabarwan mountains precisely for cool mountain springs, fertile orchard soil, and unbroken sunset light across the water. Since The Aurum rests directly along these same Dal Lake Boulevard Road slopes, Nishat Bagh (5.2 km), Indira Gandhi Memorial Tulip Garden (6.0 km), Chashme Shahi (5.5 km), Shalimar Bagh (8.0 km), and Pari Mahal (8.5 km) all lie practically in our neighbourhood.',
         ],
       },
       {
@@ -583,7 +583,7 @@ export const BLOG_POSTS: BlogPost[] = [
     slug: 'day-trips-from-srinagar-gulmarg-sonamarg-pahalgam-guide',
     category: 'Srinagar Guides',
     title: 'Beyond the City: Planning Gulmarg, Sonamarg & Pahalgam Day Excursions',
-    subtitle: 'Departure timings, mountain clothing tips, and chauffeured SUV logistics straight from our Astanpora gate.',
+    subtitle: 'Departure timings, mountain clothing tips, and chauffeured SUV logistics straight from our Dal Lake Boulevard Road gate.',
     excerpt:
       'Turn The Aurum Luxury Collection into your serene luxury home base while exploring Gulmarg’s Gondola slopes, Sonamarg’s Thajiwas Glacier, and Pahalgam’s Lidder pine valleys.',
     distanceFromHotel: '54 – 92 km · Full Day',
@@ -607,7 +607,7 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         heading: 'The Smart Traveler’s Secret: One Sanctuary Base in Srinagar',
         paragraphs: [
-          'Changing hotels every single night across mountain towns can turn a relaxing Kashmir holiday into endless suitcase packing. Staying anchored in peaceful Brein Hills lets couples and families return each evening to familiar climate-controlled warmth, reliable high-speed Wi-Fi, and hot Kashmiri dinners.',
+          'Changing hotels every single night across mountain towns can turn a relaxing Kashmir holiday into endless suitcase packing. Staying anchored in peaceful Dal Lake Boulevard Road lets couples and families return each evening to familiar climate-controlled warmth, reliable high-speed Wi-Fi, and hot Kashmiri dinners.',
         ],
       },
       {
@@ -631,7 +631,7 @@ export const BLOG_POSTS: BlogPost[] = [
     slug: 'inside-handcrafted-aframe-chalets-kashmiri-timber-architecture',
     category: 'Chalets & Living',
     title: 'Inside Our Handcrafted A-Frame Chalets: Timber Craft Meets Dal Views',
-    subtitle: 'Why steep alpine rooflines, Deodar cedarwork, evening Sunset Deck bonfires, and full glazing define Brein Hills sanctuary living.',
+    subtitle: 'Why steep alpine rooflines, Deodar cedarwork, evening Sunset Deck bonfires, and full glazing define Dal Lake Boulevard Road sanctuary living.',
     excerpt:
       'Step inside the architectural philosophy of The Aurum Luxury Collection—exploring insulated steeply pitched A-frame roofs, bespoke Kashmiri panelling, Sunset Deck stargazing, and lake-facing balconies.',
     distanceFromHotel: '0 km · On-Property Experience',
@@ -643,8 +643,8 @@ export const BLOG_POSTS: BlogPost[] = [
       role: 'Boutique Architecture & Guest Experience',
     },
     image: '/images/gallery/aurum-aframe-chalets-courtyard-dusk.jpg',
-    alt: 'Illuminated glass-fronted A-frame chalets glowing warmly against dusk mountains in Brein Hills Srinagar',
-    tags: ['A-Frame Chalets', 'Kashmiri Timber', 'Sunset Deck', 'Brein Hills'],
+    alt: 'Illuminated glass-fronted A-frame chalets glowing warmly against dusk mountains 10 minutes’ drive from Dal Lake Srinagar',
+    tags: ['A-Frame Chalets', 'Kashmiri Timber', 'Sunset Deck', 'Dal Lake Boulevard Road'],
     highlights: [
       'Dramatic vaulted cedar ceilings paired with double-glazed panoramic fronts',
       'On-site Sunset Deck & evening bonfire gatherings overlooking Srinagar valley lights',
@@ -728,7 +728,7 @@ export const BLOG_POSTS: BlogPost[] = [
     id: 'blog-winter-retreat-brein-hills',
     slug: 'winter-escape-srinagar-heated-cottages-snowfall-hospitality',
     category: 'Seasonal Kashmir',
-    title: 'Winter in Brein Hills: Heated Chalets, Soft Snowfall & Kashmiri Warmth',
+    title: 'Winter 10 minutes’ drive from Dal Lake: Heated Chalets, Soft Snowfall & Kashmiri Warmth',
     subtitle: 'What makes winter travel to Srinagar unexpectedly serene—from snow-dusted Zabarwan peaks to warm cedar interiors.',
     excerpt:
       'Discover why winter (December–February) is Srinagar’s most poetic luxury season—quiet misty mornings, glistening snow ridges overlooking Dal Lake, and cozy climate-controlled chalets.',
@@ -742,7 +742,7 @@ export const BLOG_POSTS: BlogPost[] = [
     },
     image: '/images/hero/aurum-hero-1-desktop.jpg',
     alt: 'Illuminated A-frame chalets glowing warmly against misty green and winter twilight slopes at The Aurum Srinagar',
-    tags: ['Winter Kashmir', 'Heated Chalets', 'Chillai Kalan', 'Brein Hills'],
+    tags: ['Winter Kashmir', 'Heated Chalets', 'Chillai Kalan', 'Dal Lake Boulevard Road'],
     highlights: [
       'All suites include individual climate-control heating & 24-hour hot water',
       'Crisp snow-clad Pir Panjal & Zabarwan horizons right outside your glass doors',
@@ -767,7 +767,7 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         heading: 'Slow Mornings & Starlight Evenings',
         paragraphs: [
-          'Wake slowly to hot Kashmiri bread, eggs cooked to order, and orchard preserves delivered right to your chalet veranda, spend the afternoon gazing across snow-lined Boulevard ghats, and return to glowing warm lights nestled in Brein Hills.',
+          'Wake slowly to hot Kashmiri bread, eggs cooked to order, and orchard preserves delivered right to your chalet veranda, spend the afternoon gazing across snow-lined Boulevard ghats, and return to glowing warm lights nestled 10 minutes’ drive from Dal Lake.',
         ],
       },
     ],

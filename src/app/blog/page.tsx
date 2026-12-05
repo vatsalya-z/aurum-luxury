@@ -11,14 +11,14 @@ import { HOTEL_INFO } from '@/data/hotelInfo';
 export const metadata: Metadata = buildPageMetadata({
   title: 'The Aurum Travel Journal | Srinagar Guides, Kashmir Stories & Insider Notes',
   description:
-    'Read curated Srinagar travel guides from The Aurum Luxury Collection: Dal Lake Shikara itineraries, Mughal garden loops, Kashmiri Wazwan traditions, and Brein Hills chalet stories.',
+    'Read curated Srinagar travel guides from The Aurum Luxury Collection: Dal Lake Shikara itineraries, Mughal garden loops, Kashmiri Wazwan traditions, and Dal Lake Boulevard Road chalet stories.',
   path: '/blog',
   keywords: KEYWORD_MAP.blog?.secondaryKeywords || [
     'Srinagar travel blog',
     'Dal Lake Shikara guide',
     'Kashmiri Wazwan guide',
     'The Aurum Luxury Collection journal',
-    'places to visit near Brein Hills Srinagar',
+    'places to visit near Dal Lake Boulevard Road Srinagar',
   ],
   image: '/images/hero/aurum-blog-hero-desktop.jpg',
 });
@@ -29,7 +29,7 @@ export default function BlogPage() {
     '@type': 'Blog',
     name: `${HOTEL_INFO.name} Travel Journal`,
     description:
-      'Editorial travel stories, seasonal Kashmir guides, and heritage hospitality insights from Brein Hills, Srinagar.',
+      'Editorial travel stories, seasonal Kashmir guides, and heritage hospitality insights from Dal Lake Boulevard Road, Srinagar.',
     url: `${SITE_URL}/blog`,
     publisher: {
       '@type': 'Organization',

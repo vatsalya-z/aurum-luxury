@@ -7,7 +7,7 @@ import HomePageClient from '@/components/HomePageClient';
 export const metadata: Metadata = buildPageMetadata({
   title: 'Aurum Luxury Collection by Stay Pattern - Dal View | Luxury Hotel in Srinagar',
   description:
-    'Experience refined luxury in Brein Hills, Astanpora, Srinagar. Handcrafted timber cottages, panoramic Dal View chalets, dining, and warm Kashmir hospitality.',
+    'Experience refined luxury in close proximity to Dal Lake Boulevard Road, Srinagar. Handcrafted timber cottages, panoramic Dal View chalets, dining, and warm Kashmir hospitality.',
   path: '/',
   keywords: KEYWORD_MAP.home.secondaryKeywords,
   image: '/images/hero/aurum-estate-brein-hills.jpg',

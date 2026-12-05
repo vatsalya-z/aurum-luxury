@@ -12,6 +12,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { route: '/rooms', priority: 0.9, changeFrequency: 'weekly' as const },
     { route: '/facilities', priority: 0.8, changeFrequency: 'weekly' as const },
     { route: '/experiences', priority: 0.8, changeFrequency: 'weekly' as const },
+    { route: '/offers', priority: 0.85, changeFrequency: 'weekly' as const },
     { route: '/blog', priority: 0.8, changeFrequency: 'weekly' as const },
     { route: '/contact', priority: 0.85, changeFrequency: 'weekly' as const },
     { route: '/gallery', priority: 0.7, changeFrequency: 'weekly' as const },

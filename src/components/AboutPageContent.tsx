@@ -122,7 +122,7 @@ export default function AboutPageContent() {
   const whyChooseUs = [
     {
       title: 'Panoramic Dal Lake Vistas',
-      desc: 'Elevated Brein Hills vantage point framing signature sunset reflections, gliding shikaras, and distant snow peaks.',
+      desc: 'Elevated Dal Lake Boulevard Road vantage point framing signature sunset reflections, gliding shikaras, and distant snow peaks.',
       icon: <FaMountainSun size={22} />,
     },
     {
@@ -168,7 +168,7 @@ export default function AboutPageContent() {
         size="tall"
         image="/images/hero/aurum-about-hero-desktop.jpg"
         mobileImage="/images/hero/aurum-about-hero-mobile.jpg"
-        alt="The Aurum Luxury Collection signature A-frame chalets and Zabarwan mountain estate in Brein Hills Srinagar"
+        alt="The Aurum Luxury Collection signature A-frame chalets and Zabarwan mountain estate 10 minutes’ drive from Dal Lake Srinagar"
         breadcrumbs={breadcrumbs}
         eyebrow="WELCOME TO THE AURUM LUXURY COLLECTION"
         title="Discover the Story Behind"
@@ -229,10 +229,10 @@ export default function AboutPageContent() {
                   Crafted by Stay Pattern with Reverence for the Valley
                 </h3>
                 <p style={{ color: 'var(--char)', lineHeight: 1.75, fontSize: '1rem', marginBottom: 18 }}>
-                  Located in <strong>23A Brein Hills, Astanpora, Srinagar</strong>, The Aurum Luxury Collection by Stay Pattern was created to fulfill a simple yet rare ambition: to build a retreat that captures the soul of traditional Kashmir while delivering the effortless comforts of modern luxury hospitality.
+                  Located in <strong>Close Proximity to Dal Lake Boulevard Road, Srinagar</strong>, The Aurum Luxury Collection by Stay Pattern was created to fulfill a simple yet rare ambition: to build a retreat that captures the soul of traditional Kashmir while delivering the effortless comforts of modern luxury hospitality.
                 </p>
                 <p style={{ color: 'var(--char)', lineHeight: 1.75, fontSize: '1rem', marginBottom: 18 }}>
-                  Perched on the serene slopes of Brein Hills, the property sits safely elevated above the noise and traffic of central Srinagar. Here, guests wake up to crisp Himalayan pine breezes, panoramic western horizons overlooking the shimmering waters of Dal Lake, and the majestic silhouette of the Zabarwan mountain range.
+                  Perched on the serene slopes of Dal Lake Boulevard Road, the property sits safely elevated above the noise and traffic of central Srinagar. Here, guests wake up to crisp Himalayan pine breezes, panoramic western horizons overlooking the shimmering waters of Dal Lake, and the majestic silhouette of the Zabarwan mountain range.
                 </p>
                 <p style={{ color: 'var(--char)', lineHeight: 1.75, fontSize: '1rem', marginBottom: 28 }}>
                   Every cottage and chalet was constructed using native Kashmiri timber — rich aromatic deodar cedar and mountain pine — styled with geometric Khatamband ceilings and bespoke walnut woodwork crafted by local artisans. It is a place where nature, heritage, and genuine care meet.
@@ -266,7 +266,7 @@ export default function AboutPageContent() {
                     </div>
                     <div>
                       <strong style={{ display: 'block', fontSize: '0.92rem', color: 'var(--navy)' }}>Pine Hillside</strong>
-                      <span style={{ fontSize: '0.78rem', color: 'var(--muted)' }}>Astanpora, Brein Hills</span>
+                      <span style={{ fontSize: '0.78rem', color: 'var(--muted)' }}>Dal Lake Boulevard Road</span>
                     </div>
                   </div>
 
@@ -301,7 +301,7 @@ export default function AboutPageContent() {
                 <div className="about-story-photo-wrap">
                   <Image
                     src="/images/gallery/aurum-hillside-sanctuary-dal-lake.jpg"
-                    alt="The Aurum Luxury Collection hillside sunset terrace in Brein Hills overlooking shimmering Dal Lake and the Srinagar valley"
+                    alt="The Aurum Luxury Collection hillside sunset terrace 10 minutes’ drive from Dal Lake overlooking shimmering Dal Lake and the Srinagar valley"
                     width={1600}
                     height={1200}
                     quality={95}
@@ -316,10 +316,10 @@ export default function AboutPageContent() {
                     <span className="about-story-plaque-eyebrow">
                       ✦ ESTABLISHED RETREAT
                     </span>
-                    <span className="about-story-plaque-tag">23A Brein Hills</span>
+                    <span className="about-story-plaque-tag">Dal Lake Boulevard Road</span>
                   </div>
                   <strong className="about-story-plaque-title">
-                    Brein Hills, Astanpora · Srinagar
+                    close proximity to Dal Lake Boulevard Road · Srinagar
                   </strong>
                   <p className="about-story-plaque-desc">
                     Quiet alpine serenity with panoramic views across Dal Lake and the Zabarwan peaks.
@@ -577,7 +577,7 @@ export default function AboutPageContent() {
                 Distinctive Advantages of Our <span className="italic font-medium text-gold relative px-2">Hillside Retreat</span>
               </h2>
               <p style={{ color: '#DDD8CE', fontSize: '1.08rem', lineHeight: 1.7, maxWidth: 720, margin: '18px auto 0' }}>
-                Discover why discerning couples, families, and travelers choose our Brein Hills sanctuary for their Srinagar journey.
+                Discover why discerning couples, families, and travelers choose our Dal Lake Boulevard Road sanctuary for their Srinagar journey.
               </p>
             </div>
           </FadeIn>
@@ -658,7 +658,7 @@ export default function AboutPageContent() {
                 At the Crossroads of Nature & <span className="italic font-medium text-gold relative px-2">Heritage</span>
               </h2>
               <p style={{ marginTop: 18, color: 'var(--muted)', fontSize: '1.08rem', lineHeight: 1.7, maxWidth: 720, margin: '18px auto 0' }}>
-                Nestled on the serene slopes of <strong>23A Brein Hills, Astanpora, Srinagar (191121)</strong>, The Aurum provides quiet alpine sanctuary minutes from Kashmir’s most celebrated treasures.
+                Nestled on the serene slopes of <strong>Close Proximity to Dal Lake Boulevard Road, Srinagar (191121)</strong>, The Aurum provides quiet alpine sanctuary minutes from Kashmir’s most celebrated treasures.
               </p>
             </div>
           </FadeIn>
@@ -751,7 +751,7 @@ export default function AboutPageContent() {
       <FAQSection
         page="home"
         title="About The Aurum Luxury Collection FAQ"
-        subtitle="Frequently asked questions about our heritage, mountain sanctuary, and hospitality in Brein Hills."
+        subtitle="Frequently asked questions about our heritage, mountain sanctuary, and hospitality 10 minutes’ drive from Dal Lake."
       />
 
       {/* ========================================================

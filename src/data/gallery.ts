@@ -32,7 +32,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
       'Golden glowing glass facades and intimate curved rattan lounge seating framed by the deep twilight Zabarwan mountain ridge.',
     src: '/images/gallery/aurum-aframe-chalets-courtyard-dusk.jpg',
     featured: true,
-    locationTag: 'Brein Hills Courtyard',
+    locationTag: 'Dal Lake Boulevard Road Courtyard',
   },
   {
     id: 'gal-prop-sunset-deck-panorama',
@@ -76,7 +76,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     category: 'Rooms',
     title: 'Luxury Cottage Master Suite with Valley Window',
     description:
-      'Expansive cottage bedroom suite with bespoke wall panelling, king bed, arched bay window facing the Brein hillside, and minibar.',
+      'Expansive cottage bedroom suite with bespoke wall panelling, king bed, arched bay window facing the tranquil hillside overlooking Dal Lake, and minibar.',
     src: '/images/gallery/aurum-luxury-cottage-master-suite.jpg',
     locationTag: 'Luxury Cottage',
   },
@@ -113,10 +113,10 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     category: 'Exterior',
     title: 'The Aurum Chalets Beneath Misty Zabarwan Clouds',
     description:
-      'Warm interior chalet illumination contrasting against dramatic monsoon and winter mist drifting across the Brein Hills.',
+      'Warm interior chalet illumination contrasting against dramatic monsoon and winter mist drifting across the Dal Lake Boulevard Road.',
     src: '/images/hero/aurum-hero-1-desktop.jpg',
     featured: true,
-    locationTag: 'Astanpora Sanctuary',
+    locationTag: 'Dal Lake Boulevard Road Sanctuary',
   },
   {
     id: 'gal-chalet-emerald-balcony-view',
@@ -159,7 +159,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     category: 'Exterior',
     title: 'Traditional Kashmiri Hillside Cottage Villa',
     description:
-      'Classic Kashmiri brick-and-timber cottage architecture surrounded by fruit orchards and lush Brein hills.',
+      'Classic Kashmiri brick-and-timber cottage architecture surrounded by fruit orchards and lush Dal Lake Boulevard Road.',
     src: '/images/gallery/aurum-luxury-cottage-exterior.jpg',
     locationTag: 'Cottage Wing',
   },
@@ -241,7 +241,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     category: 'Chalets',
     title: 'A-Frame Chalet Sanctuary at Dusk',
     description:
-      'Warm amber interior glow across our row of glass-fronted chalets as twilight settles over Brein.',
+      'Warm amber interior glow across our row of glass-fronted chalets as twilight settles near Dal Lake.',
     src: '/images/gallery/aurum-aframe-chalets-twilight.jpg',
     locationTag: 'Chalets Row',
   },
@@ -296,7 +296,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     category: 'Property',
     title: 'Central Courtyard Lounge Patio',
     description:
-      'Stone-paved courtyard patio and outdoor lounge cushioned seating nestled amidst the quiet Brein hillside.',
+      'Stone-paved courtyard patio and outdoor lounge cushioned seating nestled amidst the quiet tranquil hillside overlooking Dal Lake.',
     src: '/images/gallery/aurum-courtyard-patio-twilight.jpg',
     locationTag: 'Central Courtyard',
   },
@@ -332,7 +332,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     category: 'Property',
     title: 'Gated On-Site Estate Parking',
     description:
-      'Complimentary secure private parking court within the gated Brein Hills compound for guest and chauffeur vehicles.',
+      'Complimentary secure private parking court within the gated Dal Lake Boulevard Road compound for guest and chauffeur vehicles.',
     src: '/images/facilities/estate-private-parking.jpg',
     locationTag: 'Gated Compound',
   },
@@ -341,7 +341,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     category: 'Property',
     title: 'Courtyard Gardens & Chalet Terraces',
     description:
-      'Seasonal mountain flowerbeds fronting the boutique chalets in peaceful Brein Hills.',
+      'Seasonal mountain flowerbeds fronting the boutique chalets in peaceful Dal Lake Boulevard Road.',
     src: '/images/gallery/aurum-courtyard-chalets-dusk.jpg',
     locationTag: 'Flower Courtyard',
   },
@@ -423,16 +423,16 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     category: 'Surroundings',
     title: 'Srinagar Valley & Dal Lake Nocturnal Panorama',
     description:
-      'Glittering night lights of Srinagar city and Dal Lake viewed from the elevated hillside slopes of Brein.',
+      'Glittering night lights of Srinagar city and Dal Lake viewed from the elevated hillside near Boulevard Road.',
     src: '/images/gallery/aurum-night-view-srinagar-valley.jpg',
-    locationTag: 'View from Brein Hills',
+    locationTag: 'View from Dal Lake Boulevard Road',
   },
   {
     id: 'gal-surroundings-2',
     category: 'Surroundings',
     title: 'Zabarwan Pine Ridges & Forest Trails',
     description:
-      'Evergreen Himalayan pine slopes directly sheltering Astanpora and The Aurum sanctuary.',
+      'Evergreen Himalayan pine slopes directly sheltering Dal Lake Boulevard Road and The Aurum sanctuary.',
     src: '/images/gallery/zabarwan-pine-slopes.webp',
     locationTag: 'Zabarwan Foothills',
   },

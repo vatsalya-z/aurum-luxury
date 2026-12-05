@@ -11,7 +11,7 @@ export const PAGE_FAQS: Record<string, FAQData[]> = {
       id: 'home-1-location-hills',
       category: 'General',
       question: 'Where is The Aurum Luxury Collection located in Srinagar?',
-      answer: 'The Aurum Luxury Collection is located at 23A, Brein Hills, Astanpora, Srinagar, Jammu & Kashmir 191121. The estate sits elevated on the gentle slopes of the Zabarwan range, offering peaceful mountain seclusion and panoramic Dal Lake views while remaining only a 10–12 minute drive from the Boulevard.',
+      answer: 'The Aurum Luxury Collection is located at Close Proximity to Dal Lake Boulevard Road, Srinagar, Jammu & Kashmir 191121. The estate sits elevated on the gentle slopes of the Zabarwan range, offering peaceful mountain seclusion and panoramic Dal Lake views while remaining only a 10–12 minute drive from the Boulevard.',
     },
     {
       id: 'home-2-unique-features',
@@ -119,7 +119,7 @@ export const PAGE_FAQS: Record<string, FAQData[]> = {
       id: 'facilities-6-no-pool-spa',
       category: 'Facilities',
       question: 'Are swimming pools, fitness gyms, or commercial spas available at The Aurum?',
-      answer: 'In keeping with our intimate, quiet mountain sanctuary ethos in Brein Hills, we do not feature a swimming pool, fitness gym, or commercial spa. We dedicate our facilities to authentic chalet lodging, tranquil scenery, and personalized Kashmiri hospitality.',
+      answer: 'In keeping with our intimate, quiet mountain sanctuary ethos 10 minutes’ drive from Dal Lake, we do not feature a swimming pool, fitness gym, or commercial spa. We dedicate our facilities to authentic chalet lodging, tranquil scenery, and personalized Kashmiri hospitality.',
     },
   ],
 
@@ -134,13 +134,13 @@ export const PAGE_FAQS: Record<string, FAQData[]> = {
       id: 'experiences-2-mughal-gardens',
       category: 'Experiences',
       question: 'What are the best Mughal Gardens nearby and what are their driving distances?',
-      answer: 'The historic Mughal Gardens are situated within a short drive from Brein Hills: Nishat Bagh (5.2 km, ~12 mins), Indira Gandhi Memorial Tulip Garden (6 km, ~15 mins), Chashme Shahi (7.2 km, ~15 mins), and Shalimar Bagh (8.5 km, ~18 mins).',
+      answer: 'The historic Mughal Gardens are situated within a short drive from Dal Lake Boulevard Road: Nishat Bagh (5.2 km, ~12 mins), Indira Gandhi Memorial Tulip Garden (6 km, ~15 mins), Chashme Shahi (7.2 km, ~15 mins), and Shalimar Bagh (8.5 km, ~18 mins).',
     },
     {
       id: 'experiences-3-tulip-season',
       category: 'Experiences',
       question: 'When is the best time to visit the Indira Gandhi Memorial Tulip Garden from the hotel?',
-      answer: 'The Tulip Garden blooms annually between late March and mid-April. Staying at The Aurum in Brein Hills places you just 6 km away, allowing you to arrive early in the morning before tourist traffic builds up along Boulevard Road.',
+      answer: 'The Tulip Garden blooms annually between late March and mid-April. Staying at The Aurum 10 minutes’ drive from Dal Lake places you just 6 km away, allowing you to arrive early in the morning before tourist traffic builds up along Boulevard Road.',
     },
     {
       id: 'experiences-4-day-trips',
@@ -151,7 +151,7 @@ export const PAGE_FAQS: Record<string, FAQData[]> = {
     {
       id: 'experiences-5-local-crafts',
       category: 'Experiences',
-      question: 'What local cultural and craft markets are located near Brein Hills and Srinagar?',
+      question: 'What local cultural and craft markets are located near Dal Lake Boulevard Road and Srinagar?',
       answer: 'Lal Chowk, Polo View High Street, and the Old City (Zaina Kadal) are within a 20–25 minute drive, where you can explore authentic Pashmina shawls, hand-knotted Kashmiri silk carpets, carved walnut woodwork, paper-mâché, and saffron.',
     },
     {
@@ -167,7 +167,7 @@ export const PAGE_FAQS: Record<string, FAQData[]> = {
       id: 'gallery-1-authenticity',
       category: 'Gallery',
       question: 'Are the photographs shown in the gallery authentic and taken on-site at The Aurum?',
-      answer: 'Yes, 100% of the photographs displayed in our gallery and room pages are genuine photographs of The Aurum Luxury Collection estate, our actual cottages, guest bedrooms, en-suite bathrooms, and the surrounding Brein Hills scenery.',
+      answer: 'Yes, 100% of the photographs displayed in our gallery and room pages are genuine photographs of The Aurum Luxury Collection estate, our actual cottages, guest bedrooms, en-suite bathrooms, and the surrounding Dal Lake Boulevard Road scenery.',
     },
     {
       id: 'gallery-2-actual-views',
@@ -206,19 +206,19 @@ export const PAGE_FAQS: Record<string, FAQData[]> = {
       id: 'contact-1-address-coords',
       category: 'Location',
       question: 'What is the exact physical address and GPS coordinates of The Aurum Luxury Collection?',
-      answer: 'Our address is 23A, Brein Hills, Astanpora, Srinagar, Jammu and Kashmir 191121, India. GPS Coordinates: Latitude 34.0941256 N, Longitude 74.9056223 E.',
+      answer: 'Our address is Close Proximity to Dal Lake Boulevard Road, Srinagar, Jammu and Kashmir 191121, India. GPS Coordinates: Latitude 34.0941256 N, Longitude 74.9056223 E.',
     },
     {
       id: 'contact-2-maps-navigation',
       category: 'Location',
       question: 'How do I navigate to the hotel using Google Maps or GPS?',
-      answer: 'Search for "The Aurum Luxury Collection by Stay Pattern" on Google Maps or click the "Get Directions" buttons on our website. The route leads smoothly via Boulevard Road and Brein Hill road directly to our gated entrance.',
+      answer: 'Search for "Aurum Luxury Collection by Stay Pattern" on Google Maps or click the "Get Directions" buttons on our website. The route leads smoothly along Dal Lake Boulevard Road—just a 10 minutes’ drive from Dal Lake.',
     },
     {
       id: 'contact-3-airport-route',
       category: 'Location',
       question: 'What is the fastest route from Sheikh ul-Alam International Airport Srinagar (SXR)?',
-      answer: 'The drive typically takes 40–50 minutes (22 km) via Airport Road, Dalgate, and Boulevard Road toward Brein. Our concierge can schedule a direct chauffeured airport pickup upon request.',
+      answer: 'The drive typically takes 40–50 minutes (22 km) via Airport Road, Dalgate, and Dal Lake Boulevard Road. Our concierge can schedule a direct chauffeured airport pickup upon request.',
     },
     {
       id: 'contact-4-fastest-contact',

@@ -242,7 +242,7 @@ export default function RoomShowcaseSuite({
             <span className="rsuite-num">{suiteNum}</span>
             <span className="rsuite-kicker-line" aria-hidden="true" />
             <span className="rsuite-category">
-              {room.category} Residence · Brein Hills
+              {room.stayLabel} · Dal View
             </span>
           </div>
 
@@ -326,7 +326,7 @@ export default function RoomShowcaseSuite({
 
             <div className="rsuite-cta-group">
               <Link href={`/rooms/${room.slug}`} className="rsuite-btn-outline">
-                <span>Explore Residence</span>
+                <span>Explore Stay</span>
                 <ArrowUpRight style={{ width: 15, height: 15 }} />
               </Link>
 

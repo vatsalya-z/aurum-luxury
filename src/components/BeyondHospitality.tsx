@@ -105,7 +105,7 @@ export default function BeyondHospitality() {
                 <div className="beyond-pillar-thumb" data-gsap="reveal-image" style={{ position: 'relative' }}>
                   <Image
                     src="/images/gallery/dal-lake-panoramic-shikara-view.jpg"
-                    alt="Dal Lake panoramic shikara view near Brein Hills Srinagar"
+                    alt="Dal Lake panoramic shikara view near Dal Lake Boulevard Road Srinagar"
                     fill
                     sizes="(max-width: 768px) 92vw, 240px"
                     quality={75}
@@ -139,7 +139,7 @@ export default function BeyondHospitality() {
                 <div className="beyond-pillar-thumb" data-gsap="reveal-image" style={{ position: 'relative' }}>
                   <Image
                     src="/images/gallery/aurum-sunset-deck-srinagar-panorama.jpg"
-                    alt="Open-air sunset terrace and Himalayan valley excursions from Brein Hills"
+                    alt="Open-air sunset terrace and Himalayan valley excursions from Dal Lake Boulevard Road"
                     fill
                     sizes="(max-width: 768px) 92vw, 240px"
                     quality={75}
@@ -154,7 +154,7 @@ export default function BeyondHospitality() {
                   <h3>Valley Drives &amp; Sunset Hospitality</h3>
                   <p>
                     Chauffeured trips to Gulmarg Gondola, Sonamarg glaciers, and Zabarwan trails—anchored
-                    by serene twilight warmth back at Brein Hills.
+                    by serene twilight warmth back at Dal Lake Boulevard Road.
                   </p>
                   <Link href="/blog" className="beyond-pillar-link">
                     <span>Activity Guides</span>

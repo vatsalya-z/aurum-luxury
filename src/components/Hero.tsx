@@ -6,6 +6,7 @@ import { getImageProps } from 'next/image';
 import { ChevronLeft, ChevronRight, Calendar, ArrowRight } from 'lucide-react';
 import { motion, AnimatePresence, useScroll, useTransform } from 'framer-motion';
 import { useReducedMotion } from '@/hooks/useReducedMotion';
+import { HOTEL_INFO } from '@/data/hotelInfo';
 import { luxuryEase } from './animations/variants';
 import WinterEnvironment from './animations/WinterEnvironment';
 
@@ -33,12 +34,12 @@ const HERO_SLIDES: HeroSlide[] = [
     id: 'twilight-aframe-estate',
     desktopImage: '/images/hero/aurum-hero-1-desktop.jpg',
     mobileImage: '/images/hero/aurum-hero-1-mobile.jpg',
-    alt: 'Illuminated A-frame wooden chalets at twilight nestled against the Zabarwan mountains at The Aurum by Stay Pattern, Brein Hills Srinagar',
-    eyebrow: 'WELCOME TO THE AURUM BY STAY PATTERN',
+    alt: 'Illuminated A-frame wooden chalets at twilight overlooking Dal Lake at Aurum Luxury Collection by Stay Pattern - Dal View, Srinagar',
+    eyebrow: 'AURUM LUXURY COLLECTION BY STAY PATTERN · DAL VIEW',
     headingPrefix: 'Experience the Art of ',
     headingHighlight: 'Luxury in Kashmir',
     subtitle:
-      'Signature A-frame timber chalets and peaceful hillside sanctuary in Brein Hills, Srinagar.',
+      'Signature A-frame timber cottages and Dal View chalets in close proximity to Dal Lake Boulevard Road, Srinagar.',
     desktopPosition: 'center 42%',
     mobilePosition: 'center 38%',
   },
@@ -46,8 +47,8 @@ const HERO_SLIDES: HeroSlide[] = [
     id: 'sunset-terrace-panorama',
     desktopImage: '/images/hero/aurum-hero-2-desktop.jpg',
     mobileImage: '/images/hero/aurum-hero-2-mobile.jpg',
-    alt: 'Panoramic golden hour sunset over Dal Lake and Srinagar valley from the private hillside terrace at The Aurum',
-    eyebrow: 'BREIN HILLS · PANORAMIC VALLEY HORIZON',
+    alt: 'Panoramic golden hour sunset over Dal Lake and Srinagar valley from the private terrace at Aurum Luxury Collection - Dal View',
+    eyebrow: '10 MINUTES’ DRIVE FROM DAL LAKE · SRINAGAR',
     headingPrefix: 'Golden Hour Splendour ',
     headingHighlight: 'Above Dal Lake',
     subtitle:
@@ -60,7 +61,7 @@ const HERO_SLIDES: HeroSlide[] = [
     desktopImage: '/images/hero/aurum-hero-3-desktop.jpg',
     mobileImage: '/images/hero/aurum-hero-3-mobile.jpg',
     alt: 'Authentic handcrafted timber A-frame chalet bedroom suite with emerald velvet headboard and open balcony doors overlooking Dal Lake',
-    eyebrow: 'SIGNATURE DAL VIEW CHALETS',
+    eyebrow: 'SIGNATURE COTTAGES & DAL VIEW CHALETS',
     headingPrefix: 'Timeless Warmth & ',
     headingHighlight: 'Bespoke Comfort',
     subtitle:
@@ -257,14 +258,15 @@ export default function Hero({ onOpenBooking }: HeroProps) {
                 transition={{ duration: 0.2 }}
               >
                 <Link href="/rooms" className="btn btn-gold btn-lg">
-                  <span>Explore Residences</span>
+                  <span>Explore Cottages &amp; Chalets</span>
                   <ArrowRight style={{ width: 16, height: 16 }} />
                 </Link>
               </motion.div>
 
-              <motion.button
-                type="button"
-                onClick={() => onOpenBooking && onOpenBooking()}
+              <motion.a
+                href={HOTEL_INFO.urls.bookingEngine}
+                target="_blank"
+                rel="noopener noreferrer"
                 className="btn btn-outline-white btn-lg"
                 whileHover={reducedMotion ? {} : { scale: 1.03 }}
                 whileTap={reducedMotion ? {} : { scale: 0.97 }}
@@ -272,7 +274,7 @@ export default function Hero({ onOpenBooking }: HeroProps) {
               >
                 <Calendar style={{ width: 16, height: 16 }} />
                 <span>Book Your Stay</span>
-              </motion.button>
+              </motion.a>
             </motion.div>
           </motion.div>
         </AnimatePresence>

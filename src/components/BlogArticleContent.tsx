@@ -186,7 +186,7 @@ export default function BlogArticleContent({ post }: BlogArticleContentProps) {
               <div className="blog-sidebar-wa-card">
                 <strong>Need a Custom Srinagar Itinerary?</strong>
                 <p>
-                  Message our Brein Hills concierge directly on WhatsApp for cab pickups,
+                  Message our Dal Lake Boulevard Road concierge directly on WhatsApp for cab pickups,
                   Shikara rides, paragliding slots, or best seasonal suite tariffs.
                 </p>
                 <div className="blog-sidebar-concierge-actions">

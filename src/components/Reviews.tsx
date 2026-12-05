@@ -173,7 +173,7 @@ export default function Reviews() {
             </h2>
             <p style={{ margin: '0 auto', textAlign: 'center', maxWidth: 640 }}>
               We take pride in warm Kashmir hospitality and memorable stays. Read verified guest reviews
-              from Tripadvisor and Google, or share your feedback following your visit to Brein Hills.
+              from Tripadvisor and Google, or share your feedback following your visit to Dal Lake Boulevard Road.
             </p>
           </div>
         </FadeIn>

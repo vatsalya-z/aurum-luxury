@@ -72,9 +72,9 @@ const STORY_CHAPTERS = [
     kicker: '03 · Hillside Estate',
     title: 'Terraced Lawns & Chalet Enclave',
     description:
-      'Manicured stone gardens and signature timber chalets nestled on emerald Brein Hills slopes.',
+      'Manicured stone gardens and signature timber chalets nestled on emerald Dal Lake Boulevard Road slopes.',
     image: '/images/facilities/dining-hall-wazwan.jpg',
-    alt: 'Daylight architectural panorama of The Aurum terraced lawns and A-frame chalets in Brein Hills',
+    alt: 'Daylight architectural panorama of The Aurum terraced lawns and A-frame chalets 10 minutes’ drive from Dal Lake',
     spanClass: 'rstory-card--standard',
   },
   {
@@ -135,7 +135,7 @@ const ESTATE_PHOTO_SHOWCASE: EstatePhotoItem[] = [
   {
     src: '/images/rooms/elegant-chalet-timber-craft.jpg',
     title: 'Elevated Dal Lake Picture Window',
-    subtitle: 'Framing Dal Lake waters and emerald Brein Hills slopes',
+    subtitle: 'Framing Dal Lake waters and emerald Dal Lake Boulevard Road slopes',
     category: 'Views & Balconies',
   },
   {
@@ -213,7 +213,7 @@ const COMPLIMENTARY_INCLUSIONS = [
   { icon: Flame, label: 'All-Season Heating & AC', detail: 'Individual climate control in every residence' },
   { icon: Wifi, label: 'High-Speed Wi-Fi', detail: 'Complimentary across rooms, chalets & terrace' },
   { icon: Coffee, label: 'In-Room Tea & Coffee', detail: 'Electric kettle & replenishment daily' },
-  { icon: Car, label: 'Private Estate Parking', detail: 'Secure on-site parking at 23A Brein Hills' },
+  { icon: Car, label: 'Private Estate Parking', detail: 'Secure on-site parking at Dal Lake Boulevard Road' },
 ];
 
 export default function RoomsPageContent() {
@@ -351,7 +351,7 @@ export default function RoomsPageContent() {
             transition={{ duration: 0.48, delay: 0.05, ease: luxuryEase }}
           >
             <MapPin style={{ width: 12, height: 12, color: 'var(--gold)' }} />
-            <span>23A Brein Hills · Astanpora · Dal View</span>
+            <span>Close Proximity to Dal Lake Boulevard Road · 10 Min Drive from Dal Lake</span>
           </motion.div>
 
           <motion.span
@@ -360,7 +360,7 @@ export default function RoomsPageContent() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5, delay: 0.1, ease: luxuryEase }}
           >
-            ELITE RESIDENCES
+            SIGNATURE COTTAGES &amp; CHALETS
           </motion.span>
 
           <motion.h1
@@ -368,7 +368,7 @@ export default function RoomsPageContent() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.68, delay: 0.16, ease: luxuryEase }}
           >
-            Rooms &amp;{' '}
+            Cottages &amp;{' '}
             <span className="italic-serif" style={{ fontWeight: 500 }}>
               Luxury Chalets
             </span>
@@ -391,17 +391,18 @@ export default function RoomsPageContent() {
             transition={{ duration: 0.52, delay: 0.32, ease: luxuryEase }}
           >
             <a href="#collection" className="btn btn-gold btn-sm">
-              <span>Explore Residences</span>
+              <span>Explore Cottages &amp; Chalets</span>
               <ArrowDown style={{ width: 14, height: 14 }} />
             </a>
-            <button
-              type="button"
-              onClick={() => openBooking()}
+            <a
+              href={HOTEL_INFO.urls.bookingEngine}
+              target="_blank"
+              rel="noopener noreferrer"
               className="btn btn-outline-white btn-sm"
             >
               <Calendar style={{ width: 14, height: 14 }} />
               <span>Book Direct</span>
-            </button>
+            </a>
           </motion.div>
         </div>
       </section>
@@ -634,7 +635,7 @@ export default function RoomsPageContent() {
                   <h3>Booking Guidelines &amp; Complimentary Perks</h3>
                   <p>
                     Transparent house policies, flexible dining plans, and assured direct-reservation
-                    care from our Brein Hills concierge team.
+                    care from our Dal Lake Boulevard Road concierge team.
                   </p>
                 </div>
 

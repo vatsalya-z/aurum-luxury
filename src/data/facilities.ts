@@ -59,7 +59,7 @@ export const FACILITY_CATEGORIES: FacilityCategory[] = [
         name: 'Free High-Speed Wi-Fi',
         description: 'Seamless wireless internet coverage across all guest rooms and social areas.',
         icon: 'wifi',
-        image: '/images/facilities/high-speed-wifi-lounge.jpg',
+        image: '/images/rooms/luxury-cottage-vanity.jpg',
         verified: true,
       },
     ],
@@ -88,7 +88,7 @@ export const FACILITY_CATEGORIES: FacilityCategory[] = [
         name: '24-Hour Room Service',
         description: 'Prompt in-room dining tray delivered fresh to your cottage or chalet suite.',
         icon: 'bell',
-        image: '/images/facilities/room-service-dining.jpg',
+        image: '/images/rooms/sunset-chalet-coffee-bar.jpg',
         verified: true,
       },
       {
@@ -116,7 +116,7 @@ export const FACILITY_CATEGORIES: FacilityCategory[] = [
         name: '24-Hour Front Desk',
         description: 'Reception team ready around the clock for late check-ins, queries, and assistance.',
         icon: 'clock',
-        image: '/images/facilities/front-desk-concierge.jpg',
+        image: '/images/gallery/aurum-restaurant-lounge.jpg',
         verified: true,
       },
       {
@@ -158,7 +158,7 @@ export const FACILITY_CATEGORIES: FacilityCategory[] = [
         name: 'Free On-Site Parking',
         description: 'Complimentary private parking for guest vehicles within the gated estate perimeter.',
         icon: 'car',
-        image: '/images/facilities/estate-private-parking.jpg',
+        image: '/images/gallery/courtyard-hillside-walkway.jpg',
         verified: true,
       },
       {

@@ -31,7 +31,7 @@ export function buildPageMetadata({
   const defaultKeywords = [
     'The Aurum Luxury Collection',
     'luxury hotel in Srinagar',
-    'Brein Hills Srinagar hotel',
+    'Dal Lake Boulevard Road Srinagar hotel',
     'Dal Lake view chalets',
     'Kashmir luxury cottages',
     'Stay Pattern Kashmir',

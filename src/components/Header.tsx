@@ -15,6 +15,7 @@ import {
   Compass,
   BookOpen,
   MapPin,
+  Tag,
   X,
   ChevronRight,
 } from 'lucide-react';
@@ -73,22 +74,23 @@ export default function Header({ onOpenBooking }: HeaderProps) {
   };
 
   const navLinks = [
-    { name: 'About', href: '/about' },
-    { name: 'Residences', href: '/rooms' },
+    { name: 'Cottages & Chalets', href: '/rooms' },
+    { name: 'Dining', href: '/facilities' },
     { name: 'Experiences', href: '/experiences' },
     { name: 'Gallery', href: '/gallery' },
-    { name: 'Comforts', href: '/facilities' },
+    { name: 'Offers', href: '/offers' },
     { name: 'Blog', href: '/blog' },
     { name: 'Contact', href: '/contact' },
   ];
 
   const sheetItems = [
-    { name: 'Home', sub: 'Overview & Highlights', href: '/', icon: Home },
-    { name: 'About Us', sub: 'Heritage & Brein Hills Story', href: '/about', icon: Info },
-    { name: 'Signature Residences', sub: 'Cottages & Dal View Suites', href: '/rooms', icon: BedDouble },
-    { name: 'Curated Experiences', sub: 'Dal Lake & Mughal Gardens', href: '/experiences', icon: Compass },
+    { name: 'Home', sub: 'Aurum Dal View Sanctuary', href: '/', icon: Home },
+    { name: 'About Us', sub: 'Story & Kashmiri Heritage', href: '/about', icon: Info },
+    { name: 'Cottages & Chalets', sub: 'Cottages, Chalets & Duplex', href: '/rooms', icon: BedDouble },
+    { name: 'Dining & Comforts', sub: 'Wazwan Kitchen & Amenities', href: '/facilities', icon: UtensilsCrossed },
+    { name: 'Experiences', sub: 'Dal Lake & Mughal Gardens', href: '/experiences', icon: Compass },
     { name: 'Photo Gallery', sub: 'Authentic Property Views', href: '/gallery', icon: Images },
-    { name: 'Exceptional Comforts', sub: 'Wazwan Kitchen & Amenities', href: '/facilities', icon: UtensilsCrossed },
+    { name: 'Offers', sub: 'Direct Stay Privileges', href: '/offers', icon: Tag },
     { name: 'Blog', sub: 'Srinagar Guides & Stories', href: '/blog', icon: BookOpen },
     { name: 'Contact & Map', sub: 'Directions & 24/7 Desk', href: '/contact', icon: MapPin },
   ];
@@ -160,9 +162,10 @@ export default function Header({ onOpenBooking }: HeaderProps) {
 
           {/* Header Action Buttons */}
           <div className="nav-actions">
-            <motion.button
-              type="button"
-              onClick={() => onOpenBooking && onOpenBooking()}
+            <motion.a
+              href={HOTEL_INFO.urls.bookingEngine}
+              target="_blank"
+              rel="noopener noreferrer"
               className="btn btn-gold btn-sm nav-book-btn"
               aria-label="Book Your Stay"
               whileHover={reducedMotion ? {} : { scale: 1.03 }}
@@ -171,7 +174,7 @@ export default function Header({ onOpenBooking }: HeaderProps) {
             >
               <Calendar style={{ width: 14, height: 14 }} />
               <span>Book Your Stay</span>
-            </motion.button>
+            </motion.a>
 
             <button
               type="button"
@@ -239,7 +242,7 @@ export default function Header({ onOpenBooking }: HeaderProps) {
                     </span>
                   </div>
                   <span style={{ display: 'block', fontSize: '0.76rem', color: '#B8BEB6', marginTop: 2 }}>
-                    Brein Hills, Srinagar · Check-in {HOTEL_INFO.checkIn}
+                    10 Min Drive from Dal Lake · Check-in {HOTEL_INFO.checkIn}
                   </span>
                 </div>
                 <button
@@ -302,18 +305,17 @@ export default function Header({ onOpenBooking }: HeaderProps) {
 
               {/* Bottom Sticky Sheet CTA Bar: 1. Reserve Your Stay -> 2. WhatsApp -> 3. Call */}
               <div className="sheet-cta-bar">
-                <button
-                  type="button"
-                  onClick={() => {
-                    setIsMenuOpen(false);
-                    onOpenBooking && onOpenBooking();
-                  }}
+                <a
+                  href={HOTEL_INFO.urls.bookingEngine}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  onClick={() => setIsMenuOpen(false)}
                   className="btn btn-gold btn-sm"
                   style={{ width: '100%' }}
                 >
                   <Calendar style={{ width: 15, height: 15 }} />
                   <span>Reserve Your Stay</span>
-                </button>
+                </a>
 
                 <a
                   href={waHref}

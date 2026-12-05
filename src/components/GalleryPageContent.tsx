@@ -228,7 +228,7 @@ export default function GalleryPageContent() {
             transition={{ duration: 0.6, delay: 0.06, ease: luxuryEase }}
           >
             <Camera style={{ width: 13, height: 13 }} />
-            <span>Verified Estate Archive · Brein Hills, Srinagar</span>
+            <span>Verified Estate Archive · Dal Lake Boulevard Road, Srinagar</span>
           </motion.div>
 
           <motion.span
@@ -631,7 +631,7 @@ export default function GalleryPageContent() {
               </h2>
               <p>
                 Compare suite floorplans, review our verified dining and comfort amenities,
-                or speak directly with our 24/7 Brein Hills reservations desk.
+                or speak directly with our 24/7 Dal Lake Boulevard Road reservations desk.
               </p>
             </div>
           </FadeIn>

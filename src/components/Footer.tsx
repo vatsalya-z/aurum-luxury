@@ -32,8 +32,7 @@ export default function Footer() {
             </Link>
 
             <p style={{ marginTop: 20, color: '#DDD8CE', fontSize: '0.94rem', lineHeight: 1.75, maxWidth: 360 }}>
-              An ultra-luxury hillside retreat in Brein Hills, Astanpora, Srinagar, offering
-              handcrafted wooden cottages, panoramic Dal View chalets, and authentic Kashmiri hospitality.
+              An ultra-luxury sanctuary in close proximity to Dal Lake Boulevard Road, Srinagar — just a 10 minutes’ drive from Dal Lake, offering handcrafted wooden cottages, panoramic Dal View chalets, and authentic Kashmiri hospitality.
             </p>
 
             <div style={{ marginTop: 20 }}>
@@ -63,8 +62,8 @@ export default function Footer() {
             <ul>
               <li><Link href="/">Home</Link></li>
               <li><Link href="/about">About Us</Link></li>
-              <li><Link href="/rooms">Signature Residences</Link></li>
-              <li><Link href="/facilities">Exceptional Comforts</Link></li>
+              <li><Link href="/rooms">Cottages &amp; Chalets</Link></li>
+              <li><Link href="/facilities">Dining &amp; Comforts</Link></li>
               <li><Link href="/gallery">Photo Gallery</Link></li>
             </ul>
           </ScrollRevealItem>
@@ -73,25 +72,25 @@ export default function Footer() {
           <ScrollRevealItem>
             <h4>Discover</h4>
             <ul>
-              <li><Link href="/experiences">Srinagar Escapes</Link></li>
+              <li><Link href="/experiences">Experiences</Link></li>
+              <li><Link href="/offers">Direct Offers</Link></li>
               <li><Link href="/blog">Blog</Link></li>
               <li><Link href="/#reviews">Guest Reviews</Link></li>
               <li><Link href="/#faq">Frequently Asked Questions</Link></li>
               <li><Link href="/contact">Contact Us</Link></li>
-              <li><Link href="/contact#booking">Direct Stay Enquiry</Link></li>
             </ul>
           </ScrollRevealItem>
 
-          {/* Column 4: Elite Residences */}
+          {/* Column 4: Cottages & Chalets */}
           <ScrollRevealItem>
-            <h4>Signature Residences</h4>
+            <h4>Cottages &amp; Chalets</h4>
             <ul>
               {ROOMS.map((room) => (
                 <li key={room.id}>
                   <Link href={`/rooms/${room.slug}`}>{room.name}</Link>
                 </li>
               ))}
-              <li><Link href="/rooms">Explore All Residences</Link></li>
+              <li><Link href="/rooms">Explore All Cottages &amp; Chalets</Link></li>
             </ul>
           </ScrollRevealItem>
 

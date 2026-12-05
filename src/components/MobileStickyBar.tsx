@@ -38,9 +38,10 @@ export default function MobileStickyBar({ onOpenBooking }: MobileStickyBarProps)
       {/* Main Action Row: BOOK YOUR STAY + WhatsApp + Call */}
       <div className="mobile-sticky-actions">
         {/* 1. Primary Champagne-Gold Booking CTA */}
-        <motion.button
-          type="button"
-          onClick={() => onOpenBooking && onOpenBooking()}
+        <motion.a
+          href={HOTEL_INFO.urls.bookingEngine}
+          target="_blank"
+          rel="noopener noreferrer"
           className="mobile-sticky-book-cta"
           aria-label="Book Your Stay — Direct Best Rate"
           whileHover={reducedMotion ? {} : { scale: 1.015 }}
@@ -50,7 +51,7 @@ export default function MobileStickyBar({ onOpenBooking }: MobileStickyBarProps)
           <Calendar className="mobile-sticky-cta-icon" strokeWidth={2.1} aria-hidden="true" />
           <span className="mobile-sticky-cta-label">BOOK YOUR STAY</span>
           <ArrowUpRight className="mobile-sticky-cta-arrow" strokeWidth={2.2} aria-hidden="true" />
-        </motion.button>
+        </motion.a>
 
         {/* 2. Circular WhatsApp Action Button */}
         <motion.a

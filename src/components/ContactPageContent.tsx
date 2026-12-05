@@ -96,7 +96,7 @@ export default function ContactPageContent() {
   const {
     props: { srcSet: desktopHeroSrcSet },
   } = getImageProps({
-    alt: 'Illuminated A-frame mountain chalets and stone courtyard at The Aurum Luxury Collection in Brein Hills, Srinagar',
+    alt: 'Illuminated A-frame mountain chalets and stone courtyard at The Aurum Luxury Collection in close proximity to Dal Lake Boulevard Road, Srinagar',
     width: 1920,
     height: 900,
     sizes: '100vw',
@@ -108,7 +108,7 @@ export default function ContactPageContent() {
   const {
     props: { srcSet: mobileHeroSrcSet, ...heroImgRest },
   } = getImageProps({
-    alt: 'Illuminated A-frame mountain chalets and stone courtyard at The Aurum Luxury Collection in Brein Hills, Srinagar',
+    alt: 'Illuminated A-frame mountain chalets and stone courtyard at The Aurum Luxury Collection in close proximity to Dal Lake Boulevard Road, Srinagar',
     width: 900,
     height: 1125,
     sizes: '100vw',
@@ -143,7 +143,7 @@ export default function ContactPageContent() {
             <source media="(max-width: 768px)" srcSet={mobileHeroSrcSet} sizes="100vw" />
             <img
               {...heroImgRest}
-              alt="Illuminated A-frame mountain chalets and stone courtyard at The Aurum Luxury Collection in Brein Hills, Srinagar"
+              alt="Illuminated A-frame mountain chalets and stone courtyard at The Aurum Luxury Collection in close proximity to Dal Lake Boulevard Road, Srinagar"
               className="page-hero-img page-hero-img--art contact-hero-zoom"
               style={heroImgRest.style}
             />
@@ -170,7 +170,7 @@ export default function ContactPageContent() {
             transition={{ duration: 0.48, delay: 0.05, ease: luxuryEase }}
           >
             <MapPin style={{ width: 12, height: 12, color: 'var(--gold)' }} />
-            <span>23A Brein Hills · Astanpora · 24/7 Desk</span>
+            <span>10 Min Drive from Dal Lake · Dal View · 24/7 Desk</span>
           </motion.div>
 
           <motion.span
@@ -199,7 +199,7 @@ export default function ContactPageContent() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.56, delay: 0.24, ease: luxuryEase }}
           >
-            Connect directly with our Brein Hills reservations desk for bespoke chalet rates,
+            Connect directly with our Dal Lake Boulevard Road reservations desk for bespoke chalet rates,
             chauffeured airport transfers, and Srinagar travel guidance.
           </motion.p>
 
@@ -284,7 +284,7 @@ export default function ContactPageContent() {
                 <strong>
                   In {HOTEL_INFO.checkIn} · Out {HOTEL_INFO.checkOut}
                 </strong>
-                <span className="contact-channel-meta">23A Brein Hills · Open GPS</span>
+                <span className="contact-channel-meta">Dal Lake Boulevard Road · Open GPS</span>
               </div>
             </a>
           </div>
@@ -350,7 +350,7 @@ export default function ContactPageContent() {
                 <div className="contact-estate-media">
                   <Image
                     src="/images/facilities/estate-private-parking.jpg"
-                    alt="Gated cobblestone driveway and private parking court at The Aurum Luxury Collection Brein Hills"
+                    alt="Gated cobblestone driveway and private parking court at The Aurum Luxury Collection Dal Lake Boulevard Road"
                     width={960}
                     height={540}
                     quality={88}
@@ -390,8 +390,8 @@ export default function ContactPageContent() {
                       <div>
                         <strong>Airport &amp; Boulevard Access</strong>
                         <p>
-                          40–50 min (22 km) from Srinagar Int&apos;l Airport (SXR) via Boulevard Rd
-                          &amp; Brein Hill Rd. Chauffeured pickup available on request.
+                          40–50 min (22 km) from Srinagar Int&apos;l Airport (SXR) via Dal Lake
+                          Boulevard Rd. Chauffeured pickup available on request.
                         </p>
                       </div>
                     </div>
@@ -449,7 +449,7 @@ export default function ContactPageContent() {
                 </div>
 
                 <p>
-                  Inspect our verified Brein Hills pin, guest photographs, property amenities, and
+                  Inspect our verified Dal Lake Boulevard Road pin, guest photographs, property amenities, and
                   authentic traveler reviews on Google Travel.
                 </p>
 
@@ -487,7 +487,7 @@ export default function ContactPageContent() {
                 </h2>
               </div>
               <p>
-                Set peacefully above Boulevard Road in Astanpora, Brein Hills — secluded from city
+                Set peacefully above Boulevard Road in Dal Lake Boulevard Road — secluded from city
                 traffic yet minutes from Dal Lake and historic Mughal gardens.
               </p>
             </div>
@@ -499,7 +499,7 @@ export default function ContactPageContent() {
               <div className="contact-map-topbar">
                 <div className="contact-map-pin-label">
                   <span className="contact-live-dot" aria-hidden="true" />
-                  <span>23A, Brein Hills, Astanpora · 191121</span>
+                  <span>23A, close proximity to Dal Lake Boulevard Road · 191121</span>
                 </div>
                 <a
                   href={HOTEL_INFO.urls.googleMapsDirections}
@@ -636,7 +636,7 @@ export default function ContactPageContent() {
       <FAQSection
         page="contact"
         title="Location & Reservation Assistance FAQ"
-        subtitle="Answers about reaching Brein Hills, Google Maps directions, airport transfers, and 24/7 concierge contact."
+        subtitle="Answers about reaching Dal Lake Boulevard Road, Google Maps directions, airport transfers, and 24/7 concierge contact."
       />
 
       {/* ========================================================

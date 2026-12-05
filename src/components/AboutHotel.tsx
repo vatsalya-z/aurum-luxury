@@ -19,7 +19,7 @@ export default function AboutHotel() {
     {
       num: '01',
       title: 'Prime Proximity',
-      desc: 'Set in Brein Hills, Astanpora, just 10–15 minutes from Dal Lake, Nishat Bagh, and Indira Gandhi Tulip Garden.',
+      desc: 'In close proximity to Dal Lake Boulevard Road—just a 10 minutes’ drive from Dal Lake, Nishat Bagh, and Indira Gandhi Tulip Garden.',
       icon: <FaCompass style={{ width: 16, height: 16, color: 'var(--gold)' }} />,
     },
     {
@@ -60,7 +60,7 @@ export default function AboutHotel() {
             </div>
 
             <span className="eyebrow eyebrow-wide about-eyebrow">
-              About the Hotel · Brein Hills Srinagar
+              About the Hotel · Dal Lake Boulevard Road
             </span>
 
             <h2 className="about-heading">
@@ -69,9 +69,7 @@ export default function AboutHotel() {
             </h2>
 
             <p className="about-lead">
-              Located in 23A Brein Hills, Astanpora, Srinagar, The Aurum Luxury Collection by Stay Pattern
-              is an intimate mountain sanctuary that harmoniously balances authentic Kashmiri woodwork with refined,
-              world-class comforts.
+              Situated in close proximity to Dal Lake Boulevard Road—just a 10 minutes’ drive from Dal Lake, Srinagar—Aurum Luxury Collection by Stay Pattern - Dal View is an intimate mountain sanctuary that harmoniously balances authentic Kashmiri woodwork with refined, world-class comforts.
             </p>
 
             <p className="about-secondary-copy">
@@ -108,7 +106,7 @@ export default function AboutHotel() {
                   <MountainParallax offset={20} style={{ width: '100%', height: '100%', position: 'relative' }}>
                     <Image
                       src="/images/hero/aurum-estate-brein-hills.jpg"
-                      alt="The Aurum Luxury Collection property nestled in Brein Hills Srinagar overlooking Dal Lake"
+                      alt="Aurum Luxury Collection by Stay Pattern - Dal View property in Srinagar overlooking Dal Lake"
                       fill
                       sizes="(max-width: 768px) 100vw, 50vw"
                       quality={76}
@@ -117,7 +115,7 @@ export default function AboutHotel() {
                   </MountainParallax>
                   <div className="about-media-scrim" aria-hidden="true" />
                   <div className="about-media-caption">
-                    <span>23A Brein Hills · Astanpora</span>
+                    <span>Dal Lake Boulevard Road · Srinagar</span>
                     <strong>Dal Lake &amp; Zabarwan Views</strong>
                   </div>
                 </div>
@@ -127,7 +125,7 @@ export default function AboutHotel() {
               <div className="about-secondary-inset" data-gsap="reveal-image">
                 <Image
                   src="/images/gallery/aurum-aframe-chalets-courtyard-dusk.jpg"
-                  alt="Handcrafted Kashmiri timber A-frame chalets glowing softly at twilight in Brein Hills"
+                  alt="Handcrafted Kashmiri timber A-frame chalets glowing softly at twilight near Dal Lake Boulevard Road"
                   fill
                   sizes="(max-width: 768px) 70vw, 240px"
                   quality={75}

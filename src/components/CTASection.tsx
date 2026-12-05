@@ -75,7 +75,7 @@ export default function CTASection({
       subtitle: HOTEL_INFO.taglines.ctaSubtitle,
       bgImage: '/images/cta/aurum-luxury-cta-bg.jpg',
       primaryText: 'Book Your Stay',
-      secondaryText: 'Explore Residences',
+      secondaryText: 'Explore Cottages & Chalets',
       secondaryLink: '/rooms',
     },
     rooms: {
@@ -99,10 +99,10 @@ export default function CTASection({
     gallery: {
       eyebrow: 'EXPERIENCE THE AURUM IN PERSON',
       heading: 'Turn Moments Into Lifelong Kashmiri Memories',
-      subtitle: 'Step onto our sunset viewing terrace overlooking Dal Lake, unwind in cedar-crafted chalets, and savour authentic Brein Hills tranquility.',
+      subtitle: 'Step onto our sunset viewing terrace overlooking Dal Lake, unwind in cedar-crafted chalets, and enjoy serene comfort just a 10 minutes’ drive from Dal Lake.',
       bgImage: '/images/cta/aurum-gallery-cta-bg.jpg',
       primaryText: 'Reserve Your Stay',
-      secondaryText: 'Explore Chalets & Cottages',
+      secondaryText: 'Explore Cottages & Chalets',
       secondaryLink: '/rooms',
     },
     experiences: {
@@ -117,11 +117,11 @@ export default function CTASection({
     facilities: {
       eyebrow: 'UNCOMPROMISING KASHMIRI HOSPITALITY',
       heading: 'Authentic Wazwan & Mountain Tranquility',
-      subtitle: 'Indulge in royal copper-platter Wazwan, steaming saffron Kahwa, attentive 24-hour room service, and serene Brein Hills comfort.',
+      subtitle: 'Indulge in royal copper-platter Wazwan, steaming saffron Kahwa, attentive 24-hour room service, and serene luxury in close proximity to Dal Lake Boulevard Road.',
       bgImage: '/images/cta/aurum-facilities-cta-bg.jpg',
       primaryText: 'Book Stay & Dining',
       secondaryText: 'Chat on WhatsApp',
-      secondaryLink: `https://wa.me/${HOTEL_INFO.contact.whatsapp}?text=${encodeURIComponent('Hello, I would like to enquire about dining, meal plans, and facilities at The Aurum Luxury Collection.')}`,
+      secondaryLink: `https://wa.me/${HOTEL_INFO.contact.whatsapp}?text=${encodeURIComponent('Hello, I would like to enquire about dining, meal plans, and facilities at Aurum Luxury Collection by Stay Pattern - Dal View.')}`,
       isSecondaryWhatsApp: true,
     },
     contact: {
@@ -136,11 +136,11 @@ export default function CTASection({
     },
     blog: {
       eyebrow: 'EXPERIENCE THE STORIES IN PERSON',
-      heading: 'Wake Up in Brein Hills, Minutes From Dal Lake',
+      heading: 'Stay Near Dal Lake Boulevard Road, Minutes From Dal Lake',
       subtitle: 'Book your handcrafted cedar chalet directly for best seasonal rates, gourmet breakfast, and curated Srinagar itineraries.',
       bgImage: '/images/cta/aurum-blog-cta-bg.jpg',
       primaryText: 'Reserve Your Stay',
-      secondaryText: 'Explore Chalets & Suites',
+      secondaryText: 'Explore Cottages & Chalets',
       secondaryLink: '/rooms',
     },
   };
@@ -179,8 +179,10 @@ export default function CTASection({
         <p>{displaySubtitle}</p>
 
         <div className="actions">
-          <motion.button
-            onClick={handleBooking}
+          <motion.a
+            href={HOTEL_INFO.urls.bookingEngine}
+            target="_blank"
+            rel="noopener noreferrer"
             className="btn btn-gold btn-lg"
             whileHover={reducedMotion ? {} : { scale: 1.03 }}
             whileTap={reducedMotion ? {} : { scale: 0.97 }}
@@ -188,7 +190,7 @@ export default function CTASection({
           >
             <Calendar style={{ width: 16, height: 16 }} />
             <span>{displayPrimary}</span>
-          </motion.button>
+          </motion.a>
 
           {isSecondaryWa ? (
             <motion.a

@@ -36,7 +36,7 @@ export default function Experiences({
               <span className="italic font-medium text-gold">Srinagar</span>
             </h2>
             <p>
-              Perched peacefully in Brein Hills, Astanpora — placing you minutes from Dal Lake
+              Perched peacefully in close proximity to Dal Lake Boulevard Road — placing you minutes from Dal Lake
               Shikara cruises, imperial Mughal gardens, and Himalayan botanical terraces.
             </p>
           </div>

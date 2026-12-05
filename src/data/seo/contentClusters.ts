@@ -52,26 +52,26 @@ export const CONTENT_CLUSTERS: TopicCluster[] = [
   },
   {
     id: 'location-and-excursions',
-    pillarTopic: 'Brein Hills & Kashmir Experiences',
+    pillarTopic: 'Dal Lake Boulevard Road & Kashmir Experiences',
     pillarPage: '/experiences',
-    description: 'Tranquil hillside positioning in Astanpora with swift access to Dal Lake and Mughal heritage monuments.',
+    description: 'Tranquil hillside positioning in Dal Lake Boulevard Road with swift access to Dal Lake and Mughal heritage monuments.',
     subtopics: [
       {
         title: 'Curated Srinagar Experiences & Sights',
         path: '/experiences',
-        keywords: ['places to visit near Brein Hills', 'Mughal Gardens Srinagar distance', 'Dal Lake Shikara'],
+        keywords: ['places to visit near Dal Lake Boulevard Road', 'Mughal Gardens Srinagar distance', 'Dal Lake Shikara'],
         role: 'Pillar',
       },
       {
         title: 'Location Coordinates & Getting Here',
         path: '/contact',
-        keywords: ['The Aurum Srinagar location', '23A Brein Hills Astanpora directions', 'airport transfer Srinagar'],
+        keywords: ['The Aurum Srinagar location', 'Dal Lake Boulevard Road Dal Lake Boulevard Road directions', 'airport transfer Srinagar'],
         role: 'Sub-Page',
       },
       {
         title: 'Hillside Views & Surroundings Gallery',
         path: '/gallery',
-        keywords: ['Brein hills mountain views', 'Dal lake sunset photography'],
+        keywords: ['Dal Lake Boulevard Road mountain views', 'Dal lake sunset photography'],
         role: 'Trust Signal',
       },
     ],

@@ -2,6 +2,7 @@
 
 import React, { useState, createContext, useContext } from 'react';
 import dynamic from 'next/dynamic';
+import { HOTEL_INFO } from '@/data/hotelInfo';
 import Header from './Header';
 import Footer from './Footer';
 import FloatingActions from './FloatingActions';
@@ -40,20 +41,10 @@ export default function ClientLayout({ children }: { children: React.ReactNode }
   const [selectedCheckIn, setSelectedCheckIn] = useState<string | undefined>(undefined);
   const [selectedCheckOut, setSelectedCheckOut] = useState<string | undefined>(undefined);
 
-  const openBooking = (roomOrOptions?: string | BookingOptions) => {
-    if (typeof roomOrOptions === 'string') {
-      setSelectedRoom(roomOrOptions);
-      setSelectedCheckIn(undefined);
-      setSelectedCheckOut(undefined);
-    } else if (roomOrOptions && typeof roomOrOptions === 'object') {
-      if (roomOrOptions.roomName) setSelectedRoom(roomOrOptions.roomName);
-      setSelectedCheckIn(roomOrOptions.checkIn);
-      setSelectedCheckOut(roomOrOptions.checkOut);
-    } else {
-      setSelectedCheckIn(undefined);
-      setSelectedCheckOut(undefined);
+  const openBooking = (_roomOrOptions?: string | BookingOptions) => {
+    if (typeof window !== 'undefined') {
+      window.open(HOTEL_INFO.urls.bookingEngine, '_blank', 'noopener,noreferrer');
     }
-    setIsModalOpen(true);
   };
 
   const closeBooking = () => {

@@ -7,7 +7,7 @@ import RoomsPageContent from '@/components/RoomsPageContent';
 export const metadata: Metadata = buildPageMetadata({
   title: 'Rooms & Luxury Chalets | The Aurum Luxury Collection Srinagar',
   description:
-    'Explore handcrafted timber cottages and panoramic Dal View chalets in Brein Hills Srinagar with climate control, mountain balconies, and authentic Kashmiri hospitality.',
+    'Explore handcrafted timber cottages and panoramic Dal View chalets 10 minutes’ drive from Dal Lake Srinagar with climate control, mountain balconies, and authentic Kashmiri hospitality.',
   path: '/rooms',
   keywords: KEYWORD_MAP.rooms.secondaryKeywords,
   image: '/images/hero/aurum-rooms-hero-desktop.jpg',

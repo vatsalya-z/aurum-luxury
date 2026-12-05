@@ -13,7 +13,7 @@ export default function TrustBar() {
     {
       icon: <Award style={{ width: 20, height: 20 }} />,
       title: '4-Star Boutique Hotel',
-      subtitle: 'Brein Hills · Astanpora',
+      subtitle: '10 Min Drive · Dal Lake',
     },
     {
       icon: <Star style={{ width: 20, height: 20 }} />,
