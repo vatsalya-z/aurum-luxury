@@ -58,7 +58,7 @@ export default function AboutHotel() {
                 className="about-mobile-logo-img"
               />
               <span className="about-mobile-logo-sub">
-                MANAGED &amp; MARKETED BY STAY PATTERN · DAL VIEW
+                MANAGED &amp; MARKETED BY STAY PATTERN
               </span>
             </div>
 

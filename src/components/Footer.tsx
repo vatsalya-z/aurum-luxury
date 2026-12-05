@@ -37,7 +37,7 @@ export default function Footer() {
                 className="footer-brand-logo-img"
               />
               <span className="footer-brand-tagline">
-                MANAGED &amp; MARKETED BY STAY PATTERN · DAL VIEW
+                MANAGED &amp; MARKETED BY STAY PATTERN
               </span>
             </Link>
 

@@ -122,19 +122,19 @@ export default function Header({ onOpenBooking }: HeaderProps) {
               </button>
             )}
 
-            <Link href="/" className="brand brand--logo" aria-label={HOTEL_INFO.fullName}>
+            <Link href="/" className="brand brand--logo-stack" aria-label={HOTEL_INFO.fullName}>
               <Image
-                src="/images/aurum-crest-white.png"
-                alt="Aurum Luxury Collection crest"
-                width={56}
-                height={33}
+                src="/images/aurum-logo-white.png"
+                alt={HOTEL_INFO.fullName}
+                width={220}
+                height={120}
                 priority
-                className="brand-crest-img"
+                decoding="async"
+                className="brand-logo-img"
               />
-              <div className="brand-info">
-                <span className="brand-title">Aurum Luxury Collection</span>
-                <span className="brand-sub">by Stay Pattern · Dal View</span>
-              </div>
+              <span className="brand-logo-sub">
+                MANAGED &amp; MARKETED BY STAY PATTERN
+              </span>
             </Link>
           </div>
 
@@ -223,25 +223,19 @@ export default function Header({ onOpenBooking }: HeaderProps) {
               {/* Compact Hotel Summary Card */}
               <div className="sheet-header-card">
                 <div style={{ minWidth: 0 }}>
-                  <div style={{ display: 'flex', alignItems: 'center', gap: 10, flexWrap: 'wrap' }}>
-                    <Image
-                      src="/images/aurum-crest-white.png"
-                      alt="Aurum Luxury Collection crest"
-                      width={44}
-                      height={26}
-                      className="sheet-brand-crest-img"
-                    />
-                    <strong
-                      style={{
-                        color: '#fff',
-                        fontFamily: 'var(--serif)',
-                        fontSize: '1.12rem',
-                        letterSpacing: '0.02em',
-                        lineHeight: 1.15,
-                      }}
-                    >
-                      Aurum Luxury Collection
-                    </strong>
+                  <div style={{ display: 'flex', alignItems: 'center', gap: 12, flexWrap: 'wrap' }}>
+                    <div className="sheet-brand-stack">
+                      <Image
+                        src="/images/aurum-logo-white.png"
+                        alt={HOTEL_INFO.fullName}
+                        width={160}
+                        height={87}
+                        className="sheet-brand-logo-img"
+                      />
+                      <span className="sheet-brand-logo-sub">
+                        MANAGED &amp; MARKETED BY STAY PATTERN
+                      </span>
+                    </div>
                     <span
                       style={{
                         fontSize: '0.75rem',

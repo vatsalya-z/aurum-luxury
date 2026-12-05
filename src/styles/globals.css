@@ -589,7 +589,7 @@ p {
     border-color 0.45s ease;
   background: linear-gradient(180deg, rgba(13, 30, 26, 0.56) 0%, rgba(13, 30, 26, 0) 100%);
   border-bottom: 1px solid transparent;
-  padding: 20px 0;
+  padding: 8px 0;
 }
 
 .navbar.stuck {
@@ -598,7 +598,7 @@ p {
   -webkit-backdrop-filter: blur(18px) saturate(150%);
   border-bottom: 1px solid rgba(185, 154, 98, 0.28);
   box-shadow: 0 12px 36px rgba(13, 30, 26, 0.28);
-  padding: 12px 0;
+  padding: 6px 0;
 }
 
 .navbar-gold-hairline {
@@ -14403,9 +14403,9 @@ select.bf-input option {
 
   .hero-actions {
     display: grid !important;
-    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
-    gap: 8px !important;
-    max-width: 360px !important;
+    grid-template-columns: minmax(0, 1fr) !important;
+    gap: 10px !important;
+    max-width: 300px !important;
     width: 100% !important;
     margin: 0 auto !important;
   }
@@ -14418,11 +14418,11 @@ select.bf-input option {
   .hero-actions .btn,
   .hero-actions .btn-lg {
     width: 100% !important;
-    min-height: 40px !important;
-    height: 40px !important;
-    padding: 0 10px !important;
-    font-size: 0.75rem !important;
-    letter-spacing: 0.08em !important;
+    min-height: 44px !important;
+    height: 44px !important;
+    padding: 0 18px !important;
+    font-size: 0.78rem !important;
+    letter-spacing: 0.1em !important;
     border-radius: 6px !important;
     white-space: nowrap !important;
     justify-content: center !important;
@@ -14575,6 +14575,20 @@ select.bf-input option {
     justify-content: center !important;
   }
 
+  .rooms-hero-actions {
+    grid-template-columns: minmax(0, 1fr) !important;
+    max-width: 300px !important;
+    gap: 10px !important;
+  }
+
+  .rooms-hero-actions .btn {
+    min-height: 44px !important;
+    height: 44px !important;
+    padding: 0 18px !important;
+    font-size: 0.78rem !important;
+    letter-spacing: 0.1em !important;
+  }
+
   .rooms-hero-actions > :only-child,
   .exp-hero-actions > :only-child,
   .gal-hero-actions > :only-child,
@@ -14648,74 +14662,89 @@ select.bf-input option {
 /* ============================================================
    ORIGINAL BRAND LOGO (HEADER, MOBILE DRAWER, FOOTER, ABOUT)
    ============================================================ */
-.brand.brand--logo {
+.brand.brand--logo-stack {
   display: inline-flex;
+  flex-direction: column;
   align-items: center;
-  gap: 11px;
-  padding: 2px 0;
+  gap: 2px;
+  padding: 0;
   flex-shrink: 0;
 }
 
-.brand-crest-img {
-  height: 35px;
+.brand-logo-img {
+  height: 64px;
   width: auto;
+  max-width: 155px;
   object-fit: contain;
   display: block;
-  flex-shrink: 0;
   transition: height 0.28s ease, transform 0.28s ease;
-  filter: drop-shadow(0 2px 6px rgba(0, 0, 0, 0.28));
+  filter: drop-shadow(0 1px 4px rgba(0, 0, 0, 0.35));
 }
 
-.navbar.stuck .brand-crest-img {
-  height: 31px;
+.navbar.stuck .brand-logo-img {
+  height: 52px;
 }
 
-.brand.brand--logo .brand-info {
-  border-left: 1px solid rgba(185, 154, 98, 0.36);
-  padding-left: 11px;
-}
-
-.brand.brand--logo .brand-title {
-  font-family: var(--serif);
-  font-size: clamp(0.95rem, 1.2vw, 1.16rem);
-  font-weight: 600;
-  letter-spacing: 0.02em;
-  color: #ffffff;
-  white-space: nowrap;
-  line-height: 1.08;
-  margin-bottom: 3px;
-}
-
-.brand.brand--logo .brand-sub {
+.brand-logo-sub {
+  display: block;
   font-family: var(--sans);
-  font-size: 0.75rem;
-  letter-spacing: 0.1em;
+  font-size: 0.375rem;
+  letter-spacing: 0.04em;
   text-transform: uppercase;
-  color: var(--gold-soft);
-  font-weight: 600;
+  color: rgba(255, 255, 255, 0.92);
+  font-weight: 500;
+  line-height: 1.1;
   white-space: nowrap;
-  line-height: 1;
+  text-align: center;
+  transition: font-size 0.28s ease, opacity 0.28s ease;
 }
 
-.sheet-brand-crest-img {
-  height: 28px;
+.navbar.stuck .brand-logo-sub {
+  font-size: 0.34375rem;
+}
+
+.sheet-brand-stack {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+}
+
+.sheet-brand-logo-img {
+  height: 48px;
   width: auto;
+  max-width: 120px;
   object-fit: contain;
   display: block;
 }
 
+.sheet-brand-logo-sub {
+  display: block;
+  font-family: var(--sans);
+  font-size: 0.40625rem;
+  letter-spacing: 0.055em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.9);
+  font-weight: 500;
+  line-height: 1.1;
+  white-space: nowrap;
+  text-align: center;
+}
+
+.footer-about .brand.brand--footer-stack,
 .brand.brand--footer-stack {
   display: inline-flex;
   flex-direction: column;
-  align-items: flex-start;
+  align-items: center;
   gap: 8px;
   text-decoration: none;
+  text-align: center;
 }
 
 .footer-brand-logo-img {
-  height: 116px;
+  height: 118px;
   width: auto;
-  max-width: 260px;
+  max-width: 265px;
   object-fit: contain;
   display: block;
   filter: drop-shadow(0 2px 10px rgba(0, 0, 0, 0.22));
@@ -14724,24 +14753,26 @@ select.bf-input option {
 .footer-brand-tagline {
   display: block;
   font-family: var(--sans);
-  font-size: 0.75rem;
-  letter-spacing: 0.14em;
+  font-size: 0.5625rem;
+  letter-spacing: 0.1em;
   text-transform: uppercase;
-  color: var(--gold-soft);
-  font-weight: 600;
-  line-height: 1.4;
+  color: rgba(255, 255, 255, 0.92);
+  font-weight: 500;
+  line-height: 1.3;
+  white-space: nowrap;
+  text-align: center;
 }
 
 .about-mobile-emblem {
   flex-direction: column;
   align-items: center;
-  gap: 8px;
+  gap: 6px;
 }
 
 .about-mobile-logo-img {
-  height: 102px;
+  height: 104px;
   width: auto;
-  max-width: 220px;
+  max-width: 225px;
   object-fit: contain;
   display: block;
   margin: 0 auto;
@@ -14750,8 +14781,8 @@ select.bf-input option {
 .about-mobile-logo-sub {
   display: block;
   font-family: var(--sans);
-  font-size: 0.75rem;
-  letter-spacing: 0.12em;
+  font-size: 0.5625rem;
+  letter-spacing: 0.09em;
   text-transform: uppercase;
   color: var(--navy);
   font-weight: 600;
@@ -14759,59 +14790,57 @@ select.bf-input option {
 }
 
 @media (max-width: 1360px) {
-  .brand.brand--logo {
-    gap: 8px;
+  .brand-logo-img {
+    height: 56px;
   }
 
-  .brand-crest-img {
-    height: 30px;
+  .navbar.stuck .brand-logo-img {
+    height: 48px;
   }
 
-  .navbar.stuck .brand-crest-img {
-    height: 28px;
-  }
-
-  .brand.brand--logo .brand-info {
-    padding-left: 9px;
-  }
-
-  .brand.brand--logo .brand-title {
-    font-size: 0.98rem;
-  }
-
-  .brand.brand--logo .brand-sub {
-    letter-spacing: 0.06em;
+  .brand-logo-sub {
+    font-size: 0.36rem;
+    letter-spacing: 0.035em;
   }
 
   .nav-menu {
-    gap: clamp(10px, 1.05vw, 16px);
+    gap: clamp(10px, 1.25vw, 18px);
   }
 
   .nav-link {
-    letter-spacing: 0.07em;
+    letter-spacing: 0.08em;
   }
 
   .nav-book-btn {
-    padding: 0 14px;
+    padding: 0 15px;
   }
 }
 
 @media (max-width: 768px) {
-  .brand-crest-img {
-    height: 29px;
+  .navbar {
+    padding: max(6px, env(safe-area-inset-top, 6px)) 0 6px !important;
   }
 
-  .navbar.stuck .brand-crest-img {
-    height: 26px;
+  .navbar.stuck {
+    padding: max(6px, env(safe-area-inset-top, 6px)) 0 6px !important;
   }
 
-  .brand.brand--logo .brand-title {
-    font-size: 0.92rem;
+  .brand-logo-img {
+    height: 54px;
+    max-width: 128px;
   }
 
-  .brand.brand--logo .brand-sub {
-    font-size: 0.75rem;
-    letter-spacing: 0.07em;
+  .navbar.stuck .brand-logo-img {
+    height: 48px;
+  }
+
+  .brand-logo-sub {
+    font-size: 0.34375rem;
+    letter-spacing: 0.03em;
+  }
+
+  .navbar.stuck .brand-logo-sub {
+    font-size: 0.3125rem;
   }
 
   .brand.brand--footer-stack {
@@ -14819,8 +14848,8 @@ select.bf-input option {
   }
 
   .footer-brand-logo-img {
-    height: 104px;
-    max-width: 240px;
+    height: 108px;
+    max-width: 245px;
   }
 
   .footer-brand-tagline {
