@@ -46,9 +46,9 @@ const SIGHT_FILTERS: SightFilter[] = [
 ];
 
 const DISCOVERY_MEDIA: Record<string, string> = {
-  '/rooms': '/images/rooms/elegant-chalet-lounge.jpg',
-  '/facilities': '/images/gallery/evening-property-illumination.jpg',
-  '/contact': '/images/hero/aurum-contact-hero-desktop.jpg',
+  '/rooms': '/images/rooms/elegant-chalet-lounge.webp',
+  '/facilities': '/images/gallery/evening-property-illumination.webp',
+  '/contact': '/images/hero/aurum-contact-hero-desktop.webp',
 };
 
 const VALLEY_EXCURSIONS = [
@@ -102,8 +102,8 @@ export default function ExperiencesPageContent() {
   const heroParallaxY = useTransform(heroScroll, [0, 1], [0, 22]);
 
   const breadcrumbs = [
-    { name: 'Home', url: 'https://aurumhotelskashmir.com' },
-    { name: 'Experiences & Sights', url: 'https://aurumhotelskashmir.com/experiences' },
+    { name: 'Home', url: 'https://www.aurumluxurycollection.com' },
+    { name: 'Experiences & Sights', url: 'https://www.aurumluxurycollection.com/experiences' },
   ];
 
   const {
@@ -115,7 +115,7 @@ export default function ExperiencesPageContent() {
     sizes: '100vw',
     quality: 78,
     priority: true,
-    src: '/images/hero/aurum-experiences-hero-desktop.jpg',
+    src: '/images/hero/aurum-experiences-hero-desktop.webp',
   });
 
   const {
@@ -127,7 +127,7 @@ export default function ExperiencesPageContent() {
     sizes: '100vw',
     quality: 78,
     priority: true,
-    src: '/images/hero/aurum-experiences-hero-mobile.jpg',
+    src: '/images/hero/aurum-experiences-hero-mobile.webp',
   });
 
   const filteredAttractions = EXTENDED_EXPERIENCES.filter((item) => {
@@ -594,7 +594,7 @@ export default function ExperiencesPageContent() {
             <div className="exp-concierge-banner">
               <div className="exp-concierge-banner-media">
                 <Image
-                  src="/images/experience/srinagar-attractions-itinerary-guide.jpg"
+                  src="/images/experience/srinagar-attractions-itinerary-guide.webp"
                   alt="The Aurum concierge helping guests plan a bespoke Kashmir sightseeing itinerary"
                   width={600}
                   height={448}
@@ -664,7 +664,7 @@ export default function ExperiencesPageContent() {
             {discoveryLinks.map((link) => {
               const thumb =
                 DISCOVERY_MEDIA[link.href] ||
-                '/images/gallery/aurum-hillside-sanctuary-dal-lake.jpg';
+                '/images/gallery/aurum-hillside-sanctuary-dal-lake.webp';
               return (
                 <ScrollRevealItem key={link.href} direction="up" distance={22}>
                   <Link href={link.href} className="rooms-discover-card">

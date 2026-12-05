@@ -20,7 +20,7 @@ export const metadata: Metadata = buildPageMetadata({
     'The Aurum Luxury Collection journal',
     'places to visit near Dal Lake Boulevard Road Srinagar',
   ],
-  image: '/images/hero/aurum-blog-hero-desktop.jpg',
+  image: '/images/hero/aurum-blog-hero-desktop.webp',
 });
 
 export default function BlogPage() {

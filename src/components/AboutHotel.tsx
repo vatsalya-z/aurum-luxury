@@ -105,7 +105,7 @@ export default function AboutHotel() {
                 <div className="img-inner" data-gsap="reveal-image">
                   <MountainParallax offset={20} style={{ width: '100%', height: '100%', position: 'relative' }}>
                     <Image
-                      src="/images/hero/aurum-estate-brein-hills.jpg"
+                      src="/images/hero/aurum-luxury-collection-dal-lake-srinagar.webp"
                       alt="Aurum Luxury Collection by Stay Pattern - Dal View property in Srinagar overlooking Dal Lake"
                       fill
                       sizes="(max-width: 768px) 100vw, 50vw"
@@ -124,7 +124,7 @@ export default function AboutHotel() {
               {/* Asymmetric Architectural Craft Inset */}
               <div className="about-secondary-inset" data-gsap="reveal-image">
                 <Image
-                  src="/images/gallery/aurum-aframe-chalets-courtyard-dusk.jpg"
+                  src="/images/gallery/aurum-aframe-chalets-courtyard-dusk.webp"
                   alt="Handcrafted Kashmiri timber A-frame chalets glowing softly at twilight near Dal Lake Boulevard Road"
                   fill
                   sizes="(max-width: 768px) 70vw, 240px"

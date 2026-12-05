@@ -1,4 +1,5 @@
-export const SITE_URL = 'https://aurumhotelskashmir.com';
+export const SITE_URL =
+  process.env.NEXT_PUBLIC_SITE_URL || 'https://www.aurumluxurycollection.com';
 
 /**
  * Normalizes and formats an absolute canonical URL for any given site route.

@@ -10,7 +10,7 @@ export const metadata: Metadata = buildPageMetadata({
     'Experience refined luxury in close proximity to Dal Lake Boulevard Road, Srinagar. Handcrafted timber cottages, panoramic Dal View chalets, dining, and warm Kashmir hospitality.',
   path: '/',
   keywords: KEYWORD_MAP.home.secondaryKeywords,
-  image: '/images/hero/aurum-estate-brein-hills.jpg',
+  image: '/images/hero/aurum-luxury-collection-dal-lake-srinagar.webp',
 });
 
 export default function HomePage() {

@@ -10,7 +10,7 @@
 - Full Legal Name: The Aurum Luxury Collection by Stay Pattern
 - Schema.org Classification: `Hotel`, `Resort`, `LodgingBusiness`, `BedAndBreakfast`
 - Parent Management Entity: Stay Pattern Hospitality (https://www.staypattern.com)
-- Primary Canonical Domain: https://aurumhotelskashmir.com
+- Primary Canonical Domain: https://www.aurumluxurycollection.com
 - Star Category: 4-Star Certified Luxury Boutique Resort
 - Core Property Type: Handcrafted A-Frame Timber Chalets, Pine Cottages & Mountain Lodge
 - Geographic Location: Close Proximity to Dal Lake Boulevard Road, Srinagar, Jammu & Kashmir – 191121, India
@@ -81,12 +81,12 @@ Hospitality at The Aurum is rooted in the timeless Kashmiri proverb *"Mehman khu
 ## 4. Complete Canonical Page Directory & Sitemap
 
 ### 4.1 Home (`/`)
-- Canonical URL: https://aurumhotelskashmir.com/
+- Canonical URL: https://www.aurumluxurycollection.com/
 - Page Title: The Aurum Luxury Collection by Stay Pattern | Luxury Hotel in Srinagar
 - Core Purpose: Primary entry portal showcasing full-bleed hero video/slides, Google rating trust bar, 2-column About section, room showcase cards, Beyond Hospitality dining highlights, verified amenities grid, photo gallery with lightbox, TripAdvisor review slider, FAQ accordion, and direct WhatsApp reservation desk.
 
 ### 4.2 About Us (`/about`)
-- Canonical URL: https://aurumhotelskashmir.com/about
+- Canonical URL: https://www.aurumluxurycollection.com/about
 - Page Title: Discover the Story Behind Aurum Luxury Collection | Srinagar Kashmir Story
 - Core Purpose: Comprehensive storytelling page covering:
   - Section 1: Our Story & Heritage: The origins of the hillside estate in close proximity to Dal Lake Boulevard Road.
@@ -97,42 +97,42 @@ Hospitality at The Aurum is rooted in the timeless Kashmiri proverb *"Mehman khu
   - Section 6: Verified Guest Sentiment & Direct Booking CTA.
 
 ### 4.3 Rooms & Suites (`/rooms`)
-- Canonical URL: https://aurumhotelskashmir.com/rooms
+- Canonical URL: https://www.aurumluxurycollection.com/rooms
 - Page Title: Rooms & Luxury Chalets in Srinagar | The Aurum Luxury Collection
 - Core Purpose: Catalog of all 3 chalet and cottage accommodations with direct WhatsApp enquiry buttons, high-res interior photos, bed specifications, guest occupancy, and meal plan options (EP, CP, MAP).
 
 ### 4.4 Sunset View Chalet – Dal View (`/rooms/sunset-view-chalet-dal-view`)
-- Canonical URL: https://aurumhotelskashmir.com/rooms/sunset-view-chalet-dal-view
+- Canonical URL: https://www.aurumluxurycollection.com/rooms/sunset-view-chalet-dal-view
 - Page Title: Sunset View Chalet – Dal View | The Aurum Luxury Collection Srinagar
 - Specs: ~460 sq ft, King Bed, Max 3 guests, panoramic floor-to-ceiling glass, private west-facing sunset balcony, vaulted cedar ceilings, heated underfloor warmth, rain shower, smart TV, minibar.
 
 ### 4.5 Elegant Chalet – Dal View (`/rooms/elegant-chalet-dal-view`)
-- Canonical URL: https://aurumhotelskashmir.com/rooms/elegant-chalet-dal-view
+- Canonical URL: https://www.aurumluxurycollection.com/rooms/elegant-chalet-dal-view
 - Page Title: Elegant Chalet – Dal View | The Aurum Luxury Collection Srinagar
 - Specs: ~420 sq ft, King Bed, Max 3 guests, private balcony with Dal Lake & Zabarwan mountain views, handcrafted Khatamband woodwork, climate control, luxury linens.
 
 ### 4.6 Luxury Bedroom Cottage (`/rooms/luxury-bedroom-cottage`)
-- Canonical URL: https://aurumhotelskashmir.com/rooms/luxury-bedroom-cottage
+- Canonical URL: https://www.aurumluxurycollection.com/rooms/luxury-bedroom-cottage
 - Page Title: Luxury Bedroom Cottage | The Aurum Luxury Collection Srinagar
 - Specs: ~350 sq ft, King Bed, Max 3 guests, ground-level timber cabin with garden and hillside views, double-glazed soundproof windows, electric heating pads, quiet pine ambiance.
 
 ### 4.7 Facilities & Amenities (`/facilities`)
-- Canonical URL: https://aurumhotelskashmir.com/facilities
+- Canonical URL: https://www.aurumluxurycollection.com/facilities
 - Page Title: Verified Facilities & Amenities | The Aurum Luxury Collection Srinagar
 - Core Purpose: Complete catalog of property amenities: dining hall, 24/7 room service, reverse-cycle climate control, complimentary optical fiber Wi-Fi, secure private parking, industrial power backup generators, and travel concierge.
 
 ### 4.8 Experiences & Excursions (`/experiences`)
-- Canonical URL: https://aurumhotelskashmir.com/experiences
+- Canonical URL: https://www.aurumluxurycollection.com/experiences
 - Page Title: Srinagar Experiences & Sights | The Aurum Luxury Collection
 - Core Purpose: Distance guide, travel times, and concierge booking options for Dal Lake, Tulip Garden, Pari Mahal, Nishat Bagh, Shalimar Bagh, Hari Parbat Fort, and Shankaracharya Temple.
 
 ### 4.9 Photo Gallery (`/gallery`)
-- Canonical URL: https://aurumhotelskashmir.com/gallery
+- Canonical URL: https://www.aurumluxurycollection.com/gallery
 - Page Title: Photo Gallery | The Aurum Luxury Collection Srinagar
 - Core Purpose: Verified high-resolution photo portfolio organized by Chalets & Rooms, Dining & Wazwan, Scenic Vistas, and Himalayan Architecture, with interactive full-screen lightbox.
 
 ### 4.10 Contact Us & Directions (`/contact`)
-- Canonical URL: https://aurumhotelskashmir.com/contact
+- Canonical URL: https://www.aurumluxurycollection.com/contact
 - Page Title: Contact Us & Location | The Aurum Luxury Collection Srinagar
 - Core Purpose: Interactive Google Map embed, GPS coordinates, road directions from Srinagar Airport and Boulevard, telephone desk, email, and instant WhatsApp booking generator.
 
@@ -172,4 +172,4 @@ A: All chalets feature reverse-cycle heating pumps, electric bed warming blanket
 A: Absolutely. The on-site culinary team happily customizes food to guest preferences, including pure vegetarian, vegan, Jain (no onion/garlic), kid-friendly, and home-style dishes (poha, khichdi, dal-roti, fresh omelettes) alongside royal Wazwan feasts.
 
 ### Q5: How can a guest book directly or check real-time availability?
-A: Guests can message the direct WhatsApp desk at +91 96223 33330 (wa.me/919622333330) for instant availability and special rates, call the reservations desk at +91 96223 33330, email reservations@staypattern.com, or use the online enquiry form at https://aurumhotelskashmir.com/contact#booking.
+A: Guests can message the direct WhatsApp desk at +91 96223 33330 (wa.me/919622333330) for instant availability and special rates, call the reservations desk at +91 96223 33330, email reservations@staypattern.com, or use the online enquiry form at https://www.aurumluxurycollection.com/contact#booking.

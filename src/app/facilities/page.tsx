@@ -10,7 +10,7 @@ export const metadata: Metadata = buildPageMetadata({
     'Discover verified hotel amenities 10 minutes’ drive from Dal Lake Srinagar: authentic Kashmiri Wazwan restaurant, EP/CP/MAP meal plans, 24-hr room service, free Wi-Fi, gated parking, and climate control.',
   path: '/facilities',
   keywords: KEYWORD_MAP.facilities.secondaryKeywords,
-  image: '/images/hero/aurum-facilities-hero-desktop.jpg',
+  image: '/images/hero/aurum-facilities-hero-desktop.webp',
 });
 
 export default function FacilitiesPage() {

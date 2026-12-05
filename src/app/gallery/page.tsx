@@ -12,7 +12,7 @@ export const metadata: Metadata = buildPageMetadata({
     'Browse verified property photographs of The Aurum Luxury Collection: glass-fronted A-frame chalets, handcrafted luxury cottages, Khatamband dining hall, and Dal Lake vistas.',
   path: '/gallery',
   keywords: KEYWORD_MAP.gallery.secondaryKeywords,
-  image: '/images/hero/aurum-gallery-hero-desktop.jpg',
+  image: '/images/hero/aurum-gallery-hero-desktop.webp',
 });
 
 export default function GalleryPage() {

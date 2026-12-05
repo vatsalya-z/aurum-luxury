@@ -18,7 +18,7 @@ export default function BeyondHospitality() {
       {/* Full-Bleed Panoramic Dal Lake Background */}
       <div className="beyond-bg-media" aria-hidden="true">
         <Image
-          src="/images/destinations/dal-lake-shikara.jpg"
+          src="/images/destinations/dal-lake-shikara.webp"
           alt="Shikara gliding across Dal Lake at golden hour in Srinagar"
           fill
           sizes="100vw"
@@ -70,7 +70,7 @@ export default function BeyondHospitality() {
               >
                 <div className="beyond-pillar-thumb" data-gsap="reveal-image" style={{ position: 'relative' }}>
                   <Image
-                    src="/images/facilities/royal-wazwan-trami-dining.jpg"
+                    src="/images/facilities/royal-wazwan-trami-dining.webp"
                     alt="Royal Kashmiri Wazwan and saffron Samovar Kahwa served at The Aurum Srinagar"
                     fill
                     sizes="(max-width: 768px) 92vw, 240px"
@@ -104,7 +104,7 @@ export default function BeyondHospitality() {
               >
                 <div className="beyond-pillar-thumb" data-gsap="reveal-image" style={{ position: 'relative' }}>
                   <Image
-                    src="/images/gallery/dal-lake-panoramic-shikara-view.jpg"
+                    src="/images/gallery/dal-lake-panoramic-shikara-view.webp"
                     alt="Dal Lake panoramic shikara view near Dal Lake Boulevard Road Srinagar"
                     fill
                     sizes="(max-width: 768px) 92vw, 240px"
@@ -138,7 +138,7 @@ export default function BeyondHospitality() {
               >
                 <div className="beyond-pillar-thumb" data-gsap="reveal-image" style={{ position: 'relative' }}>
                   <Image
-                    src="/images/gallery/aurum-sunset-deck-srinagar-panorama.jpg"
+                    src="/images/gallery/aurum-sunset-deck-srinagar-panorama.webp"
                     alt="Open-air sunset terrace and Himalayan valley excursions from Dal Lake Boulevard Road"
                     fill
                     sizes="(max-width: 768px) 92vw, 240px"

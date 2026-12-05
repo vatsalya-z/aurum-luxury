@@ -51,10 +51,10 @@ const ACTIVITY_ZONES: ActivityZoneFilter[] = [
 ];
 
 const DISCOVERY_MEDIA: Record<string, string> = {
-  '/rooms': '/images/gallery/aurum-sunset-chalet-emerald-suite.jpg',
-  '/experiences': '/images/hero/aurum-experiences-hero-desktop.jpg',
-  '/facilities': '/images/facilities/royal-wazwan-trami-dining.jpg',
-  '/contact': '/images/facilities/front-desk-concierge.jpg',
+  '/rooms': '/images/gallery/aurum-sunset-chalet-emerald-suite.webp',
+  '/experiences': '/images/hero/aurum-experiences-hero-desktop.webp',
+  '/facilities': '/images/facilities/royal-wazwan-trami-dining.webp',
+  '/contact': '/images/facilities/front-desk-concierge.webp',
 };
 
 export default function BlogPageContent() {
@@ -73,8 +73,8 @@ export default function BlogPageContent() {
   const heroParallaxY = useTransform(heroScroll, [0, 1], [0, 22]);
 
   const breadcrumbs = [
-    { name: 'Home', url: 'https://aurumhotelskashmir.com' },
-    { name: 'The Aurum Journal', url: 'https://aurumhotelskashmir.com/blog' },
+    { name: 'Home', url: 'https://www.aurumluxurycollection.com' },
+    { name: 'The Aurum Journal', url: 'https://www.aurumluxurycollection.com/blog' },
   ];
 
   const {
@@ -86,7 +86,7 @@ export default function BlogPageContent() {
     sizes: '100vw',
     quality: 78,
     priority: true,
-    src: '/images/hero/aurum-blog-hero-desktop.jpg',
+    src: '/images/hero/aurum-blog-hero-desktop.webp',
   });
 
   const {
@@ -98,7 +98,7 @@ export default function BlogPageContent() {
     sizes: '100vw',
     quality: 78,
     priority: true,
-    src: '/images/hero/aurum-blog-hero-mobile.jpg',
+    src: '/images/hero/aurum-blog-hero-mobile.webp',
   });
 
   const featuredPost = BLOG_POSTS.find((p) => p.featured) || BLOG_POSTS[0];
@@ -664,7 +664,7 @@ export default function BlogPageContent() {
             {discoveryLinks.slice(0, 4).map((link) => {
               const thumb =
                 DISCOVERY_MEDIA[link.href] ||
-                '/images/gallery/aurum-sunset-deck-srinagar-panorama.jpg';
+                '/images/gallery/aurum-sunset-deck-srinagar-panorama.webp';
               return (
                 <ScrollRevealItem key={link.href} direction="up" distance={22}>
                   <Link href={link.href} className="rooms-discover-card">

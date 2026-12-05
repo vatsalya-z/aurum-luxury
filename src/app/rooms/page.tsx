@@ -10,7 +10,7 @@ export const metadata: Metadata = buildPageMetadata({
     'Explore handcrafted timber cottages and panoramic Dal View chalets 10 minutes’ drive from Dal Lake Srinagar with climate control, mountain balconies, and authentic Kashmiri hospitality.',
   path: '/rooms',
   keywords: KEYWORD_MAP.rooms.secondaryKeywords,
-  image: '/images/hero/aurum-rooms-hero-desktop.jpg',
+  image: '/images/hero/aurum-rooms-hero-desktop.webp',
 });
 
 export default function RoomsPage() {

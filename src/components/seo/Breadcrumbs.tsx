@@ -32,7 +32,7 @@ export default function Breadcrumbs({ items, className = '' }: BreadcrumbsProps)
                   {item.name}
                 </span>
               ) : (
-                <Link href={item.url.replace('https://aurumhotelskashmir.com', '') || '/'}>
+                <Link href={item.url.replace('https://www.aurumluxurycollection.com', '') || '/'}>
                   {item.name}
                 </Link>
               )}

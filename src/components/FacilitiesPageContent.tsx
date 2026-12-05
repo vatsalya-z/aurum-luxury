@@ -52,25 +52,25 @@ import { luxuryEase } from '@/components/animations/variants';
 
 const CULINARY_SLIDES = [
   {
-    src: '/images/facilities/royal-wazwan-trami-dining.jpg',
+    src: '/images/facilities/royal-wazwan-trami-dining.webp',
     badge: 'SIGNATURE KASHMIRI WAZWAN',
     caption:
       'Authentic multi-course Kashmiri Wazwan served with steaming saffron-almond Kahwa from an engraved copper Samovar.',
   },
   {
-    src: '/images/gallery/kashmiri-dining-hall-khatamband.jpg',
+    src: '/images/gallery/kashmiri-dining-hall-khatamband.webp',
     badge: 'KHATAMBAND DINING HALL',
     caption:
       'Handcrafted walnut woodwork and geometric Khatamband ceiling artistry inside our warm indoor dining room.',
   },
   {
-    src: '/images/gallery/aurum-buffet-dining-spread.jpg',
+    src: '/images/gallery/aurum-buffet-dining-spread.webp',
     badge: 'MORNING GOURMET SPREAD',
     caption:
       'Freshly prepared morning breakfast buffet featuring Kashmiri bakery breads, orchard fruits, and hot classics.',
   },
   {
-    src: '/images/gallery/aurum-al-fresco-terrace-dinner.jpg',
+    src: '/images/gallery/aurum-al-fresco-terrace-dinner.webp',
     badge: 'AL FRESCO TERRACE DINING',
     caption:
       'Private evening dining under the Himalayan sky overlooking glittering Srinagar city and Dal Lake lights.',
@@ -109,10 +109,10 @@ const STAY_STANDARDS = [
 ];
 
 const DISCOVERY_MEDIA: Record<string, string> = {
-  '/rooms': '/images/gallery/aurum-sunset-chalet-emerald-suite.jpg',
-  '/experiences': '/images/hero/aurum-experiences-hero-desktop.jpg',
-  '/gallery': '/images/gallery/aurum-aframe-chalets-courtyard-dusk.jpg',
-  '/contact': '/images/facilities/front-desk-concierge.jpg',
+  '/rooms': '/images/gallery/aurum-sunset-chalet-emerald-suite.webp',
+  '/experiences': '/images/hero/aurum-experiences-hero-desktop.webp',
+  '/gallery': '/images/gallery/aurum-aframe-chalets-courtyard-dusk.webp',
+  '/contact': '/images/facilities/front-desk-concierge.webp',
 };
 
 const INITIAL_AMENITY_LIMIT = 12;
@@ -187,8 +187,8 @@ export default function FacilitiesPageContent() {
   const heroParallaxY = useTransform(heroScroll, [0, 1], [0, 22]);
 
   const breadcrumbs = [
-    { name: 'Home', url: 'https://aurumhotelskashmir.com' },
-    { name: 'Facilities & Amenities', url: 'https://aurumhotelskashmir.com/facilities' },
+    { name: 'Home', url: 'https://www.aurumluxurycollection.com' },
+    { name: 'Facilities & Amenities', url: 'https://www.aurumluxurycollection.com/facilities' },
   ];
 
   const {
@@ -200,7 +200,7 @@ export default function FacilitiesPageContent() {
     sizes: '100vw',
     quality: 78,
     priority: true,
-    src: '/images/hero/aurum-facilities-hero-desktop.jpg',
+    src: '/images/hero/aurum-facilities-hero-desktop.webp',
   });
 
   const {
@@ -212,7 +212,7 @@ export default function FacilitiesPageContent() {
     sizes: '100vw',
     quality: 78,
     priority: true,
-    src: '/images/hero/aurum-facilities-hero-mobile.jpg',
+    src: '/images/hero/aurum-facilities-hero-mobile.webp',
   });
 
   const allFacilities = FACILITY_CATEGORIES.flatMap((cat) =>
@@ -730,7 +730,7 @@ export default function FacilitiesPageContent() {
             <div className="exp-concierge-banner">
               <div className="exp-concierge-banner-media">
                 <Image
-                  src="/images/gallery/aurum-restaurant-lounge.jpg"
+                  src="/images/gallery/aurum-restaurant-lounge.webp"
                   alt="24-hour reception and concierge desk at The Aurum Luxury Collection Srinagar"
                   width={680}
                   height={460}
@@ -804,7 +804,7 @@ export default function FacilitiesPageContent() {
             {discoveryLinks.map((link) => {
               const thumb =
                 DISCOVERY_MEDIA[link.href] ||
-                '/images/gallery/aurum-sunset-deck-srinagar-panorama.jpg';
+                '/images/gallery/aurum-sunset-deck-srinagar-panorama.webp';
               return (
                 <ScrollRevealItem key={link.href} direction="up" distance={22}>
                   <Link href={link.href} className="rooms-discover-card">

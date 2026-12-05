@@ -10,7 +10,7 @@ export const metadata: Metadata = buildPageMetadata({
     'Discover celebrated attractions near The Aurum 10 minutes’ drive from Dal Lake Srinagar: Dal Lake, Tulip Garden, Pari Mahal, Nishat Bagh, Shalimar Bagh, and Kashmir valley excursions.',
   path: '/experiences',
   keywords: KEYWORD_MAP.experiences.secondaryKeywords,
-  image: '/images/hero/aurum-experiences-hero-desktop.jpg',
+  image: '/images/hero/aurum-experiences-hero-desktop.webp',
 });
 
 export default function ExperiencesPage() {

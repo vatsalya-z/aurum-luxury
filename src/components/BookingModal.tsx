@@ -67,7 +67,7 @@ export default function BookingModal({
             <div className="bm-cinematic-header">
               <div
                 className="bm-cinematic-bg"
-                style={{ backgroundImage: 'url(/images/hero/aurum-luxury-estate-hero.jpg)' }}
+                style={{ backgroundImage: 'url(/images/hero/aurum-luxury-estate-hero.webp)' }}
                 aria-hidden="true"
               />
               <div className="bm-cinematic-scrim" aria-hidden="true" />

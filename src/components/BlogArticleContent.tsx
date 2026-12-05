@@ -30,9 +30,9 @@ export default function BlogArticleContent({ post }: BlogArticleContentProps) {
   const { openBooking } = useBooking();
 
   const breadcrumbs = [
-    { name: 'Home', url: 'https://aurumhotelskashmir.com' },
-    { name: 'Journal', url: 'https://aurumhotelskashmir.com/blog' },
-    { name: post.title, url: `https://aurumhotelskashmir.com/blog/${post.slug}` },
+    { name: 'Home', url: 'https://www.aurumluxurycollection.com' },
+    { name: 'Journal', url: 'https://www.aurumluxurycollection.com/blog' },
+    { name: post.title, url: `https://www.aurumluxurycollection.com/blog/${post.slug}` },
   ];
 
   const relatedRoom = ROOMS.find((r) => r.slug === post.relatedRoomSlug) || ROOMS[0];
@@ -149,7 +149,7 @@ export default function BlogArticleContent({ post }: BlogArticleContentProps) {
                 <span className="blog-sidebar-kicker">Recommended Suite</span>
                 <div className="blog-sidebar-room-media">
                   <Image
-                    src={relatedRoom.images[0]?.src || '/images/rooms/sunset-chalet-dal-view.jpg'}
+                    src={relatedRoom.images[0]?.src || '/images/rooms/sunset-chalet-dal-view.webp'}
                     alt={relatedRoom.name}
                     width={640}
                     height={400}

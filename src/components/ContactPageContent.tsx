@@ -34,9 +34,9 @@ import { useReducedMotion } from '@/hooks/useReducedMotion';
 import { luxuryEase } from '@/components/animations/variants';
 
 const DISCOVERY_MEDIA: Record<string, string> = {
-  '/rooms': '/images/rooms/elegant-chalet-lounge.jpg',
-  '/facilities': '/images/gallery/evening-property-illumination.jpg',
-  '/experiences': '/images/experience/srinagar-attractions-itinerary-guide.jpg',
+  '/rooms': '/images/rooms/elegant-chalet-lounge.webp',
+  '/facilities': '/images/gallery/evening-property-illumination.webp',
+  '/experiences': '/images/experience/srinagar-attractions-itinerary-guide.webp',
 };
 
 const LANDMARK_DISTANCES = [
@@ -89,8 +89,8 @@ export default function ContactPageContent() {
   const heroParallaxY = useTransform(heroScroll, [0, 1], [0, 52]);
 
   const breadcrumbs = [
-    { name: 'Home', url: 'https://aurumhotelskashmir.com' },
-    { name: 'Contact Us', url: 'https://aurumhotelskashmir.com/contact' },
+    { name: 'Home', url: 'https://www.aurumluxurycollection.com' },
+    { name: 'Contact Us', url: 'https://www.aurumluxurycollection.com/contact' },
   ];
 
   const {
@@ -102,7 +102,7 @@ export default function ContactPageContent() {
     sizes: '100vw',
     quality: 78,
     priority: true,
-    src: '/images/hero/aurum-contact-hero-desktop.jpg',
+    src: '/images/hero/aurum-contact-hero-desktop.webp',
   });
 
   const {
@@ -114,7 +114,7 @@ export default function ContactPageContent() {
     sizes: '100vw',
     quality: 78,
     priority: true,
-    src: '/images/hero/aurum-contact-hero-mobile.jpg',
+    src: '/images/hero/aurum-contact-hero-mobile.webp',
   });
 
   const discoveryLinks = INTERNAL_LINKS['/contact'] || [];
@@ -349,7 +349,7 @@ export default function ContactPageContent() {
               <div className="contact-estate-card">
                 <div className="contact-estate-media">
                   <Image
-                    src="/images/gallery/courtyard-hillside-walkway.jpg"
+                    src="/images/gallery/courtyard-hillside-walkway.webp"
                     alt="Gated cobblestone driveway and private parking court at The Aurum Luxury Collection Dal Lake Boulevard Road"
                     width={960}
                     height={540}
@@ -598,7 +598,7 @@ export default function ContactPageContent() {
             {discoveryLinks.map((link) => {
               const thumb =
                 DISCOVERY_MEDIA[link.href] ||
-                '/images/gallery/aurum-hillside-sanctuary-dal-lake.jpg';
+                '/images/gallery/aurum-hillside-sanctuary-dal-lake.webp';
               return (
                 <ScrollRevealItem key={link.href} direction="up" distance={22}>
                   <Link href={link.href} className="rooms-discover-card">

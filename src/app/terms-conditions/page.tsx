@@ -15,20 +15,20 @@ export const metadata: Metadata = buildPageMetadata({
     'Official reservation terms, check-in policies, and guest guidelines for The Aurum Luxury Collection by Stay Pattern in close proximity to Dal Lake Boulevard Road, Srinagar.',
   path: '/terms-conditions',
   keywords: ['The Aurum reservation terms', 'check in policy Srinagar hotel', 'guest guidelines Kashmir hotel'],
-  image: '/images/hero/aurum-luxury-estate-hero.jpg',
+  image: '/images/hero/aurum-luxury-estate-hero.webp',
 });
 
 export default function TermsConditionsPage() {
   const breadcrumbs = [
-    { name: 'Home', url: 'https://aurumhotelskashmir.com' },
-    { name: 'Terms & Conditions', url: 'https://aurumhotelskashmir.com/terms-conditions' },
+    { name: 'Home', url: 'https://www.aurumluxurycollection.com' },
+    { name: 'Terms & Conditions', url: 'https://www.aurumluxurycollection.com/terms-conditions' },
   ];
 
   return (
     <>
       <PageHero
         size="compact"
-        image="/images/hero/aurum-luxury-estate-hero.jpg"
+        image="/images/hero/aurum-luxury-estate-hero.webp"
         alt="The Aurum Luxury Collection Srinagar"
         breadcrumbs={breadcrumbs}
         eyebrow="LODGING GUIDELINES"

@@ -30,7 +30,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     title: 'Illuminated A-Frame Chalets & Evening Terrace Lounge',
     description:
       'Golden glowing glass facades and intimate curved rattan lounge seating framed by the deep twilight Zabarwan mountain ridge.',
-    src: '/images/gallery/aurum-aframe-chalets-courtyard-dusk.jpg',
+    src: '/images/gallery/aurum-aframe-chalets-courtyard-dusk.webp',
     featured: true,
     locationTag: 'Dal Lake Boulevard Road Courtyard',
   },
@@ -40,7 +40,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     title: 'Panoramic Sunset Deck & Srinagar City Vista',
     description:
       'Open-air wicker lounge terrace overlooking pine-clad slopes, glowing Srinagar city lights, and distant Dal Lake reflections at golden hour.',
-    src: '/images/gallery/aurum-sunset-deck-srinagar-panorama.jpg',
+    src: '/images/gallery/aurum-sunset-deck-srinagar-panorama.webp',
     locationTag: 'Sunset Viewing Deck',
   },
   {
@@ -49,7 +49,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     title: 'Cedar Timber A-Frame Bedroom Suite',
     description:
       'Warm natural Kashmiri cedar wood-panelled walls, vaulted pitched ceiling, plush king bedding, and panoramic French doors.',
-    src: '/images/gallery/aurum-chalet-timber-bedroom-suite.jpg',
+    src: '/images/gallery/aurum-chalet-timber-bedroom-suite.webp',
     locationTag: 'Elegant Chalet',
   },
   {
@@ -58,7 +58,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     title: 'Sunset View Chalet Master Emerald Suite',
     description:
       'Opulent king bedroom with tufted emerald velvet headboard, coffered cedar beams, private lounge, and balcony facing Dal Lake.',
-    src: '/images/gallery/aurum-sunset-chalet-emerald-suite.jpg',
+    src: '/images/gallery/aurum-sunset-chalet-emerald-suite.webp',
     featured: true,
     locationTag: 'Sunset View Chalet',
   },
@@ -68,7 +68,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     title: 'Traditional Kashmiri Khatamband Dining Hall',
     description:
       'Authentic regional walnut woodwork and intricate Khatamband geometric ceiling artistry inside our on-site restaurant.',
-    src: '/images/gallery/kashmiri-dining-hall-khatamband.jpg',
+    src: '/images/gallery/kashmiri-dining-hall-khatamband.webp',
     locationTag: 'On-Site Restaurant',
   },
   {
@@ -77,7 +77,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     title: 'Luxury Cottage Master Suite with Valley Window',
     description:
       'Expansive cottage bedroom suite with bespoke wall panelling, king bed, arched bay window facing the tranquil hillside overlooking Dal Lake, and minibar.',
-    src: '/images/gallery/aurum-luxury-cottage-master-suite.jpg',
+    src: '/images/gallery/aurum-luxury-cottage-master-suite.webp',
     locationTag: 'Luxury Cottage',
   },
   {
@@ -86,7 +86,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     title: 'A-Frame Chalet Row & Himalayan Mountain Skyline',
     description:
       'Architectural row of pitch-roof chalets, stone terraces, manicured seasonal flowerbeds, and dramatic Zabarwan foothills.',
-    src: '/images/gallery/aurum-aframe-chalets-mountain-panorama.jpg',
+    src: '/images/gallery/aurum-aframe-chalets-mountain-panorama.webp',
     featured: true,
     locationTag: 'Estate Facade',
   },
@@ -96,7 +96,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     title: 'Sunset View Chalet – Golden Hour Dal View',
     description:
       'Breathtaking golden-hour reflection across Dal Lake captured directly from the private Sunset View Chalet deck.',
-    src: '/images/rooms/sunset-chalet-dal-view.jpg',
+    src: '/images/rooms/sunset-chalet-dal-view.webp',
     locationTag: 'Private Balcony',
   },
   {
@@ -105,7 +105,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     title: 'Elegant Chalet Bedroom & Lake Balcony',
     description:
       'Master cedar bedroom suite opening straight out onto panoramic Dal Lake vistas and misty Zabarwan mountain ridges.',
-    src: '/images/rooms/elegant-chalet-dal-view.jpg',
+    src: '/images/rooms/elegant-chalet-dal-view.webp',
     locationTag: 'Dal View Suite',
   },
   {
@@ -114,7 +114,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     title: 'The Aurum Chalets Beneath Misty Zabarwan Clouds',
     description:
       'Warm interior chalet illumination contrasting against dramatic monsoon and winter mist drifting across the Dal Lake Boulevard Road.',
-    src: '/images/hero/aurum-hero-1-desktop.jpg',
+    src: '/images/hero/aurum-hero-1-desktop.webp',
     featured: true,
     locationTag: 'Dal Lake Boulevard Road Sanctuary',
   },
@@ -124,7 +124,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     title: 'Sunset Chalet Panoramic View from Bed',
     description:
       'Serene morning and sunset vistas across Dal Lake directly from the plush master bed through floor-to-ceiling glass doors.',
-    src: '/images/gallery/aurum-sunset-chalet-balcony-view.jpg',
+    src: '/images/gallery/aurum-sunset-chalet-balcony-view.webp',
     locationTag: 'Sunset View Chalet',
   },
   {
@@ -133,7 +133,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     title: 'Elegant Chalet Vaulted Loft Suite',
     description:
       'Architectural A-frame ceilings, exposed cedar rafters, king bed, individual climate control, and artisanal Kashmiri rug.',
-    src: '/images/gallery/aurum-chalet-loft-bedroom.jpg',
+    src: '/images/gallery/aurum-chalet-loft-bedroom.webp',
     locationTag: 'Upper Chalet',
   },
   {
@@ -142,7 +142,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     title: 'Illuminated Hillside Stone Walkway & Chalet Ascent',
     description:
       'Hand-laid stone stairway and warm lantern lighting ascending toward the glowing A-frame chalets at blue hour.',
-    src: '/images/gallery/aurum-illuminated-chalet-walkway.jpg',
+    src: '/images/gallery/aurum-illuminated-chalet-walkway.webp',
     locationTag: 'Evening Promenade',
   },
   {
@@ -151,7 +151,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     title: 'Hillside Seasonal Flower Garden Promenade',
     description:
       'Vibrant mountain blooms bordering stone-paved walkways along the chalets against the Zabarwan peaks.',
-    src: '/images/gallery/aurum-hillside-flower-promenade.jpg',
+    src: '/images/gallery/aurum-hillside-flower-promenade.webp',
     locationTag: 'Estate Gardens',
   },
   {
@@ -160,7 +160,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     title: 'Traditional Kashmiri Hillside Cottage Villa',
     description:
       'Classic Kashmiri brick-and-timber cottage architecture surrounded by fruit orchards and lush Dal Lake Boulevard Road.',
-    src: '/images/gallery/aurum-luxury-cottage-exterior.jpg',
+    src: '/images/gallery/aurum-luxury-cottage-exterior.webp',
     locationTag: 'Cottage Wing',
   },
   {
@@ -169,7 +169,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     title: 'Luxury Bedroom Cottage Handcrafted Interior',
     description:
       'Bespoke wooden panelling, warm ambient lighting, and plush king-size bed inside our hillside cottage.',
-    src: '/images/rooms/luxury-cottage-bedroom.jpg',
+    src: '/images/rooms/luxury-cottage-bedroom.webp',
     featured: true,
     locationTag: 'Luxury Cottage',
   },
@@ -179,7 +179,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     title: 'Luxury Cottage Fireside Seating Nook',
     description:
       'Intimate living corner crafted with regional Kashmiri woodwork and plush upholstered seating.',
-    src: '/images/rooms/luxury-cottage-seating.jpg',
+    src: '/images/rooms/luxury-cottage-seating.webp',
     locationTag: 'Cottage Lounge',
   },
   {
@@ -188,7 +188,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     title: 'Cottage Dressing & Wardrobe Alcove',
     description:
       'Spacious suite layout featuring built-in timber wardrobes, luggage bench, and curated guest amenities.',
-    src: '/images/rooms/luxury-cottage-interior.jpg',
+    src: '/images/rooms/luxury-cottage-interior.webp',
     locationTag: 'Luxury Cottage',
   },
   {
@@ -197,7 +197,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     title: 'Designer Ensuite Marble & Rain Shower',
     description:
       'Pristine modern bathroom fittings with 24-hour hot water, backlit vanity mirror, and premium toiletries.',
-    src: '/images/rooms/luxury-cottage-bathroom.jpg',
+    src: '/images/rooms/luxury-cottage-bathroom.webp',
     locationTag: 'Ensuite Bath',
   },
   {
@@ -206,7 +206,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     title: 'Bespoke Stone Vanity & Bath Suite',
     description:
       'Contemporary stonework vanity counter and refined fixtures designed for effortless mountain comfort.',
-    src: '/images/rooms/luxury-cottage-vanity.jpg',
+    src: '/images/rooms/luxury-cottage-vanity.webp',
     locationTag: 'Suite Bath',
   },
   {
@@ -215,7 +215,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     title: 'Sunset View Chalet Private Viewing Terrace',
     description:
       'Elevated private timber deck offering sweeping views across the Zabarwan foothills and Dal Lake.',
-    src: '/images/rooms/sunset-chalet-terrace.jpg',
+    src: '/images/rooms/sunset-chalet-terrace.webp',
     locationTag: 'Private Terrace',
   },
   {
@@ -224,7 +224,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     title: 'Chalet Panoramic Window Lounge',
     description:
       'Natural cedar woodwork and relaxing armchair corner framing the Srinagar valley sky.',
-    src: '/images/rooms/elegant-chalet-lounge.jpg',
+    src: '/images/rooms/elegant-chalet-lounge.webp',
     locationTag: 'Chalet Lounge',
   },
   {
@@ -233,7 +233,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     title: 'A-Frame Master Suite & Balcony Doors',
     description:
       'Vaulted cedar ceilings, king bed, and full-height glass doors opening out to fresh mountain air.',
-    src: '/images/gallery/aframe-chalet-master-bedroom.jpg',
+    src: '/images/gallery/aframe-chalet-master-bedroom.webp',
     locationTag: 'A-Frame Suite',
   },
   {
@@ -242,7 +242,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     title: 'A-Frame Chalet Sanctuary at Dusk',
     description:
       'Warm amber interior glow across our row of glass-fronted chalets as twilight settles near Dal Lake.',
-    src: '/images/gallery/aurum-aframe-chalets-twilight.jpg',
+    src: '/images/gallery/aurum-aframe-chalets-twilight.webp',
     locationTag: 'Chalets Row',
   },
   {
@@ -251,7 +251,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     title: 'Al Fresco Terrace Dining Under the Stars',
     description:
       'Curated evening dining table on the open-air terrace surrounded by cool pine air and glittering valley lights.',
-    src: '/images/gallery/aurum-al-fresco-terrace-dinner.jpg',
+    src: '/images/gallery/aurum-al-fresco-terrace-dinner.webp',
     featured: true,
     locationTag: 'Terrace Dining',
   },
@@ -261,7 +261,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     title: 'The Aurum Dining Hall & Authentic Wazwan',
     description:
       'Warm ambient restaurant serving traditional Kashmiri Wazwan specialties alongside Indian and continental favourites.',
-    src: '/images/facilities/dining-hall-wazwan.jpg',
+    src: '/images/facilities/dining-hall-wazwan.webp',
     locationTag: 'Wazwan Kitchen',
   },
   {
@@ -270,7 +270,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     title: 'Indoor Restaurant & Evening Lounge',
     description:
       'Contemporary dining room bathed in warm pendant lighting with attentive Kashmiri table service.',
-    src: '/images/gallery/aurum-restaurant-lounge.jpg',
+    src: '/images/gallery/aurum-restaurant-lounge.webp',
     locationTag: 'Dining Lounge',
   },
   {
@@ -279,7 +279,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     title: 'Morning Gourmet Breakfast & Wazwan Spread',
     description:
       'Freshly baked breads, seasonal Kashmir orchard fruits, Kahwa, and hot multi-course buffet selections.',
-    src: '/images/gallery/aurum-buffet-dining-spread.jpg',
+    src: '/images/gallery/aurum-buffet-dining-spread.webp',
     locationTag: 'Breakfast Buffet',
   },
   {
@@ -288,7 +288,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     title: 'Bespoke Breakfast & Table Setting',
     description:
       'Freshly prepared morning spreads and personalized family dining arrangements.',
-    src: '/images/facilities/breakfast-dining-spread.jpg',
+    src: '/images/facilities/breakfast-dining-spread.webp',
     locationTag: 'Morning Service',
   },
   {
@@ -297,7 +297,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     title: 'Central Courtyard Lounge Patio',
     description:
       'Stone-paved courtyard patio and outdoor lounge cushioned seating nestled amidst the quiet tranquil hillside overlooking Dal Lake.',
-    src: '/images/gallery/aurum-courtyard-patio-twilight.jpg',
+    src: '/images/gallery/aurum-courtyard-patio-twilight.webp',
     locationTag: 'Central Courtyard',
   },
   {
@@ -306,7 +306,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     title: 'Landscaped Hillside Walkway',
     description:
       'Gentle stone paths and manicured greenery connecting the cottages, chalets, and dining pavilion.',
-    src: '/images/gallery/courtyard-hillside-walkway.jpg',
+    src: '/images/gallery/courtyard-hillside-walkway.webp',
     locationTag: 'Estate Grounds',
   },
   {
@@ -315,7 +315,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     title: 'Evening Estate Illumination',
     description:
       'Atmospheric architectural lighting creating an inviting mountain sanctuary after sunset.',
-    src: '/images/gallery/evening-property-illumination.jpg',
+    src: '/images/gallery/evening-property-illumination.webp',
     locationTag: 'Dusk Ambience',
   },
   {
@@ -324,7 +324,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     title: '24/7 Reception & Concierge Desk',
     description:
       'Welcoming wood-crafted reception lobby assisting guests with check-ins, transfers, and sightseeing itineraries.',
-    src: '/images/facilities/front-desk-concierge.jpg',
+    src: '/images/facilities/front-desk-concierge.webp',
     locationTag: 'Reception Lobby',
   },
   {
@@ -333,7 +333,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     title: 'Gated On-Site Estate Parking',
     description:
       'Complimentary secure private parking court within the gated Dal Lake Boulevard Road compound for guest and chauffeur vehicles.',
-    src: '/images/facilities/estate-private-parking.jpg',
+    src: '/images/facilities/estate-private-parking.webp',
     locationTag: 'Gated Compound',
   },
   {
@@ -342,7 +342,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     title: 'Courtyard Gardens & Chalet Terraces',
     description:
       'Seasonal mountain flowerbeds fronting the boutique chalets in peaceful Dal Lake Boulevard Road.',
-    src: '/images/gallery/aurum-courtyard-chalets-dusk.jpg',
+    src: '/images/gallery/aurum-courtyard-chalets-dusk.webp',
     locationTag: 'Flower Courtyard',
   },
   {
@@ -351,7 +351,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     title: 'Snow-Capped Himalayan Peaks & Dal Lake Shikaras',
     description:
       'Majestic snow-clad mountain summits rising above tranquil Shikara boats gliding across Dal Lake, just 4.5 km away.',
-    src: '/images/hero/aurum-experiences-hero-desktop.jpg',
+    src: '/images/hero/aurum-experiences-hero-desktop.webp',
     featured: true,
     locationTag: '4.5 km · Dal Lake',
   },
@@ -361,7 +361,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     title: 'Jawaharlal Nehru Memorial Botanical Garden',
     description:
       'Vibrant terraced floral walkways and manicured botanical slopes at the foot of the Zabarwan hills.',
-    src: '/images/experience/jawaharlal-nehru-botanical-garden-hd.jpg',
+    src: '/images/experience/jawaharlal-nehru-botanical-garden-hd.webp',
     locationTag: '4.2 km · Botanical Garden',
   },
   {
@@ -370,7 +370,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     title: 'Botanical Garden Lake & Twin Fountains',
     description:
       'Serene emerald lawns, blooming flowerbeds, and high water fountains reflecting willow trees.',
-    src: '/images/experience/jawaharlal-nehru-botanical-garden-fountains-hd.jpg',
+    src: '/images/experience/jawaharlal-nehru-botanical-garden-fountains-hd.webp',
     locationTag: '4.2 km · Botanical Lake',
   },
   {
@@ -379,7 +379,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     title: 'Indira Gandhi Memorial Tulip Garden',
     description:
       'Asia’s largest tulip sanctuary in dazzling spring bloom beneath the Zabarwan range, minutes from our estate.',
-    src: '/images/experience/tulip-garden-srinagar.jpg',
+    src: '/images/experience/tulip-garden-srinagar.webp',
     locationTag: '4.8 km · Tulip Garden',
   },
   {
@@ -388,7 +388,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     title: 'Nishat Bagh – Mughal Garden of Bliss',
     description:
       'Twelve-terraced royal Mughal garden cascading toward Dal Lake with centuries-old Chinar trees.',
-    src: '/images/experience/nishat-garden-srinagar.jpg',
+    src: '/images/experience/nishat-garden-srinagar.webp',
     locationTag: '3.2 km · Nishat Bagh',
   },
   {
@@ -397,7 +397,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     title: 'Pari Mahal Historic Mountain Terraces',
     description:
       '17th-century six-tiered Mughal stone observatory and garden overlooking Srinagar and Dal Lake.',
-    src: '/images/gallery/pari-mahal-historic-terraces.jpg',
+    src: '/images/gallery/pari-mahal-historic-terraces.webp',
     locationTag: '6.5 km · Pari Mahal',
   },
   {
@@ -406,7 +406,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     title: 'Chashme Shahi Royal Spring Pavilion',
     description:
       'Intimate hillside Mughal garden renowned for its pure natural mountain spring and arched stone pavilion.',
-    src: '/images/experience/chashme-shahi-royal-spring.jpg',
+    src: '/images/experience/chashme-shahi-royal-spring.webp',
     locationTag: '5.5 km · Royal Spring',
   },
   {
@@ -415,7 +415,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     title: 'Hari Parbat Fort & Valley Panorama',
     description:
       'Historic 18th-century citadel crowning Sharika Peeth hill with sweeping views across the Kashmir valley.',
-    src: '/images/experience/hari-parbat-fort-srinagar.jpg',
+    src: '/images/experience/hari-parbat-fort-srinagar.webp',
     locationTag: '11 km · Old Srinagar',
   },
   {
@@ -424,7 +424,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     title: 'Srinagar Valley & Dal Lake Nocturnal Panorama',
     description:
       'Glittering night lights of Srinagar city and Dal Lake viewed from the elevated hillside near Boulevard Road.',
-    src: '/images/gallery/aurum-night-view-srinagar-valley.jpg',
+    src: '/images/gallery/aurum-night-view-srinagar-valley.webp',
     locationTag: 'View from Dal Lake Boulevard Road',
   },
   {

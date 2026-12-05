@@ -14,7 +14,7 @@ export const metadata: Metadata = buildPageMetadata({
     'Dal Lake hotel direct booking privileges',
     'Stay Pattern Kashmir offers',
   ],
-  image: '/images/hero/aurum-hero-2-desktop.jpg',
+  image: '/images/hero/aurum-hero-2-desktop.webp',
 });
 
 export default function OffersPage() {

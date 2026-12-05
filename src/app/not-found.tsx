@@ -19,7 +19,7 @@ export default function NotFound() {
   return (
     <PageHero
       size="tall"
-      image="/images/hero/aurum-luxury-estate-hero.jpg"
+      image="/images/hero/aurum-luxury-estate-hero.webp"
       alt="The Aurum Luxury Collection Estate"
       eyebrow="ERROR 404 — PAGE NOT LOCATED"
       title="Your Path Took an"

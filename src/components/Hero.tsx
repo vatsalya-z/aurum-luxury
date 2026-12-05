@@ -32,8 +32,8 @@ const SLIDE_DURATION_MS = 7000;
 const HERO_SLIDES: HeroSlide[] = [
   {
     id: 'twilight-aframe-estate',
-    desktopImage: '/images/hero/aurum-hero-1-desktop.jpg',
-    mobileImage: '/images/hero/aurum-hero-1-mobile.jpg',
+    desktopImage: '/images/hero/aurum-hero-1-desktop.webp',
+    mobileImage: '/images/hero/aurum-hero-1-mobile.webp',
     alt: 'Illuminated A-frame wooden chalets at twilight overlooking Dal Lake at Aurum Luxury Collection by Stay Pattern - Dal View, Srinagar',
     eyebrow: 'AURUM LUXURY COLLECTION BY STAY PATTERN · DAL VIEW',
     headingPrefix: 'Experience the Art of ',
@@ -45,8 +45,8 @@ const HERO_SLIDES: HeroSlide[] = [
   },
   {
     id: 'sunset-terrace-panorama',
-    desktopImage: '/images/hero/aurum-hero-2-desktop.jpg',
-    mobileImage: '/images/hero/aurum-hero-2-mobile.jpg',
+    desktopImage: '/images/hero/aurum-hero-2-desktop.webp',
+    mobileImage: '/images/hero/aurum-hero-2-mobile.webp',
     alt: 'Panoramic golden hour sunset over Dal Lake and Srinagar valley from the private terrace at Aurum Luxury Collection - Dal View',
     eyebrow: '10 MINUTES’ DRIVE FROM DAL LAKE · SRINAGAR',
     headingPrefix: 'Golden Hour Splendour ',
@@ -58,8 +58,8 @@ const HERO_SLIDES: HeroSlide[] = [
   },
   {
     id: 'handcrafted-chalet-suite',
-    desktopImage: '/images/hero/aurum-hero-3-desktop.jpg',
-    mobileImage: '/images/hero/aurum-hero-3-mobile.jpg',
+    desktopImage: '/images/hero/aurum-hero-3-desktop.webp',
+    mobileImage: '/images/hero/aurum-hero-3-mobile.webp',
     alt: 'Authentic handcrafted timber A-frame chalet bedroom suite with emerald velvet headboard and open balcony doors overlooking Dal Lake',
     eyebrow: 'SIGNATURE COTTAGES & DAL VIEW CHALETS',
     headingPrefix: 'Timeless Warmth & ',

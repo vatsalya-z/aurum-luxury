@@ -15,20 +15,20 @@ export const metadata: Metadata = buildPageMetadata({
     'Privacy policy, guest data handling practices, and reservation privacy guidelines for The Aurum Luxury Collection by Stay Pattern in Srinagar, Kashmir.',
   path: '/privacy-policy',
   keywords: ['The Aurum privacy policy', 'guest data protection Kashmir hotel'],
-  image: '/images/hero/aurum-luxury-estate-hero.jpg',
+  image: '/images/hero/aurum-luxury-estate-hero.webp',
 });
 
 export default function PrivacyPolicyPage() {
   const breadcrumbs = [
-    { name: 'Home', url: 'https://aurumhotelskashmir.com' },
-    { name: 'Privacy Policy', url: 'https://aurumhotelskashmir.com/privacy-policy' },
+    { name: 'Home', url: 'https://www.aurumluxurycollection.com' },
+    { name: 'Privacy Policy', url: 'https://www.aurumluxurycollection.com/privacy-policy' },
   ];
 
   return (
     <>
       <PageHero
         size="compact"
-        image="/images/hero/aurum-luxury-estate-hero.jpg"
+        image="/images/hero/aurum-luxury-estate-hero.webp"
         alt="The Aurum Luxury Collection Srinagar"
         breadcrumbs={breadcrumbs}
         eyebrow="GUEST PRIVACY"

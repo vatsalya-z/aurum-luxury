@@ -11,7 +11,7 @@ export interface MetadataOptions {
   noIndex?: boolean;
 }
 
-const DEFAULT_IMAGE = '/images/hero/aurum-estate-brein-hills.jpg';
+const DEFAULT_IMAGE = '/images/hero/aurum-luxury-collection-dal-lake-srinagar.webp';
 
 /**
  * Standardized metadata builder for Next.js App Router pages.

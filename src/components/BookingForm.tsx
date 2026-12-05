@@ -307,7 +307,7 @@ _Please confirm room availability and current best promotional rates._`;
         <aside className="bf-summary-rail" aria-label="Selected stay summary">
           <div className="bf-summary-media">
             <Image
-              src={selectedRoomData.images[0]?.src || '/images/rooms/luxury-cottage-bedroom.jpg'}
+              src={selectedRoomData.images[0]?.src || '/images/rooms/luxury-cottage-bedroom.webp'}
               alt={selectedRoomData.name}
               width={640}
               height={400}
@@ -493,7 +493,7 @@ _Please confirm room availability and current best promotional rates._`;
                 <div className="bf-room-selector">
                   <div className="bf-room-thumb">
                     <Image
-                      src={selectedRoomData.images[0]?.src || '/images/rooms/luxury-cottage-bedroom.jpg'}
+                      src={selectedRoomData.images[0]?.src || '/images/rooms/luxury-cottage-bedroom.webp'}
                       alt={selectedRoomData.name}
                       width={64}
                       height={48}

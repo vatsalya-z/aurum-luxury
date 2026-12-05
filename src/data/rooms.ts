@@ -96,27 +96,27 @@ export const ROOMS: Room[] = [
     mealPlans: ROOM_MEAL_PLANS,
     images: [
       {
-        src: '/images/rooms/luxury-cottage-bathroom.jpg',
+        src: '/images/rooms/luxury-cottage-bathroom.webp',
         alt: 'Luxury Bedroom Cottage master king bed with channel-tufted headboard and warm wood flooring at The Aurum Srinagar',
         caption: 'Master king bedroom featuring bespoke wainscoting, plush linens, and garden-facing armchair',
       },
       {
-        src: '/images/rooms/luxury-cottage-vanity.jpg',
+        src: '/images/rooms/luxury-cottage-vanity.webp',
         alt: 'Luxury Bedroom Cottage arched garden window seating nook and tea station',
         caption: 'Sunlit arched window sitting nook with velvet armchairs and in-room refreshment console',
       },
       {
-        src: '/images/rooms/luxury-cottage-interior.jpg',
+        src: '/images/rooms/luxury-cottage-interior.webp',
         alt: 'Luxury Bedroom Cottage spacious interior layout with wardrobe and entertainment console',
         caption: 'Spacious cottage layout with coffered ceiling, wardrobe, and climate control',
       },
       {
-        src: '/images/rooms/luxury-cottage-seating.jpg',
+        src: '/images/rooms/luxury-cottage-seating.webp',
         alt: 'Luxury Bedroom Cottage travertine marble ensuite bathroom with frameless glass rain shower',
         caption: 'Designer travertine ensuite bathroom with 24-hour hot rain shower and backlit mirror',
       },
       {
-        src: '/images/rooms/luxury-cottage-bedroom.jpg',
+        src: '/images/rooms/luxury-cottage-bedroom.webp',
         alt: 'Illuminated evening courtyard and hillside cottages against the Zabarwan mountains',
         caption: 'Tranquil Dal Lake Boulevard Road courtyard illuminated against the misty Zabarwan pine slopes',
       },
@@ -164,32 +164,32 @@ export const ROOMS: Room[] = [
     mealPlans: ROOM_MEAL_PLANS,
     images: [
       {
-        src: '/images/rooms/elegant-chalet-lounge.jpg',
+        src: '/images/rooms/elegant-chalet-lounge.webp',
         alt: 'Elegant Chalet – Dal View vaulted pine A-frame master suite with open balcony doors overlooking Dal Lake',
         caption: 'Soaring Kashmiri pine A-frame master bedroom opening directly onto Dal Lake and valley vistas',
       },
       {
-        src: '/images/rooms/elegant-chalet-timber-craft.jpg',
+        src: '/images/rooms/elegant-chalet-timber-craft.webp',
         alt: 'Elegant Chalet – Dal View king bed and panoramic picture window framing Dal Lake and Dal Lake Boulevard Road',
         caption: 'Elevated panoramic window framing shimmering Dal Lake and emerald Dal Lake Boulevard Road slopes',
       },
       {
-        src: '/images/rooms/elegant-chalet-balcony.jpg',
+        src: '/images/rooms/elegant-chalet-balcony.webp',
         alt: 'Elegant Chalet herringbone cedar bedroom opening to private sunlit mountain balcony',
         caption: 'Herringbone cedar woodwork and private balcony doors facing the mountain ridge',
       },
       {
-        src: '/images/gallery/aurum-chalet-timber-bedroom-suite.jpg',
+        src: '/images/gallery/aurum-chalet-timber-bedroom-suite.webp',
         alt: 'Handcrafted aromatic pine chalet interior with apex skylight and lounge chair',
         caption: 'Warm natural pine cladding, skylight apex, and tranquil reading corner',
       },
       {
-        src: '/images/gallery/aurum-chalet-loft-bedroom.jpg',
+        src: '/images/gallery/aurum-chalet-loft-bedroom.webp',
         alt: 'Elegant Chalet vaulted timber bedroom with channel-tufted king bed and herringbone accent wall',
         caption: 'Vaulted timber ceiling with bespoke herringbone woodwork and plush king bedding',
       },
       {
-        src: '/images/rooms/elegant-chalet-bathroom.jpg',
+        src: '/images/rooms/elegant-chalet-bathroom.webp',
         alt: 'Elegant Chalet contemporary marble ensuite bathroom with glass shower enclosure',
         caption: 'Contemporary marble ensuite bathroom with glass rain shower and fine toiletries',
       },
@@ -238,37 +238,37 @@ export const ROOMS: Room[] = [
     mealPlans: ROOM_MEAL_PLANS,
     images: [
       {
-        src: '/images/rooms/sunset-chalet-emerald-suite.jpg',
+        src: '/images/rooms/sunset-chalet-emerald-suite.webp',
         alt: 'Sunset View Chalet – Dal View master bedroom suite with tufted emerald headboard, coffered ceiling, and panoramic balcony',
         caption: 'Signature Master Chalet Suite with coffered cedar timbers, private lounge, and panoramic balcony',
       },
       {
-        src: '/images/facilities/breakfast-dining-spread.jpg',
+        src: '/images/facilities/breakfast-dining-spread.webp',
         alt: 'Sunset View Chalet coffered suite living area and panoramic glass wall overlooking Dal Lake',
         caption: 'Private lounge parlor and panoramic glass wall framing shimmering Dal Lake vistas',
       },
       {
-        src: '/images/rooms/sunset-chalet-lounge.jpg',
+        src: '/images/rooms/sunset-chalet-lounge.webp',
         alt: 'Sunset View Chalet soaring A-frame floor-to-ceiling glass doors opening onto the sunset viewing deck and Dal Lake',
         caption: 'Floor-to-ceiling A-frame glass facade opening seamlessly onto the western sunset terrace',
       },
       {
-        src: '/images/rooms/sunset-chalet-terrace.jpg',
+        src: '/images/rooms/sunset-chalet-terrace.webp',
         alt: 'Sunset View Chalet expansive private veranda and landscaped hillside sunset terrace',
         caption: 'Expansive west-facing viewing veranda overlooking landscaped gardens and the Srinagar valley',
       },
       {
-        src: '/images/rooms/sunset-chalet-bathroom.jpg',
+        src: '/images/rooms/sunset-chalet-bathroom.webp',
         alt: 'Sunset View Chalet A-frame upper observation loft with Kashmiri carpet overlooking Dal Lake',
         caption: 'Upper A-frame observation loft dressed with artisanal Kashmiri carpet facing Dal Lake',
       },
       {
-        src: '/images/rooms/sunset-chalet-coffee-bar.jpg',
+        src: '/images/rooms/sunset-chalet-coffee-bar.webp',
         alt: 'Sunset View Chalet bespoke timber loft staircase, coffee bar, and emerald king bed',
         caption: 'Handcrafted duplex timber staircase, minibar & artisan coffee station',
       },
       {
-        src: '/images/gallery/aurum-sunset-chalet-balcony-view.jpg',
+        src: '/images/gallery/aurum-sunset-chalet-balcony-view.webp',
         alt: 'Sunset View Chalet sunlit coffered suite and floor-to-ceiling glass balcony doors',
         caption: 'Sunlit perspective across the master suite toward the private valley balcony',
       },

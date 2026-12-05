@@ -66,7 +66,7 @@ export const HOTEL_NEARBY_ACTIVITIES: NearbyActivityItem[] = [
     bestTime: '5:30 AM or 5:15 PM',
     summary:
       'Glide past lotus gardens, wooden houseboats, and the dawn Mir Bahri floating vegetable & flower market.',
-    image: '/images/hero/aurum-experiences-hero-desktop.jpg',
+    image: '/images/hero/aurum-experiences-hero-desktop.webp',
     alt: 'Shikara boat gliding on Dal Lake beneath snow-capped Zabarwan ridges',
     articleSlug: 'dal-lake-shikara-sunrise-sunset-guide-from-brein-hills',
   },
@@ -78,7 +78,7 @@ export const HOTEL_NEARBY_ACTIVITIES: NearbyActivityItem[] = [
     bestTime: '11:00 AM – 4:30 PM',
     summary:
       'Soar tandem at 2,255m above Zabarwan ridges with sweeping aerial views across Dal Lake and Harwan pines.',
-    image: '/images/blog/astanmarg-paragliding-srinagar.jpg',
+    image: '/images/blog/astanmarg-paragliding-srinagar.webp',
     alt: 'Tandem paraglider flying from Astanmarg Zabarwan ridge overlooking Dal Lake',
     articleSlug: 'astanmarg-paragliding-harwan-adventure-near-brein-hills',
   },
@@ -90,7 +90,7 @@ export const HOTEL_NEARBY_ACTIVITIES: NearbyActivityItem[] = [
     bestTime: '6:30 AM – 11:00 AM',
     summary:
       'Explore forest trails toward New Theed, Harwan Reservoir, and Dachigam National Park—home to the Kashmiri Hangul stag.',
-    image: '/images/blog/zabarwan-dachigam-hiking.jpg',
+    image: '/images/blog/zabarwan-dachigam-hiking.webp',
     alt: 'Pine-shaded Himalayan hiking trail in the Zabarwan range and Dachigam sanctuary',
     articleSlug: 'zabarwan-hills-trekking-dachigam-wildlife-srinagar',
   },
@@ -102,7 +102,7 @@ export const HOTEL_NEARBY_ACTIVITIES: NearbyActivityItem[] = [
     bestTime: 'Early Morning Calm',
     summary:
       'Paddle peaceful willow-lined waterways on Nigeen Lake and sheltered Dal Lake lagoons with certified gear rentals.',
-    image: '/images/blog/nigeen-dal-lake-kayaking.jpg',
+    image: '/images/blog/nigeen-dal-lake-kayaking.webp',
     alt: 'Morning kayaker paddling on calm Nigeen and Dal Lake waters in Srinagar',
     articleSlug: 'nigeen-dal-lake-kayaking-water-sports-srinagar',
   },
@@ -114,7 +114,7 @@ export const HOTEL_NEARBY_ACTIVITIES: NearbyActivityItem[] = [
     bestTime: '7:30 AM Tee-Off',
     summary:
       'Play Robert Trent Jones Jr.’s 18-hole lakeside fairway laid directly across the Zabarwan foothills overlooking Dal Lake.',
-    image: '/images/blog/royal-springs-golf-srinagar.jpg',
+    image: '/images/blog/royal-springs-golf-srinagar.webp',
     alt: 'Emerald championship fairways at Royal Springs Golf Course in Srinagar',
     articleSlug: 'royal-springs-golf-course-zabarwan-srinagar',
   },
@@ -126,7 +126,7 @@ export const HOTEL_NEARBY_ACTIVITIES: NearbyActivityItem[] = [
     bestTime: '8:30 AM or Sunset',
     summary:
       'Trace Nishat Bagh, Shalimar Bagh, Chashme Shahi, Indira Gandhi Tulip Garden, and cliffside Pari Mahal in one scenic loop.',
-    image: '/images/experience/tulip-garden-srinagar.jpg',
+    image: '/images/experience/tulip-garden-srinagar.webp',
     alt: 'Blooming tulips beneath the Zabarwan foothills at Srinagar Tulip Garden',
     articleSlug: 'tulip-garden-nishat-shalimar-mughal-gardens-circuit-guide',
   },
@@ -138,7 +138,7 @@ export const HOTEL_NEARBY_ACTIVITIES: NearbyActivityItem[] = [
     bestTime: '7:00 AM or Dusk',
     summary:
       'Climb 243 stone steps above Gopadri Hill, visit white-marble Hazratbal Shrine, Hari Parbat Fort, and Jamia Masjid.',
-    image: '/images/blog/shankaracharya-hill-panorama.jpg',
+    image: '/images/blog/shankaracharya-hill-panorama.webp',
     alt: 'Golden dawn view from Shankaracharya Hill across Dal Lake houseboats',
     articleSlug: 'shankaracharya-temple-hazratbal-old-srinagar-heritage-walk',
   },
@@ -150,7 +150,7 @@ export const HOTEL_NEARBY_ACTIVITIES: NearbyActivityItem[] = [
     bestTime: 'Morning / Oct–Nov',
     summary:
       'Shop authentic hand-knotted carpets and Kani Pashmina at Polo View Market or visit crimson saffron harvests in Pampore.',
-    image: '/images/blog/pampore-saffron-fields.jpg',
+    image: '/images/blog/pampore-saffron-fields.webp',
     alt: 'Purple crocus saffron harvest fields in Pampore with snowy Himalayan backdrop',
     articleSlug: 'pampore-saffron-fields-polo-view-handicrafts-shopping',
   },
@@ -162,7 +162,7 @@ export const HOTEL_NEARBY_ACTIVITIES: NearbyActivityItem[] = [
     bestTime: '5:30 PM – 9:30 PM',
     summary:
       'Unwind on our hillside pine veranda with saffron Kahwa, twilight Dal views, bonfire warmth, and mountain stargazing.',
-    image: '/images/gallery/aurum-sunset-deck-srinagar-panorama.jpg',
+    image: '/images/gallery/aurum-sunset-deck-srinagar-panorama.webp',
     alt: 'Twilight panorama from The Aurum open-air Sunset Deck 10 minutes’ drive from Dal Lake',
     articleSlug: 'inside-handcrafted-aframe-chalets-kashmiri-timber-architecture',
   },
@@ -174,7 +174,7 @@ export const HOTEL_NEARBY_ACTIVITIES: NearbyActivityItem[] = [
     bestTime: 'Breakfast & Dinner',
     summary:
       'Savour authentic Rogan Josh, Rista, Nadru Yakhni, and pure veg Kashmiri dishes inside our carved walnut dining room.',
-    image: '/images/facilities/royal-wazwan-trami-dining.jpg',
+    image: '/images/facilities/royal-wazwan-trami-dining.webp',
     alt: 'Traditional Kashmiri copper Trami Wazwan spread at The Aurum',
     articleSlug: 'art-of-kashmiri-wazwan-and-saffron-kahwa-at-the-aurum',
   },
@@ -186,7 +186,7 @@ export const HOTEL_NEARBY_ACTIVITIES: NearbyActivityItem[] = [
     bestTime: '7:45 AM Departure',
     summary:
       'Let our travel desk arrange JK tourist SUVs for full-day excursions to Gulmarg snowfields, Sonamarg glaciers, and Pahalgam.',
-    image: '/images/experience/gulmarg-meadows-gondola.jpg',
+    image: '/images/experience/gulmarg-meadows-gondola.webp',
     alt: 'Gulmarg meadows and Apharwat Gondola cable car in Kashmir',
     articleSlug: 'day-trips-from-srinagar-gulmarg-sonamarg-pahalgam-guide',
   },
@@ -198,7 +198,7 @@ export const HOTEL_NEARBY_ACTIVITIES: NearbyActivityItem[] = [
     bestTime: 'Dec – Feb',
     summary:
       'Cosy up inside climate-controlled cedar suites while crisp snow blankets Zabarwan slopes and winter mist drifts across Dal Lake.',
-    image: '/images/hero/aurum-hero-1-desktop.jpg',
+    image: '/images/hero/aurum-hero-1-desktop.webp',
     alt: 'Warm glowing A-frame chalets against twilight Dal Lake Boulevard Road pines',
     articleSlug: 'winter-escape-srinagar-heated-cottages-snowfall-hospitality',
   },
@@ -221,7 +221,7 @@ export const BLOG_POSTS: BlogPost[] = [
       name: 'The Aurum Concierge Desk',
       role: 'Srinagar Heritage & Stay Curators',
     },
-    image: '/images/hero/aurum-experiences-hero-desktop.jpg',
+    image: '/images/hero/aurum-experiences-hero-desktop.webp',
     alt: 'Snow-capped Zabarwan mountains rising behind traditional Kashmiri Shikaras gliding on tranquil Dal Lake',
     featured: true,
     tags: ['Dal Lake', 'Shikara Cruise', 'Floating Market', 'Dal Lake Boulevard Road'],
@@ -272,7 +272,7 @@ export const BLOG_POSTS: BlogPost[] = [
       name: 'The Aurum Adventure Desk',
       role: 'Zabarwan & Valley Excursions',
     },
-    image: '/images/blog/astanmarg-paragliding-srinagar.jpg',
+    image: '/images/blog/astanmarg-paragliding-srinagar.webp',
     alt: 'Tandem paraglider soaring above Astanmarg green ridge overlooking Dal Lake and Zabarwan mountains',
     tags: ['Paragliding', 'Astanmarg', 'Harwan', 'Adventure near Dal Lake Boulevard Road'],
     highlights: [
@@ -322,7 +322,7 @@ export const BLOG_POSTS: BlogPost[] = [
       name: 'The Aurum Nature Desk',
       role: 'Hiking & Wildlife Curators',
     },
-    image: '/images/blog/zabarwan-dachigam-hiking.jpg',
+    image: '/images/blog/zabarwan-dachigam-hiking.webp',
     alt: 'Lush forest trail in Zabarwan Hills and Dachigam National Park framed by golden morning rays',
     tags: ['Zabarwan Trek', 'Dachigam National Park', 'Birdwatching', 'Hiking Srinagar'],
     highlights: [
@@ -370,7 +370,7 @@ export const BLOG_POSTS: BlogPost[] = [
       name: 'The Aurum Concierge Desk',
       role: 'Srinagar Outdoor Experiences',
     },
-    image: '/images/blog/nigeen-dal-lake-kayaking.jpg',
+    image: '/images/blog/nigeen-dal-lake-kayaking.webp',
     alt: 'Morning kayaker paddling peacefully on glassy Nigeen Lake surrounded by houseboats and Zabarwan hills',
     tags: ['Kayaking Srinagar', 'Nigeen Lake', 'Water Sports', 'Paddleboarding'],
     highlights: [
@@ -418,7 +418,7 @@ export const BLOG_POSTS: BlogPost[] = [
       name: 'The Aurum Concierge Desk',
       role: 'Hospitality & Tee-Time Assistance',
     },
-    image: '/images/blog/royal-springs-golf-srinagar.jpg',
+    image: '/images/blog/royal-springs-golf-srinagar.webp',
     alt: 'Championship emerald fairways and bunkers of Royal Springs Golf Course overlooking Dal Lake',
     tags: ['Royal Springs Golf', 'Srinagar Golf', 'Zabarwan Foothills', 'Outdoor Activity'],
     highlights: [
@@ -461,7 +461,7 @@ export const BLOG_POSTS: BlogPost[] = [
       name: 'The Aurum Heritage Desk',
       role: 'Srinagar Culture & Architecture',
     },
-    image: '/images/blog/shankaracharya-hill-panorama.jpg',
+    image: '/images/blog/shankaracharya-hill-panorama.webp',
     alt: 'Historic stone shrine atop Shankaracharya Hill gazing down over Dal Lake mist at sunrise',
     tags: ['Shankaracharya Temple', 'Hazratbal Shrine', 'Jamia Masjid', 'Hari Parbat'],
     highlights: [
@@ -504,7 +504,7 @@ export const BLOG_POSTS: BlogPost[] = [
       name: 'The Aurum Concierge Desk',
       role: 'Craft & Local Heritage Guides',
     },
-    image: '/images/blog/pampore-saffron-fields.jpg',
+    image: '/images/blog/pampore-saffron-fields.webp',
     alt: 'Vibrant violet saffron crocus flowers blooming in Pampore fields with Himalayan foothill mist',
     tags: ['Pampore Saffron', 'Pashmina', 'Polo View Market', 'Kashmiri Handicrafts'],
     highlights: [
@@ -546,7 +546,7 @@ export const BLOG_POSTS: BlogPost[] = [
       name: 'The Aurum Concierge Desk',
       role: 'Srinagar Heritage & Stay Curators',
     },
-    image: '/images/experience/tulip-garden-srinagar.jpg',
+    image: '/images/experience/tulip-garden-srinagar.webp',
     alt: 'Vivid spring bands of blooming red and yellow tulips at Indira Gandhi Memorial Tulip Garden beneath Zabarwan hills',
     tags: ['Tulip Garden', 'Nishat Bagh', 'Pari Mahal', 'Mughal Gardens'],
     highlights: [
@@ -594,7 +594,7 @@ export const BLOG_POSTS: BlogPost[] = [
       name: 'The Aurum Travel Desk',
       role: 'Valley Excursion Logistics',
     },
-    image: '/images/experience/gulmarg-meadows-gondola.jpg',
+    image: '/images/experience/gulmarg-meadows-gondola.webp',
     alt: 'Alpine snow-rimmed pine meadows and sweeping Gondola valley vistas in Gulmarg Kashmir',
     tags: ['Gulmarg Gondola', 'Sonamarg', 'Pahalgam', 'Private Car Rental'],
     highlights: [
@@ -642,7 +642,7 @@ export const BLOG_POSTS: BlogPost[] = [
       name: 'Stay Pattern Design Studio',
       role: 'Boutique Architecture & Guest Experience',
     },
-    image: '/images/gallery/aurum-aframe-chalets-courtyard-dusk.jpg',
+    image: '/images/gallery/aurum-aframe-chalets-courtyard-dusk.webp',
     alt: 'Illuminated glass-fronted A-frame chalets glowing warmly against dusk mountains 10 minutes’ drive from Dal Lake Srinagar',
     tags: ['A-Frame Chalets', 'Kashmiri Timber', 'Sunset Deck', 'Dal Lake Boulevard Road'],
     highlights: [
@@ -691,7 +691,7 @@ export const BLOG_POSTS: BlogPost[] = [
       name: 'The Aurum Culinary Kitchen',
       role: 'Khatamband Dining Hall & Gastronomy',
     },
-    image: '/images/facilities/royal-wazwan-trami-dining.jpg',
+    image: '/images/facilities/royal-wazwan-trami-dining.webp',
     alt: 'Authentic Kashmiri Wazwan copper Trami platter with saffron rice, gravies, and steaming brass Samovar Kahwa',
     tags: ['Kashmiri Wazwan', 'Saffron Kahwa', 'Dining Hall', 'Halal & Pure Veg'],
     highlights: [
@@ -740,7 +740,7 @@ export const BLOG_POSTS: BlogPost[] = [
       name: 'The Aurum Hospitality Team',
       role: 'Winter Guest Care & Sanctuary Operations',
     },
-    image: '/images/hero/aurum-hero-1-desktop.jpg',
+    image: '/images/hero/aurum-hero-1-desktop.webp',
     alt: 'Illuminated A-frame chalets glowing warmly against misty green and winter twilight slopes at The Aurum Srinagar',
     tags: ['Winter Kashmir', 'Heated Chalets', 'Chillai Kalan', 'Dal Lake Boulevard Road'],
     highlights: [

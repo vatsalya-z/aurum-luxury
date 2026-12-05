@@ -44,10 +44,10 @@ import { useReducedMotion } from '@/hooks/useReducedMotion';
 import { luxuryEase } from '@/components/animations/variants';
 
 const DISCOVERY_MEDIA: Record<string, string> = {
-  '/rooms': '/images/gallery/aurum-chalet-timber-bedroom-suite.jpg',
-  '/facilities': '/images/gallery/kashmiri-dining-hall-khatamband.jpg',
-  '/contact': '/images/hero/aurum-contact-hero-desktop.jpg',
-  '/experiences': '/images/hero/aurum-experiences-hero-desktop.jpg',
+  '/rooms': '/images/gallery/aurum-chalet-timber-bedroom-suite.webp',
+  '/facilities': '/images/gallery/kashmiri-dining-hall-khatamband.webp',
+  '/contact': '/images/hero/aurum-contact-hero-desktop.webp',
+  '/experiences': '/images/hero/aurum-experiences-hero-desktop.webp',
 };
 
 const INITIAL_ALL_COUNT = 18;
@@ -73,8 +73,8 @@ export default function GalleryPageContent() {
   const heroParallaxY = useTransform(heroScroll, [0, 1], [0, 22]);
 
   const breadcrumbs = [
-    { name: 'Home', url: 'https://aurumhotelskashmir.com' },
-    { name: 'Photo Gallery', url: 'https://aurumhotelskashmir.com/gallery' },
+    { name: 'Home', url: 'https://www.aurumluxurycollection.com' },
+    { name: 'Photo Gallery', url: 'https://www.aurumluxurycollection.com/gallery' },
   ];
 
   const {
@@ -86,7 +86,7 @@ export default function GalleryPageContent() {
     sizes: '100vw',
     quality: 78,
     priority: true,
-    src: '/images/hero/aurum-gallery-hero-desktop.jpg',
+    src: '/images/hero/aurum-gallery-hero-desktop.webp',
   });
 
   const {
@@ -98,7 +98,7 @@ export default function GalleryPageContent() {
     sizes: '100vw',
     quality: 78,
     priority: true,
-    src: '/images/hero/aurum-gallery-hero-mobile.jpg',
+    src: '/images/hero/aurum-gallery-hero-mobile.webp',
   });
 
   const filteredItems =
@@ -557,7 +557,7 @@ export default function GalleryPageContent() {
                 <div key={room.id} className="gal-res-card">
                   <div className="gal-res-media">
                     <Image
-                      src={room.images[0]?.src || '/images/rooms/elegant-chalet-dal-view.jpg'}
+                      src={room.images[0]?.src || '/images/rooms/elegant-chalet-dal-view.webp'}
                       alt={room.name}
                       width={680}
                       height={460}
@@ -644,7 +644,7 @@ export default function GalleryPageContent() {
             {discoveryLinks.map((link) => {
               const thumb =
                 DISCOVERY_MEDIA[link.href] ||
-                '/images/gallery/aurum-sunset-deck-srinagar-panorama.jpg';
+                '/images/gallery/aurum-sunset-deck-srinagar-panorama.webp';
               return (
                 <ScrollRevealItem key={link.href} direction="up" distance={22}>
                   <Link href={link.href} className="rooms-discover-card">

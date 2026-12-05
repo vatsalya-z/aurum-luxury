@@ -7,6 +7,26 @@ import { SITE_URL, getCanonicalUrl } from './canonical';
  * Adheres strictly to Schema.org Hotel, LodgingBusiness, and LocalBusiness specifications.
  */
 
+function buildImageObject(
+  src: string,
+  name: string,
+  description: string,
+  representativeOfPage = false
+) {
+  const absoluteUrl = src.startsWith('http') ? src : `${SITE_URL}${src}`;
+  return {
+    '@type': 'ImageObject',
+    url: absoluteUrl,
+    contentUrl: absoluteUrl,
+    name,
+    caption: name,
+    description,
+    creditText: HOTEL_INFO.fullName,
+    copyrightNotice: `© ${HOTEL_INFO.fullName}`,
+    ...(representativeOfPage ? { representativeOfPage: true } : {}),
+  };
+}
+
 export function generateHotelSchema() {
   return {
     '@context': 'https://schema.org',
@@ -15,16 +35,45 @@ export function generateHotelSchema() {
     name: HOTEL_INFO.fullName,
     alternateName: ['The Aurum', 'The Aurum Hotel Kashmir', 'The Aurum Luxury Collection'],
     description:
-      'The Aurum Luxury Collection by Stay Pattern is a 4-star boutique hotel in Close Proximity to Dal Lake Boulevard Road, Srinagar, Jammu & Kashmir, offering luxury cottages, Dal View chalets, dining, and warm Kashmiri hospitality.',
+      'Aurum Luxury Collection by Stay Pattern - Dal View is a 4-star boutique hotel in close proximity to Dal Lake Boulevard Road, Srinagar, Jammu & Kashmir, offering luxury cottages, Dal View chalets, dining, and warm Kashmiri hospitality.',
     url: SITE_URL,
-    logo: `${SITE_URL}/images/aurum-logo-white.png`,
+    logo: buildImageObject(
+      '/images/aurum-logo-white.png',
+      `${HOTEL_INFO.fullName} Official Logo`,
+      'Official crest and wordmark of Aurum Luxury Collection by Stay Pattern - Dal View, Srinagar'
+    ),
     image: [
-      `${SITE_URL}/images/hero/aurum-estate-brein-hills.jpg`,
-      `${SITE_URL}/images/gallery/aurum-sunset-deck-srinagar-panorama.jpg`,
-      `${SITE_URL}/images/gallery/aurum-aframe-chalets-mountain-panorama.jpg`,
-      `${SITE_URL}/images/gallery/aurum-sunset-chalet-emerald-suite.jpg`,
-      `${SITE_URL}/images/gallery/aurum-luxury-cottage-master-suite.jpg`,
-      `${SITE_URL}/images/facilities/dining-hall-wazwan.jpg`,
+      buildImageObject(
+        '/images/hero/aurum-luxury-collection-dal-lake-srinagar.webp',
+        'Aurum Luxury Collection by Stay Pattern - Dal View Exterior in Srinagar',
+        'Illuminated timber cottages and Dal View chalets in close proximity to Dal Lake Boulevard Road, Srinagar',
+        true
+      ),
+      buildImageObject(
+        '/images/gallery/aurum-sunset-deck-srinagar-panorama.webp',
+        'Sunset Viewing Terrace Overlooking Dal Lake Srinagar',
+        'Panoramic golden sunset view over Dal Lake and Zabarwan mountains from The Aurum viewing terrace'
+      ),
+      buildImageObject(
+        '/images/gallery/aurum-aframe-chalets-mountain-panorama.webp',
+        'A-Frame Mountain Chalets Panorama in Srinagar',
+        'Handcrafted A-frame timber chalets framed by forested Zabarwan slopes near Dal Lake'
+      ),
+      buildImageObject(
+        '/images/gallery/aurum-sunset-chalet-emerald-suite.webp',
+        'Duplex Premium Sunset View Chalet Emerald Master Suite',
+        'Emerald velvet king suite with handcrafted timber coffered ceiling and Dal Lake balcony'
+      ),
+      buildImageObject(
+        '/images/gallery/aurum-luxury-cottage-master-suite.webp',
+        'Cottage Stay King Bedroom Interior at The Aurum Srinagar',
+        'Warm Kashmiri wooden bedroom suite with channel-tufted headboard and ambient lighting'
+      ),
+      buildImageObject(
+        '/images/facilities/dining-hall-wazwan.webp',
+        'Kashmiri Wazwan & Fine Dining Hall at The Aurum',
+        'Boutique Khatamband timber dining room serving authentic Kashmiri Wazwan and saffron Kahwa'
+      ),
     ],
     sameAs: [
       HOTEL_INFO.urls.googleHotels,
@@ -217,7 +266,14 @@ export function generateRoomSchema(room: Room) {
     name: `${room.name} - The Aurum Luxury Collection`,
     description: room.shortDescription,
     url: roomUrl,
-    image: room.images.map((img) => `${SITE_URL}${img.src}`),
+    image: room.images.map((img, idx) =>
+      buildImageObject(
+        img.src,
+        `${room.name} — ${img.caption || room.stayLabel}`,
+        img.alt,
+        idx === 0
+      )
+    ),
     occupancy: {
       '@type': 'QuantitativeValue',
       maxValue: room.maxGuests,
@@ -260,13 +316,10 @@ export function generateGallerySchema(items?: { title: string; description: stri
     '@type': 'ImageGallery',
     name: `Photo Gallery - ${HOTEL_INFO.fullName}`,
     description:
-      'Authentic property photography of The Aurum Luxury Collection: handcrafted wooden chalets, luxury cottage suites, dining hall, and panoramic Dal Lake views in close proximity to Dal Lake Boulevard Road, Srinagar.',
+      'Authentic property photography of Aurum Luxury Collection by Stay Pattern - Dal View: handcrafted wooden chalets, luxury cottage suites, dining hall, and panoramic Dal Lake views near Dal Lake Boulevard Road, Srinagar.',
     url: `${SITE_URL}/gallery`,
-    image: galleryList.map((item) => ({
-      '@type': 'ImageObject',
-      contentUrl: item.src.startsWith('http') ? item.src : `${SITE_URL}${item.src}`,
-      caption: item.title,
-      description: item.description,
-    })),
+    image: galleryList.map((item, idx) =>
+      buildImageObject(item.src, item.title, item.description, idx === 0)
+    ),
   };
 }

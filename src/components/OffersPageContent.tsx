@@ -30,7 +30,7 @@ const DIRECT_OFFERS: OfferItem[] = [
     subtitle: 'Guaranteed Best Direct Tariffs',
     description:
       'Reserve your Cottage Stay, Chalet Stay, or Duplex Premium Chalet directly through Stay Pattern for transparent seasonal rates with zero third-party surcharge and dedicated pre-arrival concierge support.',
-    image: '/images/gallery/aurum-aframe-chalets-twilight.jpg',
+    image: '/images/gallery/aurum-aframe-chalets-twilight.webp',
     inclusions: [
       'Direct reservation confirmation via Stay Pattern booking engine',
       'Priority room allocation & flexible check-in coordination',
@@ -46,7 +46,7 @@ const DIRECT_OFFERS: OfferItem[] = [
     subtitle: 'Private Golden Hour Terrace',
     description:
       'Tailored for couples celebrating Kashmir in intimate style—featuring our panoramic Chalet Stay or Duplex Premium Chalet overlooking Dal Lake with warm evening hospitality.',
-    image: '/images/rooms/sunset-chalet-lounge.jpg',
+    image: '/images/rooms/sunset-chalet-lounge.webp',
     inclusions: [
       'Panoramic Dal Lake & mountain sunset vistas',
       'Evening Kashmiri saffron Kahwa service on the terrace',
@@ -62,7 +62,7 @@ const DIRECT_OFFERS: OfferItem[] = [
     subtitle: 'Ideal Base Minutes from Dal Lake',
     description:
       'Designed for families and longer Kashmir holidays combining handcrafted timber cottages, pure vegetarian & halal Kashmiri cuisine, and effortless access to Dal Lake Boulevard Road.',
-    image: '/images/gallery/kashmiri-dining-hall-khatamband.jpg',
+    image: '/images/gallery/kashmiri-dining-hall-khatamband.webp',
     inclusions: [
       'Choice of Room Only (EP), Breakfast (CP), or Breakfast + 1 Meal (MAP)',
       '10 minutes’ drive from Dal Lake, Mughal Gardens & Boulevard Road',
@@ -81,8 +81,8 @@ export default function OffersPageContent() {
   return (
     <div>
       <PageHero
-        image="/images/hero/aurum-hero-2-desktop.jpg"
-        mobileImage="/images/hero/aurum-hero-2-mobile.jpg"
+        image="/images/hero/aurum-hero-2-desktop.webp"
+        mobileImage="/images/hero/aurum-hero-2-mobile.webp"
         alt="Golden hour views over Dal Lake from Aurum Luxury Collection by Stay Pattern - Dal View in Srinagar"
         eyebrow="CURATED PRIVILEGES · DIRECT RESERVATIONS"
         title="Stay Offers &"

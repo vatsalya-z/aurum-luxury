@@ -66,7 +66,7 @@ export const metadata: Metadata = {
     siteName: HOTEL_INFO.fullName,
     images: [
       {
-        url: `${SITE_URL}/images/hero/aurum-estate-brein-hills.jpg`,
+        url: `${SITE_URL}/images/hero/aurum-luxury-collection-dal-lake-srinagar.webp`,
         width: 1200,
         height: 630,
         alt: 'The Aurum Luxury Collection property nestled 10 minutes’ drive from Dal Lake Srinagar',
@@ -79,7 +79,7 @@ export const metadata: Metadata = {
     description:
       'Discover an exceptional stay in close proximity to Dal Lake Boulevard Road. Handcrafted cottages, panoramic Dal Lake views, and refined Kashmiri hospitality.',
     images: [
-      `${SITE_URL}/images/hero/aurum-estate-brein-hills.jpg`,
+      `${SITE_URL}/images/hero/aurum-luxury-collection-dal-lake-srinagar.webp`,
     ],
   },
   alternates: {

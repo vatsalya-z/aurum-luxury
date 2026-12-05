@@ -40,6 +40,7 @@ export default function MountainParallax({
       <motion.div
         className="mountain-parallax-inner"
         style={{
+          position: 'relative',
           y: reducedMotion ? 0 : y,
           willChange: reducedMotion ? 'auto' : 'transform',
           width: '100%',

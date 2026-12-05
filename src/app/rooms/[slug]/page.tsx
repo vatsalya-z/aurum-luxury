@@ -40,7 +40,7 @@ export async function generateMetadata({ params }: RoomPageProps): Promise<Metad
       'Dal Lake Boulevard Road luxury stay',
       'Kashmir chalet booking',
     ],
-    image: room.images[0]?.src || '/images/hero/aurum-estate-brein-hills.jpg',
+    image: room.images[0]?.src || '/images/hero/aurum-luxury-collection-dal-lake-srinagar.webp',
   });
 }
 
@@ -51,9 +51,9 @@ export default function RoomDetailPage({ params }: RoomPageProps) {
   const similarRooms = ROOMS.filter((r) => r.slug !== room.slug);
 
   const breadcrumbs = [
-    { name: 'Home', url: 'https://aurumhotelskashmir.com' },
-    { name: 'Rooms & Suites', url: 'https://aurumhotelskashmir.com/rooms' },
-    { name: room.name, url: `https://aurumhotelskashmir.com/rooms/${room.slug}` },
+    { name: 'Home', url: 'https://www.aurumluxurycollection.com' },
+    { name: 'Rooms & Suites', url: 'https://www.aurumluxurycollection.com/rooms' },
+    { name: room.name, url: `https://www.aurumluxurycollection.com/rooms/${room.slug}` },
   ];
 
   const heroBadge =
@@ -218,7 +218,7 @@ export default function RoomDetailPage({ params }: RoomPageProps) {
                       }}
                     >
                       <img
-                        src="/images/rooms/sunset-chalet-dal-view.jpg"
+                        src="/images/rooms/sunset-chalet-dal-view.webp"
                         alt="Panoramic golden hour sunset over Dal Lake with Shikaras and Zabarwan mountains from Sunset View Chalet"
                         style={{ width: '100%', height: '100%', objectFit: 'cover' }}
                       />
@@ -375,7 +375,7 @@ export default function RoomDetailPage({ params }: RoomPageProps) {
                       }}
                     >
                       <img
-                        src="/images/rooms/elegant-chalet-dal-view.jpg"
+                        src="/images/rooms/elegant-chalet-dal-view.webp"
                         alt="Elegant Chalet Dal View master suite with vaulted cedar ceiling and panoramic Dal Lake views"
                         style={{ width: '100%', height: '100%', objectFit: 'cover' }}
                       />

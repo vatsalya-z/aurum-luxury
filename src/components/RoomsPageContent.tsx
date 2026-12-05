@@ -39,11 +39,11 @@ import { useReducedMotion } from '@/hooks/useReducedMotion';
 import { luxuryEase } from '@/components/animations/variants';
 
 const DISCOVERY_MEDIA: Record<string, string> = {
-  '/rooms/luxury-bedroom-cottage': '/images/rooms/luxury-cottage-bathroom.jpg',
-  '/rooms/elegant-chalet-dal-view': '/images/rooms/elegant-chalet-lounge.jpg',
-  '/rooms/sunset-view-chalet-dal-view': '/images/rooms/sunset-chalet-emerald-suite.jpg',
-  '/facilities': '/images/gallery/evening-property-illumination.jpg',
-  '/contact': '/images/gallery/aurum-hillside-sanctuary-dal-lake.jpg',
+  '/rooms/luxury-bedroom-cottage': '/images/rooms/luxury-cottage-bathroom.webp',
+  '/rooms/elegant-chalet-dal-view': '/images/rooms/elegant-chalet-lounge.webp',
+  '/rooms/sunset-view-chalet-dal-view': '/images/rooms/sunset-chalet-emerald-suite.webp',
+  '/facilities': '/images/gallery/evening-property-illumination.webp',
+  '/contact': '/images/gallery/aurum-hillside-sanctuary-dal-lake.webp',
 };
 
 const STORY_CHAPTERS = [
@@ -53,7 +53,7 @@ const STORY_CHAPTERS = [
     title: 'Elevated Above Shimmering Dal Lake',
     description:
       'Golden sunset reflections across shimmering Dal Lake, traditional Shikaras, and misty Zabarwan peaks.',
-    image: '/images/rooms/sunset-chalet-panoramic-view.jpg',
+    image: '/images/rooms/sunset-chalet-panoramic-view.webp',
     alt: 'Golden sunset reflections over shimmering Dal Lake with a traditional Kashmiri Shikara and Zabarwan mountains',
     spanClass: 'rstory-card--wide',
   },
@@ -63,7 +63,7 @@ const STORY_CHAPTERS = [
     title: 'A-Frame Lofts & Kashmiri Carpets',
     description:
       'Soaring pine A-frame apexes dressed with handwoven Kashmiri carpets facing Zabarwan peaks.',
-    image: '/images/rooms/sunset-chalet-bathroom.jpg',
+    image: '/images/rooms/sunset-chalet-bathroom.webp',
     alt: 'Handwoven Kashmiri carpet in A-frame upper observation loft overlooking Dal Lake',
     spanClass: 'rstory-card--tall',
   },
@@ -73,7 +73,7 @@ const STORY_CHAPTERS = [
     title: 'Terraced Lawns & Chalet Enclave',
     description:
       'Manicured stone gardens and signature timber chalets nestled on emerald Dal Lake Boulevard Road slopes.',
-    image: '/images/facilities/dining-hall-wazwan.jpg',
+    image: '/images/facilities/dining-hall-wazwan.webp',
     alt: 'Daylight architectural panorama of The Aurum terraced lawns and A-frame chalets 10 minutes’ drive from Dal Lake',
     spanClass: 'rstory-card--standard',
   },
@@ -83,7 +83,7 @@ const STORY_CHAPTERS = [
     title: 'Boutique Dining & Gourmet Breakfasts',
     description:
       'Freshly prepared Kashmiri specialties, lavish morning spreads, and warm saffron Kahwa.',
-    image: '/images/gallery/evening-property-illumination.jpg',
+    image: '/images/gallery/evening-property-illumination.webp',
     alt: 'Boutique dining lounge and gourmet buffet spread at The Aurum Luxury Collection Srinagar',
     spanClass: 'rstory-card--standard',
   },
@@ -101,100 +101,100 @@ interface EstatePhotoItem {
 
 const ESTATE_PHOTO_SHOWCASE: EstatePhotoItem[] = [
   {
-    src: '/images/rooms/elegant-chalet-lounge.jpg',
+    src: '/images/rooms/elegant-chalet-lounge.webp',
     title: 'Elegant Chalet – Dal View Suite',
     subtitle: 'Soaring pine A-frame ceiling & open balcony doors to Dal Lake',
     category: 'Suites & Bedrooms',
     featured: true,
   },
   {
-    src: '/images/rooms/luxury-cottage-bedroom.jpg',
+    src: '/images/rooms/luxury-cottage-bedroom.webp',
     title: 'Twilight A-Frame Chalet Courtyard',
     subtitle: 'Illuminated hillside chalets against misty Zabarwan peaks',
     category: 'Hotel & Estate',
     featured: true,
   },
   {
-    src: '/images/rooms/sunset-chalet-emerald-suite.jpg',
+    src: '/images/rooms/sunset-chalet-emerald-suite.webp',
     title: 'Sunset View Emerald Master Suite',
     subtitle: 'Coffered cedar timbers, velvet king bed & panoramic glass wall',
     category: 'Suites & Bedrooms',
   },
   {
-    src: '/images/facilities/breakfast-dining-spread.jpg',
+    src: '/images/facilities/breakfast-dining-spread.webp',
     title: 'Dal-Facing Chalet Parlor & Lounge',
     subtitle: 'Timber slat divider & floor-to-ceiling valley panorama',
     category: 'Views & Balconies',
   },
   {
-    src: '/images/rooms/luxury-cottage-bathroom.jpg',
+    src: '/images/rooms/luxury-cottage-bathroom.webp',
     title: 'Luxury Bedroom Cottage Master Bed',
     subtitle: 'Channel-tufted headboard, wainscoting & warm wood floors',
     category: 'Suites & Bedrooms',
   },
   {
-    src: '/images/rooms/elegant-chalet-timber-craft.jpg',
+    src: '/images/rooms/elegant-chalet-timber-craft.webp',
     title: 'Elevated Dal Lake Picture Window',
     subtitle: 'Framing Dal Lake waters and emerald Dal Lake Boulevard Road slopes',
     category: 'Views & Balconies',
   },
   {
-    src: '/images/facilities/dining-hall-wazwan.jpg',
+    src: '/images/facilities/dining-hall-wazwan.webp',
     title: 'The Aurum Terraced Hillside Estate',
     subtitle: 'Manicured lawns, stone walkways & A-frame mountain enclave',
     category: 'Hotel & Estate',
     featured: true,
   },
   {
-    src: '/images/rooms/sunset-chalet-lounge.jpg',
+    src: '/images/rooms/sunset-chalet-lounge.webp',
     title: 'Floor-to-Ceiling Sunset Deck Doors',
     subtitle: 'Draped A-frame glass opening onto the western terrace',
     category: 'Views & Balconies',
   },
   {
-    src: '/images/gallery/aurum-chalet-timber-bedroom-suite.jpg',
+    src: '/images/gallery/aurum-chalet-timber-bedroom-suite.webp',
     title: 'Aromatic Pine Skylight Bedroom',
     subtitle: 'Handcrafted mountain pine cladding & triangular skylight',
     category: 'Suites & Bedrooms',
   },
   {
-    src: '/images/gallery/aurum-chalet-loft-bedroom.jpg',
+    src: '/images/gallery/aurum-chalet-loft-bedroom.webp',
     title: 'Vaulted Herringbone Chalet Suite',
     subtitle: 'Bespoke herringbone timber joinery & plush king bedding',
     category: 'Suites & Bedrooms',
   },
   {
-    src: '/images/rooms/elegant-chalet-balcony.jpg',
+    src: '/images/rooms/elegant-chalet-balcony.webp',
     title: 'Sunlit Chalet & Mountain Balcony',
     subtitle: 'Private balcony doorway opening to crisp Himalayan air',
     category: 'Views & Balconies',
   },
   {
-    src: '/images/rooms/luxury-cottage-vanity.jpg',
+    src: '/images/rooms/luxury-cottage-vanity.webp',
     title: 'Arched Garden-View Sitting Nook',
     subtitle: 'Plush velvet armchairs & in-room tea refreshment console',
     category: 'Suites & Bedrooms',
   },
   {
-    src: '/images/gallery/aurum-twilight-panorama.jpg',
+    src: '/images/gallery/aurum-twilight-panorama.webp',
     title: 'Evening Illumination Across the Lawns',
     subtitle: 'Warm architectural lighting across terraced stone gardens',
     category: 'Hotel & Estate',
   },
   {
-    src: '/images/gallery/aurum-hillside-flower-promenade.jpg',
+    src: '/images/gallery/aurum-hillside-flower-promenade.webp',
     title: 'Blooming Hillside Chalet Promenade',
     subtitle: 'Seasonal Kashmiri garden blooms beneath Zabarwan peaks',
     category: 'Hotel & Estate',
   },
   {
-    src: '/images/gallery/evening-property-illumination.jpg',
+    src: '/images/gallery/evening-property-illumination.webp',
     title: 'Boutique Restaurant & Buffet Lounge',
     subtitle: 'Freshly prepared Kashmiri Wazwan & gourmet breakfasts',
     category: 'Bath & Dining',
   },
   {
-    src: '/images/rooms/luxury-cottage-seating.jpg',
+    src: '/images/rooms/luxury-cottage-seating.webp',
     title: 'Travertine Marble Rain-Shower Suite',
     subtitle: 'Frameless glass rain shower, backlit mirror & 24-hr hot water',
     category: 'Bath & Dining',
@@ -271,8 +271,8 @@ export default function RoomsPageContent() {
   const storyFloatY = useTransform(storyScroll, [0, 1], [20, -20]);
 
   const breadcrumbs = [
-    { name: 'Home', url: 'https://aurumhotelskashmir.com' },
-    { name: 'Rooms & Suites', url: 'https://aurumhotelskashmir.com/rooms' },
+    { name: 'Home', url: 'https://www.aurumluxurycollection.com' },
+    { name: 'Rooms & Suites', url: 'https://www.aurumluxurycollection.com/rooms' },
   ];
 
   const {
@@ -284,7 +284,7 @@ export default function RoomsPageContent() {
     sizes: '100vw',
     quality: 78,
     priority: true,
-    src: '/images/hero/aurum-rooms-hero-desktop.jpg',
+    src: '/images/hero/aurum-rooms-hero-desktop.webp',
   });
 
   const {
@@ -296,7 +296,7 @@ export default function RoomsPageContent() {
     sizes: '100vw',
     quality: 78,
     priority: true,
-    src: '/images/hero/aurum-rooms-hero-mobile.jpg',
+    src: '/images/hero/aurum-rooms-hero-mobile.webp',
   });
 
   const discoveryLinks = INTERNAL_LINKS['/rooms'] || [];
@@ -755,7 +755,7 @@ export default function RoomsPageContent() {
           <ScrollReveal className="rooms-discover-grid" staggerChildren={0.08}>
             {discoveryLinks.map((link) => {
               const thumb =
-                DISCOVERY_MEDIA[link.href] || '/images/gallery/aurum-hillside-sanctuary-dal-lake.jpg';
+                DISCOVERY_MEDIA[link.href] || '/images/gallery/aurum-hillside-sanctuary-dal-lake.webp';
               return (
                 <ScrollRevealItem key={link.href} direction="up" distance={22}>
                   <Link href={link.href} className="rooms-discover-card">

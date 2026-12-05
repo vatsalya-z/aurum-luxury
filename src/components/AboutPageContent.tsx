@@ -31,8 +31,8 @@ export default function AboutPageContent() {
   const reducedMotion = useReducedMotion();
 
   const breadcrumbs = [
-    { name: 'Home', url: 'https://aurumhotelskashmir.com' },
-    { name: 'About Us', url: 'https://aurumhotelskashmir.com/about' },
+    { name: 'Home', url: 'https://www.aurumluxurycollection.com' },
+    { name: 'About Us', url: 'https://www.aurumluxurycollection.com/about' },
   ];
 
   // 5 Philosophy Pillars
@@ -75,21 +75,21 @@ export default function AboutPageContent() {
       category: 'Property Atmosphere',
       title: 'A-Frame & Pine Timber Architecture',
       desc: 'Distinctive A-frame wooden chalets and pine-clad cottages nestled among fragrant deodar trees, offering an authentic mountain-lodge aesthetic with private viewing decks.',
-      image: '/images/gallery/chalet-veranda-entrance.jpg',
+      image: '/images/gallery/chalet-veranda-entrance.webp',
       alt: 'Chalet entrance veranda with panoramic glass facade at The Aurum Srinagar',
     },
     {
       category: 'Guest Comfort',
       title: 'Climate-Controlled Hillside Sanctuaries',
       desc: 'Individual split AC and heating, plush king-size beds dressed in high-thread-count linens, and modern ensuite bathrooms with rain showers and 24-hour hot water.',
-      image: '/images/gallery/aframe-chalet-master-bedroom.jpg',
+      image: '/images/gallery/aframe-chalet-master-bedroom.webp',
       alt: 'Vaulted cedar master bedroom at The Aurum Luxury Collection',
     },
     {
       category: 'Hospitality Experience',
       title: 'Authentic Wazwan & Kashmiri Dining',
       desc: 'Savor multi-course traditional Kashmiri Wazwan specialties, North Indian cuisine, pure vegetarian options, and freshly brewed saffron Kahwa in our warm dining lounge.',
-      image: '/images/gallery/kashmiri-dining-hall-khatamband.jpg',
+      image: '/images/gallery/kashmiri-dining-hall-khatamband.webp',
       alt: 'Kashmiri dining hall with handcrafted Khatamband ceiling at The Aurum',
     },
   ];
@@ -166,8 +166,8 @@ export default function AboutPageContent() {
     <div className="about-page">
       <PageHero
         size="tall"
-        image="/images/hero/aurum-about-hero-desktop.jpg"
-        mobileImage="/images/hero/aurum-about-hero-mobile.jpg"
+        image="/images/hero/aurum-about-hero-desktop.webp"
+        mobileImage="/images/hero/aurum-about-hero-mobile.webp"
         alt="The Aurum Luxury Collection signature A-frame chalets and Zabarwan mountain estate 10 minutes’ drive from Dal Lake Srinagar"
         breadcrumbs={breadcrumbs}
         eyebrow="WELCOME TO THE AURUM LUXURY COLLECTION"
@@ -300,7 +300,7 @@ export default function AboutPageContent() {
               <div className="about-story-media-card">
                 <div className="about-story-photo-wrap">
                   <Image
-                    src="/images/gallery/aurum-hillside-sanctuary-dal-lake.jpg"
+                    src="/images/gallery/aurum-hillside-sanctuary-dal-lake.webp"
                     alt="The Aurum Luxury Collection hillside sunset terrace 10 minutes’ drive from Dal Lake overlooking shimmering Dal Lake and the Srinagar valley"
                     width={1600}
                     height={1200}

@@ -10,7 +10,7 @@ export const metadata: Metadata = buildPageMetadata({
     'Contact The Aurum Luxury Collection in Close Proximity to Dal Lake Boulevard Road, Srinagar. Find directions, phone numbers, WhatsApp desk, and send direct stay enquiries.',
   path: '/contact',
   keywords: KEYWORD_MAP.contact.secondaryKeywords,
-  image: '/images/hero/aurum-contact-hero-desktop.jpg',
+  image: '/images/hero/aurum-contact-hero-desktop.webp',
 });
 
 export default function ContactPage() {
