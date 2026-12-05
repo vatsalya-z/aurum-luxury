@@ -124,13 +124,17 @@ export default function Header({ onOpenBooking }: HeaderProps) {
 
             <Link href="/" className="brand brand--logo" aria-label={HOTEL_INFO.fullName}>
               <Image
-                src="/images/aurum-logo-white.png"
-                alt={HOTEL_INFO.fullName}
-                width={160}
-                height={93}
+                src="/images/aurum-crest-white.png"
+                alt="Aurum Luxury Collection crest"
+                width={56}
+                height={33}
                 priority
-                className="brand-logo-img"
+                className="brand-crest-img"
               />
+              <div className="brand-info">
+                <span className="brand-title">Aurum Luxury Collection</span>
+                <span className="brand-sub">by Stay Pattern · Dal View</span>
+              </div>
             </Link>
           </div>
 
@@ -221,12 +225,23 @@ export default function Header({ onOpenBooking }: HeaderProps) {
                 <div style={{ minWidth: 0 }}>
                   <div style={{ display: 'flex', alignItems: 'center', gap: 10, flexWrap: 'wrap' }}>
                     <Image
-                      src="/images/aurum-logo-white.png"
-                      alt={HOTEL_INFO.fullName}
-                      width={116}
-                      height={68}
-                      className="sheet-brand-logo-img"
+                      src="/images/aurum-crest-white.png"
+                      alt="Aurum Luxury Collection crest"
+                      width={44}
+                      height={26}
+                      className="sheet-brand-crest-img"
                     />
+                    <strong
+                      style={{
+                        color: '#fff',
+                        fontFamily: 'var(--serif)',
+                        fontSize: '1.12rem',
+                        letterSpacing: '0.02em',
+                        lineHeight: 1.15,
+                      }}
+                    >
+                      Aurum Luxury Collection
+                    </strong>
                     <span
                       style={{
                         fontSize: '0.75rem',

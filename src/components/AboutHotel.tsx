@@ -53,10 +53,13 @@ export default function AboutHotel() {
               <Image
                 src="/images/aurum-logo-dark.png"
                 alt={HOTEL_INFO.fullName}
-                width={156}
-                height={91}
+                width={220}
+                height={120}
                 className="about-mobile-logo-img"
               />
+              <span className="about-mobile-logo-sub">
+                MANAGED &amp; MARKETED BY STAY PATTERN · DAL VIEW
+              </span>
             </div>
 
             <span className="eyebrow eyebrow-wide about-eyebrow">
